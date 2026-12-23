@@ -15,7 +15,23 @@ window.GS_CATALOG = [
           "TG SI",
           "UPSC CSE"
         ],
-        "status": "planned"
+        "status": "review",
+        "path": "subjects/geography/01-universe-solar-system.html",
+        "keywords": [
+          "astronomy",
+          "Big Bang",
+          "solar system",
+          "planets",
+          "Mercury",
+          "Venus",
+          "Moon",
+          "galaxies",
+          "eclipse",
+          "geological time scale",
+          "stars",
+          "Chandrayaan",
+          "Aditya-L1"
+        ]
       },
       {
         "id": "geography-02",

@@ -1,0 +1,446 @@
+{
+  "chapter_id": "geography-01",
+  "title": "Universe, Solar System and Origin of the Earth",
+  "status": "review",
+  "as_of": "2026-12-23",
+  "release": false,
+  "syllabus_mapping": [
+    "TG SI: principles of geography and general science, including relevant astronomical facts identified from past papers",
+    "UPSC CSE Prelims: Indian and world physical geography; general science, and current developments"
+  ],
+  "ncert": [
+    {
+      "book": "The Earth: Our Habitat",
+      "class_level": 6,
+      "edition": "2020–21 legacy print, textbook mirror",
+      "chapter": "1 — The Earth in the Solar System",
+      "sections": [
+        "celestial bodies",
+        "patterns / Polaris",
+        "planet illustration and orbital figures",
+        "Greek roots and Aryabhata",
+        "Earth, Moon, satellite information boxes",
+        "asteroids and meteoroids",
+        "Milky Way, exercises"
+      ],
+      "audit_complete": false
+    },
+    {
+      "book": "Fundamentals of Physical Geography",
+      "class_level": 11,
+      "edition": "2023–24 rationalised text and older edition lead",
+      "chapter": "2 — The Origin and Evolution of the Earth",
+      "sections": [
+        "early theories incl. Kant/Laplace and Schmidt/Weizsäcker; older encounter hypothesis",
+        "Big Bang and balloon analogy",
+        "stars and planet formation",
+        "light-year box",
+        "differentiation",
+        "degassing; atmosphere and hydrosphere; first life",
+        "geological time scale (PW and ICS)",
+        "Stardust project and exercise concepts"
+      ],
+      "audit_complete": false
+    },
+    {
+      "book": "Curiosity",
+      "class_level": 6,
+      "edition": "revised text reprint 2026–27, chapter mirror",
+      "chapter": "12 — Beyond Earth",
+      "sections": [
+        "constellations, 88 formal regions, navigation",
+        "Sirius, Orion, traditional names, Proxima Centauri",
+        "light pollution and observation",
+        "relative planet order and figures",
+        "Indian planet names",
+        "lunar craters and Indian missions",
+        "comets, Halley, Milky Way, exoplanets",
+        "Hanle HDSR box"
+      ],
+      "audit_complete": false
+    }
+  ],
+  "secondary_reference": {
+    "book": "PW OnlyIAS UDAAN Prelims 2026 — Physical Geography",
+    "edition": "Third edition",
+    "reference": "User-provided PDF",
+    "pages_reviewed": "PDF pp. 8–15; pp. 16–17 inspected for next chapter",
+    "sections": [
+      "historical hypotheses",
+      "Big Bang",
+      "star formation and planets",
+      "geological timeline and chart",
+      "planet and satellite tables",
+      "compact objects, retrograde rotation",
+      "habitable zone",
+      "PW Plus examples"
+    ],
+    "audit_complete": true,
+    "scope": "Relevant Chapter 1 material text audit only; visual/diagram and whole-book audit not claimed"
+  },
+  "pyq_repository_snapshot": "Latest available versions created/modified 2026-12-21, rechecked 2026-12-23",
+  "pyq_files": [
+    "Master_PYQ_Database.csv",
+    "Master_PYQ_Database.xlsx",
+    "PYQ_Concept_Index.csv",
+    "Examination_Coverage_Register.csv",
+    "PYQ_Source_Register.csv"
+  ],
+  "repository_status": {
+    "full_question_papers_processed": 0,
+    "candidate_occurrences": 2,
+    "verified_occurrences": 0,
+    "candidate_concepts": 1,
+    "geography_concepts": 0,
+    "search_targets": 609
+  },
+  "pyq_papers_processed": [
+    {
+      "exam": "TG SI Mains 2016",
+      "locator": "Set D Q3 Q9 Q10; retrieved paper text; targeted search only",
+      "themes": [
+        "fusion vs fission; radiative flux and daylight illuminance",
+        "Stefan-Boltzmann law",
+        "Hubble evidence"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Mains 2019 (2018 cycle)",
+      "locator": "Q57, online marked paper text; targeted search",
+      "themes": [
+        "brightness of Venus and comparisons"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Prelims 2022",
+      "locator": "Q139, older user 300-question analysis plus corroborating web transcription",
+      "themes": [
+        "Mercury year 88 days; planet comparisons"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Mains 2023",
+      "locator": "Set A Q83, web transcription",
+      "themes": [
+        "Venus Earth twin and associated planetary facts"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Prelims 2026",
+      "locator": "Set Q printed p47, Q162, mirrored booklet",
+      "themes": [
+        "perihelion, aphelion, orbital distance and season misconception"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC 2012",
+      "locator": "PW Physical Geography p.15 reference lead",
+      "themes": [
+        "Polaris orientation"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC 2019",
+      "locator": "secondary reproduction, Q97 numbering varies by set",
+      "themes": [
+        "black hole merger/gravitational waves"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC 2021",
+      "locator": "secondary reproduction, Set A Q76",
+      "themes": [
+        "light year and invariant speed of light in vacuum"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC 2025",
+      "locator": "secondary reproduction, Q13 numbering varies by set",
+      "themes": [
+        "solar flares/CME, axis shift due to redistributed mass (Chapter 2 link)"
+      ],
+      "final_key_verified": false
+    }
+  ],
+  "verified_concepts_embedded": [
+    "Scientific concepts corroborated independently; no occurrences in central PYQ repository classified as verified.",
+    "Hubble relation and early expansion evidence; nuclear fusion and solar radiation laws; planetary orbital periods and comparative character; perihelion/aphelion; astronomical units; stellar compact objects; Polaris orientation; solar activity."
+  ],
+  "pending_concepts": [
+    "Full 2016, 2019, 2023 TG SI Mains paper/key audits; 2016/2018/2022/2026 Prelims comprehensive official paper and final key audit; UPSC 2024–2026 and earlier full paper/key screening; state PCS and recent cross-examination repositories; APFC 2026 scanned text find gave no matches but absence cannot be inferred; update when source text becomes available."
+  ],
+  "source_gaps": [
+    "Official direct NCERT PDFs for all editions not retrievable through search tool; textbook mirrors used. Text and several captions checked, not exhaustive visual inspection of every figure or all revised textbook editions.",
+    "Official answer keys not matched individually. No claim of complete PYQ coverage."
+  ],
+  "additional_untested_topics": [
+    "Solar structure and irradiance",
+    "Star spectral sequence and remnant types",
+    "Constellation regional examples and Hanle",
+    "Comparative planetary data and satellites",
+    "Asteroid/comet populations and deflection",
+    "Lunar phases and eclipse geometry",
+    "Earth differentiation and oxygenation",
+    "Exoplanet methods and geological chronology",
+    "Dated mission links"
+  ],
+  "current_affairs_through": "2026-12-23 (selected releases only; not exhaustive)",
+  "sources": [
+    {
+      "id": "s-ncert6",
+      "name": "NCERT, The Earth: Our Habitat, Class VI, Ch. 1 (legacy 2020–21 print, pages 1–8; textbook mirror)",
+      "url": "https://files.supercop.in/ncert-books/2021/class6/fess201.pdf"
+    },
+    {
+      "id": "s-curiosity",
+      "name": "NCERT, Curiosity, Grade VI, Ch. 12 Beyond Earth (revised edition, text and figure captions; textbook mirror)",
+      "url": "https://philoid.com/ncert/chapter/fecu112"
+    },
+    {
+      "id": "s-ncert11",
+      "name": "NCERT, Fundamentals of Physical Geography, Class XI, Ch. 2 (rationalised 2023–24 text, pages 13–17; textbook mirror)",
+      "url": "https://philoid.com/ncert/chapter/kegy202"
+    },
+    {
+      "id": "s-legacy11",
+      "name": "NCERT, Class XI older edition, Ch. 2 (historical hypotheses and geological chronology; chapter lead)",
+      "url": "https://www.drishtiias.com/images/pdf/NCERT-Class-11-Geography-Part-1.pdf#page=16"
+    },
+    {
+      "id": "s-ncert-catalog",
+      "name": "Official NCERT textbook catalogue, Fundamentals of Physical Geography",
+      "url": "https://ncert.nic.in/textbook.php?kegy2=0-14"
+    },
+    {
+      "id": "s-supplement",
+      "name": "PW OnlyIAS UDAAN Prelims 2026: Physical Geography, 3rd edition; PDF pp. 8–15 (origin of Earth, cosmic phenomena, planets, Moon, habitable zone and geological scale). User's private study reference; no copy reproduced.",
+      "url": null
+    },
+    {
+      "id": "s-nasa-universe",
+      "name": "NASA: evolution of the universe and Big Bang",
+      "url": "https://science.nasa.gov/universe/the-big-bang/"
+    },
+    {
+      "id": "s-universe",
+      "name": "NASA: What is the universe?",
+      "url": "https://science.nasa.gov/exoplanets/what-is-the-universe/"
+    },
+    {
+      "id": "s-distance",
+      "name": "NASA: cosmic distances",
+      "url": "https://science.nasa.gov/universe/cosmic-distances/"
+    },
+    {
+      "id": "s-stars",
+      "name": "NASA: star life cycles",
+      "url": "https://science.nasa.gov/mission/webb/star-lifecycle/"
+    },
+    {
+      "id": "s-stellar",
+      "name": "NASA: stellar remnants and pulsars",
+      "url": "https://science.nasa.gov/exoplanets/stars/"
+    },
+    {
+      "id": "s-solar",
+      "name": "NASA: Solar System facts",
+      "url": "https://science.nasa.gov/solar-system/solar-system-facts/"
+    },
+    {
+      "id": "s-kepler",
+      "name": "NASA: Orbits and Kepler's laws",
+      "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+    },
+    {
+      "id": "s-sun",
+      "name": "NASA: Sun facts and structure",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "id": "s-irradiance",
+      "name": "NASA: climate and energy budget",
+      "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/"
+    },
+    {
+      "id": "s-factsheet",
+      "name": "NASA NSSDCA: Planetary Fact Sheet (metric), last updated 13 November 2026",
+      "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/"
+    },
+    {
+      "id": "s-planets",
+      "name": "NASA: planetary overview",
+      "url": "https://science.nasa.gov/solar-system/planets/"
+    },
+    {
+      "id": "s-venus",
+      "name": "NASA: Venus facts",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "id": "s-moon",
+      "name": "NASA: Moon facts",
+      "url": "https://science.nasa.gov/moon/facts/"
+    },
+    {
+      "id": "s-moons",
+      "name": "NASA: moons of the Solar System (general overview; counts update)",
+      "url": "https://science.nasa.gov/solar-system/moons/facts/"
+    },
+    {
+      "id": "s-iau",
+      "name": "International Astronomical Union: planet and dwarf-planet classification, 2006",
+      "url": "https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx"
+    },
+    {
+      "id": "s-kuiper",
+      "name": "NASA: Kuiper Belt facts",
+      "url": "https://science.nasa.gov/solar-system/kuiper-belt/facts/"
+    },
+    {
+      "id": "s-halley",
+      "name": "NASA: 1P/Halley",
+      "url": "https://science.nasa.gov/solar-system/comets/1p-halley/"
+    },
+    {
+      "id": "s-stardust",
+      "name": "NASA: Stardust mission",
+      "url": "https://science.nasa.gov/mission/stardust/"
+    },
+    {
+      "id": "s-dart",
+      "name": "NASA: DART demonstration",
+      "url": "https://science.nasa.gov/mission/dart/"
+    },
+    {
+      "id": "s-osiris",
+      "name": "NASA: OSIRIS-REx asteroid sample return",
+      "url": "https://science.nasa.gov/mission/OSIRIS-REx/"
+    },
+    {
+      "id": "s-age",
+      "name": "USGS: Age of the Earth",
+      "url": "https://pubs.usgs.gov/gip/geotime/age.html"
+    },
+    {
+      "id": "s-ics",
+      "name": "International Commission on Stratigraphy: Chronostratigraphic Chart v2024/12",
+      "url": "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+    },
+    {
+      "id": "s-iugs",
+      "name": "IUGS statement rejecting formal Anthropocene epoch proposal, 20 March 2024",
+      "url": "https://www.iugs.org/_files/ugd/f1fc07_a9ed7d24766444c69007c86a01745c56.pdf?index=true#page=2"
+    },
+    {
+      "id": "s-hanle",
+      "name": "Indian Institute of Astrophysics: Hanle Dark Sky Reserve",
+      "url": "https://www.iiap.res.in/outreach/hdsr/about/"
+    },
+    {
+      "id": "s-isro-moon",
+      "name": "ISRO: Chandrayaan-3 science data release, 23 August 2024",
+      "url": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html"
+    },
+    {
+      "id": "s-isro-sun",
+      "name": "ISRO: Aditya-L1 first halo orbit completion (launch, insertion and orbital dates)",
+      "url": "https://www.isro.gov.in/ISRO_EN/Aditya_L1_Mission_Completion_of_First_Halo_Orbit.html"
+    },
+    {
+      "id": "s-mom",
+      "name": "ISRO: Mars Orbiter Mission",
+      "url": "https://www.isro.gov.in/Mars%20Orbiter%20Mission.html"
+    },
+    {
+      "id": "s-artemis",
+      "name": "NASA: Artemis II mission, April 2026",
+      "url": "https://www.nasa.gov/mission/artemis-ii/"
+    },
+    {
+      "id": "s-eht",
+      "name": "NASA: First Image of a Black Hole (M87)",
+      "url": "https://science.nasa.gov/resource/first-image-of-a-black-hole/"
+    },
+    {
+      "id": "s-tg2016",
+      "name": "TG SI 2016 Mains, GS-1 booklet D, Q3, Q9 and Q10; paper mirror (final key not independently retrieved)",
+      "url": "https://files.freshersnow.com/wp-content/uploads/2022/04/TS-SI-General-Studies-Paper.pdf#page=3"
+    },
+    {
+      "id": "s-tg2019",
+      "name": "TG SI 2018-cycle Mains held 21 April 2019, GS Q57; marked third-party paper copy",
+      "url": "https://brollyexamprep.com/previous-papers/telangana-police-si/ts-si-mains-2018-general-studies.pdf"
+    },
+    {
+      "id": "s-tg2022",
+      "name": "TG SI Prelims 2022 Q139; secondary transcription corroborates user's prior analysis",
+      "url": "https://learnwithanil.in/ts-police-si/papers/ts-police-si-prelims-2022-question-paper-with-answers.html"
+    },
+    {
+      "id": "s-tg2023",
+      "name": "TG SI Mains 2023 Set A Q83, secondary question transcription",
+      "url": "https://tsstudies.blogspot.com/2023/05/ts-si-mains-exam-2023-general-studies.html"
+    },
+    {
+      "id": "s-tg2026",
+      "name": "TG SI Prelims 29 November 2026, Set Q, printed p.47 Q162, paper mirror; preliminary/final official key not matched",
+      "url": "https://cdn-images.prepp.in/public/image/Telangana_Police_SI_Prelims_2026_Question_Paper_and_Answer_Key_PDF_Nov_29_2026_compressed_b2f0f70c3d6416a46085f23eaca78189.pdf#page=33"
+    },
+    {
+      "id": "s-upsc2019",
+      "name": "UPSC CSE Prelims 2019, black-hole merger concept; secondary reproduction",
+      "url": "https://www.unlockias.in/pdfs/pyq/upsc-prelims-2019.pdf#page=43"
+    },
+    {
+      "id": "s-upsc2021",
+      "name": "UPSC CSE Prelims 2021, light-year concept, reproduced Set A Q76",
+      "url": "https://forumias.com/blog/wp-content/uploads/2021/10/UPSC-CSE-Prelims-2021-Detailed-explanations.pdf#page=64"
+    },
+    {
+      "id": "s-upsc2025",
+      "name": "UPSC CSE Prelims 2025, Earth-axis and solar flare theme, secondary reproduction",
+      "url": "https://theiasmentor.com/pyqs/2025/13"
+    },
+    {
+      "id": "s-upsc-catalog",
+      "name": "UPSC official previous examination paper listing",
+      "url": "https://www.upsc.gov.in/previous-exam-details/?q=Civil+Services+%28Preliminary%29+Examination"
+    }
+  ],
+  "mcq_model_count": 11,
+  "mcq_counts_by_format": {
+    "Direct factual": 10,
+    "Multiple statements": 14,
+    "Chronology": 7,
+    "Correct/incorrect pairs": 7,
+    "Assertion–reason": 5,
+    "Conceptual application": 9,
+    "Matching": 7,
+    "Case-based": 4,
+    "Static–current integration": 6,
+    "Numerical": 6,
+    "Ordering": 2
+  },
+  "mcq_count": 77,
+  "limitations": [
+    "Draft under verification; no claim of complete NCERT visual or original official full-paper review.",
+    "Moon-count snapshot may vary across source updates; quantitative data dated.",
+    "Detailed time zones, seasons, ice-melt effects, Earth interior, tides and space-technology payloads reserved for their respective chapters."
+  ],
+  "technical_checks": {
+    "desktop": false,
+    "mobile": false,
+    "navigation": "passed merged-site local link and simulated DOM checks",
+    "quiz": "passed data validation and simulated 77-question render, feedback, scoring, storage, retry and reset",
+    "browser_limit": "Chromium browser binary unavailable. Layout responsive with contained horizontal table scroll, pending real browser review."
+  },
+  "content_review": "Core notes developed; numerical values checked against named authoritative sources or explicitly described as approximations; factual/coverage audit remains open."
+}
