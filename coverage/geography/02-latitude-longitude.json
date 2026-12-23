@@ -1,0 +1,301 @@
+{
+  "chapter_id": "geography-02",
+  "title": "Latitudes, Longitudes, Time and Movements of the Earth",
+  "status": "review",
+  "as_of": "2026-12-23",
+  "release": false,
+  "syllabus_mapping": [
+    "TG SI GS: geography, relevant general science and objective factual/numerical models",
+    "UPSC CSE Prelims: Indian and world physical geography, science and current developments"
+  ],
+  "sections": [
+    {
+      "id": "grid",
+      "title": "1. The globe, geographic coordinates and directions"
+    },
+    {
+      "id": "circles",
+      "title": "2. Great circles, distance and antipodes"
+    },
+    {
+      "id": "parallels",
+      "title": "3. Important parallels, heat zones and map associations"
+    },
+    {
+      "id": "solar-time",
+      "title": "4. Local time, longitude and standard time"
+    },
+    {
+      "id": "zones",
+      "title": "5. Global time zones and the International Date Line"
+    },
+    {
+      "id": "rotation",
+      "title": "6. Rotation of Earth and its consequences"
+    },
+    {
+      "id": "revolution",
+      "title": "7. Revolution, orbital distances and the calendar"
+    },
+    {
+      "id": "seasons",
+      "title": "8. Seasons, solstices and equinoxes"
+    },
+    {
+      "id": "sun-altitude",
+      "title": "9. Solar altitude, shadows, day length and twilight"
+    },
+    {
+      "id": "spin",
+      "title": "10. Changes in Earth's rotation and axis; climate links"
+    },
+    {
+      "id": "recall",
+      "title": "11. Examination comparisons and common traps"
+    }
+  ],
+  "ncert_audit": {
+    "editions": [
+      "Legacy VI Geography Chapters 2–3",
+      "Revised VI Social Science Chapter 1",
+      "Revised VII Science Chapter 12",
+      "IX Contemporary India-I Chapter 1",
+      "XI Fundamentals of Physical Geography Chapter 8"
+    ],
+    "scope": "Relevant text and available captions/boxes reviewed through mirrors; not exhaustive visual inspection or original-NCERT edition audit"
+  },
+  "secondary_reference": {
+    "name": "PW OnlyIAS UDAAN Prelims 2026 Physical Geography (3rd ed.)",
+    "pages_reviewed": "PDF 15–17 relevant portions; neighbouring pages inspected for scope",
+    "audit_complete": false,
+    "scope": "Relevant text reviewed; no full visual audit"
+  },
+  "pyq_repository_snapshot": "Latest available versions 2026-12-21, rechecked 2026-12-23",
+  "pyq_files": [
+    "Master_PYQ_Database.csv",
+    "Master_PYQ_Database.xlsx",
+    "PYQ_Concept_Index.csv",
+    "Examination_Coverage_Register.csv",
+    "PYQ_Source_Register.csv"
+  ],
+  "repository_status": {
+    "full_question_papers_processed": 0,
+    "candidate_occurrences": 2,
+    "verified_occurrences": 0,
+    "candidate_concepts": 1,
+    "geography_concepts": 0,
+    "search_targets": 609,
+    "paper_leads": 98,
+    "sources": 119
+  },
+  "pyq_papers_processed": [
+    {
+      "exam": "TG SI Mains 2016",
+      "locator": "Set D Q2, paper and corroborating transcription",
+      "themes": [
+        "24 ideal time zones, 15° per hour, actual civil offsets beyond the simplified model"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Prelims 2026",
+      "locator": "Set Q Q162, pp. 46–47, chapter 1 paper-image audit; text OCR incomplete",
+      "themes": [
+        "perihelion and aphelion, dates, distances, northern winter near perihelion"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2012",
+      "locator": "PW p. 15 secondary lead; official paper not matched",
+      "themes": [
+        "Polaris orientation; compass directions and latitude determination"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2019",
+      "locator": "June-solstice secondary transcription",
+      "themes": [
+        "Arctic Circle midnight Sun, overhead point, Antarctic Circle and season reversal"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2025",
+      "locator": "Secondary transcription three question leads, official paper and key located but scanned matching incomplete",
+      "themes": [
+        "Anadyr and Nome; date line; standard offsets; opposite calendar dates",
+        "Tanganyika, Tonlé Sap, Patos Lagoon and Lake Victoria; equator map association",
+        "Climate-related changes in rotation, polar motion, mass redistribution; solar flares versus causal mechanism, independent NASA verification"
+      ],
+      "final_key_verified": false
+    }
+  ],
+  "pending_concepts": [
+    "Full original TG SI Mains 2016, 2019 and 2023; TG SI Prelims 2016, 2018, 2022, 2026; final keys and historical UPSC paper screening; full UPSC and cross-examination 2024–2026 repository audit; exact UPSC 2025 booklet-key match"
+  ],
+  "source_gaps": [
+    "NCERT mirror captions and text available; full visual/edition audits not certified",
+    "Civil offset rules and some map-list associations require final atlas/time-zone database check",
+    "UPSC 2025 official paper and key located but scanned series matching incomplete"
+  ],
+  "additional_untested_topics": [
+    "Geoid/ellipsoid and great-circle geography",
+    "Coordinate conversions and longitude calculations",
+    "Local/standard time and clock offsets",
+    "Solar altitude and shadow calculations",
+    "Calendar rules, twilight and axial variations"
+  ],
+  "current_affairs_through": "Selected sources accessed 2026-12-23; NASA 2024 study is explicitly dated",
+  "sources": [
+    {
+      "id": "ncert6-lat",
+      "name": "NCERT The Earth: Our Habitat, Class VI (legacy), Chapter 2: Globe—Latitudes and Longitudes; text, examples and caption audit, textbook mirror",
+      "url": "https://files.supercop.in/ncert-books/2021/class6/fess202.pdf"
+    },
+    {
+      "id": "ncert6-motion",
+      "name": "NCERT The Earth: Our Habitat, Class VI (legacy), Chapter 3: Motions of the Earth; text, activity boxes and figure captions, textbook mirror",
+      "url": "https://files.supercop.in/ncert-books/2021/class6/fess203.pdf"
+    },
+    {
+      "id": "ncert6-new",
+      "name": "NCERT Exploring Society: India and Beyond, Grade VI, Ch. 1: Locating Places on the Earth (revised, textbook mirror; map, graticule, historical Ujjain meridian, time and IDL)",
+      "url": "https://philoid.com/ncert/chapter/fees101"
+    },
+    {
+      "id": "ncert7-new",
+      "name": "NCERT Curiosity, Grade VII, Ch. 12: Earth, Moon, and the Sun (revised; relevant motion and seasonal sections; textbook mirror)",
+      "url": "https://philoid.com/ncert/chapter/gecu112"
+    },
+    {
+      "id": "ncert9",
+      "name": "NCERT Contemporary India-I, Class IX, Ch. 1: India—Size and Location (textbook mirror)",
+      "url": "https://docs.aglasem.com/view/fa81dc48-3dd5-11ea-bd75-02f21f5619c4"
+    },
+    {
+      "id": "ncert11",
+      "name": "NCERT Fundamentals of Physical Geography, XI, Ch. 8: Solar Radiation, Heat Balance and Temperature (insolation relevant portions)",
+      "url": "https://philoid.com/ncert/chapter/kegy208"
+    },
+    {
+      "id": "pw",
+      "name": "PW OnlyIAS UDAAN Prelims 2026, Physical Geography, 3rd ed., user-provided PDF pp. 15–17: geographic coordinates, Earth rotation, IDL, great circles, latitude/time-zone boxes and UPSC leads; no proprietary pages reproduced",
+      "url": null
+    },
+    {
+      "id": "usno-seasons",
+      "name": "U.S. Naval Observatory: Seasons and Earth’s orbit; length of years, precession and orbital timing",
+      "url": "https://aa.usno.navy.mil/faq/seasons_orbit"
+    },
+    {
+      "id": "usno-dates",
+      "name": "U.S. Naval Observatory seasonal and apsidal dates (1700–2100)",
+      "url": "https://aa.usno.navy.mil/data/Earth_Seasons"
+    },
+    {
+      "id": "usno-day",
+      "name": "U.S. Naval Observatory: lengths of day/night at equinoxes",
+      "url": "https://aa.usno.navy.mil/faq/equinoxes"
+    },
+    {
+      "id": "usno-sidereal",
+      "name": "U.S. Naval Observatory: sidereal time",
+      "url": "https://aa.usno.navy.mil/data/siderealtime"
+    },
+    {
+      "id": "npl",
+      "name": "CSIR–NPL national time display; IST = UTC+05:30",
+      "url": "https://www.nplindia.res.in/clockcode/html/"
+    },
+    {
+      "id": "meridian",
+      "name": "NIOS-linked secondary education material, Indian Standard Meridian: five-state crossing",
+      "url": "https://edustud.nic.in/edu/sm_nios_2025/10_nios_sm_socialscience_2025_eng.pdf#page=51"
+    },
+    {
+      "id": "noaa-idl",
+      "name": "NOAA: International Date Line, 23 September 2026 update",
+      "url": "https://oceanservice.noaa.gov/facts/international-date-line.html"
+    },
+    {
+      "id": "nasa-spin",
+      "name": "NASA, 19 July 2024: studies of climate and Earth rotation; GRACE polar motion, day-length estimates",
+      "url": "https://www.nasa.gov/science-research/earth-science/nasa-funded-studies-explain-how-climate-is-changing-earths-rotation/"
+    },
+    {
+      "id": "nist",
+      "name": "NIST: leap seconds and UT1–UTC",
+      "url": "https://www.nist.gov/pml/time-and-frequency-division/time-services/leap-second-and-ut1-utc-information"
+    },
+    {
+      "id": "tg2016",
+      "name": "TG SI Mains 2016 Set D, Q2, paper mirror (retrieval intermittent)",
+      "url": "https://files.freshersnow.com/wp-content/uploads/2022/04/TS-SI-General-Studies-Paper.pdf"
+    },
+    {
+      "id": "tg2016-alt",
+      "name": "TG SI Mains 2016 time-zone question, corroborating transcription",
+      "url": "https://testbook.com/question-answer/how-many-time-zones-are-there-on-earth--60e3ed0498e9f7316bc56190"
+    },
+    {
+      "id": "tg2026",
+      "name": "TG SI Prelims 29 November 2026 Set Q, Q162, perihelion/aphelion: mirrored paper, printed pp. 46–47; checked in previous chapter audit, OCR incomplete",
+      "url": "https://cdn-images.prepp.in/public/image/Telangana_Police_SI_Prelims_2026_Question_Paper_and_Answer_Key_PDF_Nov_29_2026_compressed_b2f0f70c3d6416a46085f23eaca78189.pdf"
+    },
+    {
+      "id": "upsc2019",
+      "name": "UPSC CSE Prelims 2019 June-solstice question, secondary transcription",
+      "url": "https://questions.examside.com/past-years/civil-services/question/on-21st-june-the-sun-upsc-civil-service-geography-physical-geography-jqy5in7go38ffmex"
+    },
+    {
+      "id": "upsc2025",
+      "name": "UPSC CSE Prelims 2025, three astronomy/geographical-grid questions (secondary transcription; numbering set-dependent)",
+      "url": "https://upscprep.in/pyq/prelims/2025/geography/astronomy-and-earth-sun-system/"
+    },
+    {
+      "id": "upsc-official",
+      "name": "UPSC official 2025 exam page; original papers and keys located, exact series matching pending",
+      "url": "https://www.upsc.gov.in/active-examinations/civil-services-preliminary-examination-2025/"
+    },
+    {
+      "id": "upsc-water",
+      "name": "UPSC 2025 water bodies question: secondary corroboration of three lakes/lagoon positions",
+      "url": "https://aspiran.in/pyq/prelims-2025-gs1/q23/"
+    },
+    {
+      "id": "upsc-key",
+      "name": "UPSC 2025 official answer key located (scanned; not matched to exact booklet series in this audit)",
+      "url": "https://www.upsc.gov.in/uploads/2026/05/AnsKeyCivilServicesP-Exam-2025-GeneralStudies-I-130526-1.pdf"
+    }
+  ],
+  "mcq_model_count": 12,
+  "mcq_counts_by_format": {
+    "Direct": 15,
+    "Multiple statements": 14,
+    "Conceptual": 5,
+    "Numerical": 22,
+    "Application": 7,
+    "Matching": 6,
+    "Assertion–reason": 4,
+    "Incorrect pair": 2,
+    "Map association": 2,
+    "Chronological / spatial order": 2,
+    "Case-based": 3,
+    "Current-static integration": 1
+  },
+  "mcq_count": 83,
+  "limitations": [
+    "Study draft under verification rather than completed source audit.",
+    "Civil time laws and administrative boundaries can change."
+  ],
+  "technical_checks": {
+    "desktop": false,
+    "mobile": false,
+    "navigation": "Static relative links, anchors, catalogue path and preservation of Chapter 1 verified against merged starter",
+    "quiz": "83 question data/ID validation; simulated JavaScript DOM verified answer selection, correct/incorrect feedback, score, saved progress, retry and reset",
+    "browser_limitation": "Chromium wrapper exists but executable is missing; real desktop/mobile rendering and clipping checks could not run. Responsive CSS and scrollable table containers implemented; live device test pending."
+  },
+  "content_review": "Core scientific principles and calculations reviewed; comprehensive full-paper and textbook visual source verification remains open."
+}

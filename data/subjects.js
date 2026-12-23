@@ -40,7 +40,28 @@ window.GS_CATALOG = [
           "TG SI",
           "UPSC CSE"
         ],
-        "status": "planned"
+        "status": "review",
+        "path": "subjects/geography/02-latitude-longitude.html",
+        "keywords": [
+          "latitude",
+          "longitude",
+          "coordinates",
+          "time zones",
+          "IST",
+          "GMT",
+          "UTC",
+          "International Date Line",
+          "solstice",
+          "equinox",
+          "rotation",
+          "revolution",
+          "perihelion",
+          "aphelion",
+          "seasons",
+          "solar altitude",
+          "great circle",
+          "polar motion"
+        ]
       },
       {
         "id": "geography-03",
