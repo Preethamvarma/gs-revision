@@ -1,0 +1,338 @@
+{
+  "chapter_id": "geography-04",
+  "title": "Plate Tectonics, Earthquakes and Volcanoes",
+  "status": "review",
+  "as_of": "2026-12-23",
+  "release": false,
+  "syllabus_mapping": [
+    "TG SI GS: physical geography, Indian geography, general science and disaster awareness",
+    "UPSC CSE Prelims: physical geography, geodynamics, hazards, Indian geography, environment/current affairs"
+  ],
+  "sections": [
+    {
+      "id": "foundations",
+      "title": "1. Earth movements and the evolution of tectonic ideas"
+    },
+    {
+      "id": "drift",
+      "title": "2. Continental drift: evidence, reconstruction and limitations"
+    },
+    {
+      "id": "ocean",
+      "title": "3. Ocean-floor discoveries and sea-floor spreading"
+    },
+    {
+      "id": "plates",
+      "title": "4. Plate tectonics: major plates, forces and boundaries"
+    },
+    {
+      "id": "india",
+      "title": "5. Indian Plate, Himalayas and Deccan volcanism"
+    },
+    {
+      "id": "earthquakes",
+      "title": "6. Earthquakes: causes, focus, waves and depth"
+    },
+    {
+      "id": "measurement",
+      "title": "7. Earthquake measurement and effects"
+    },
+    {
+      "id": "distribution",
+      "title": "8. Seismic belts, India and the current zoning standard"
+    },
+    {
+      "id": "magma",
+      "title": "9. Magma, lava and volcanic products"
+    },
+    {
+      "id": "volcanoes",
+      "title": "10. Types, landforms and distribution of volcanoes"
+    },
+    {
+      "id": "hazards",
+      "title": "11. Volcanic hazard, monitoring and benefits"
+    },
+    {
+      "id": "tsunami",
+      "title": "12. Tsunamis and India's early-warning system"
+    },
+    {
+      "id": "traps",
+      "title": "13. High-value distinctions and examination traps"
+    }
+  ],
+  "ncert_audit": {
+    "editions": [
+      "XI Fundamentals of Physical Geography Chapters 3 & 4",
+      "VII Our Environment Chapter 3, 2024–25 legacy reprint"
+    ],
+    "scope": "Relevant text, accessible figure captions/descriptions, examples, glossary and exercise themes reviewed; original full visual audit and older hazards texts incomplete."
+  },
+  "secondary_reference": {
+    "name": "PW OnlyIAS UDAAN Prelims 2026 Physical Geography, 3rd ed.",
+    "pages_reviewed": "Printed 20–30; PDF 27–37",
+    "scope": "Extracted text, examples, labels and boxes; full figure visual audit pending; non-chapter boxes deferred",
+    "audit_complete": false
+  },
+  "pyq_repository_snapshot": "Five latest referenced Library files materialized and checked 23 Dec 2026; dated 21 Dec 2026",
+  "pyq_files": [
+    "Master_PYQ_Database.csv",
+    "Master_PYQ_Database.xlsx",
+    "PYQ_Concept_Index.csv",
+    "Examination_Coverage_Register.csv",
+    "PYQ_Source_Register.csv"
+  ],
+  "repository_status": {
+    "full_question_papers_processed": 0,
+    "candidate_occurrences": 2,
+    "verified_occurrences": 0,
+    "candidate_concepts": 1,
+    "geography_concepts": 0,
+    "search_targets": 609,
+    "paper_leads": 98,
+    "sources": 119
+  },
+  "pyq_papers_processed": [
+    {
+      "exam": "TG SI Prelims 2018",
+      "locator": "Q160, user 300-PYQ analysis",
+      "themes": [
+        "Mountain types: Etna volcanic, Aravalli old fold, Himalayas young fold, Vosges fault-block; Rhine Graben"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Mains 2023",
+      "locator": "Paper IV Q86 secondary transcription",
+      "themes": [
+        "Gondwana coal-bearing sedimentary system versus Deccan flood basalts, Vindhyan and Cuddapah sedimentary basins"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2018",
+      "locator": "Barren Island, secondary transcription",
+      "themes": [
+        "Barren Island active, Indian Andaman Sea; 1991 was not the final eruption, Narcondam distinction"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2024",
+      "locator": "Official Series A Q3; secondary solution, official key pending",
+      "themes": [
+        "Pyroclastic debris, ash/dust, nitrogen-bearing species and sulfur compounds as volcanic products; gas composition and hazards"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2025",
+      "locator": "Official Series A Q22, Q25; official final key C for both",
+      "themes": [
+        "Andean countries including all seven and excluded Brazil/Paraguay; matched ancient rock belts Brazil–West Africa, textbook Ghana gold placer link, Gondwana glacial sediments and associated fossil evidence"
+      ],
+      "final_key_verified": true
+    }
+  ],
+  "pending_concepts": [
+    "Full official TG SI 2016/2019/2023 Mains and 2016/2018/2022/2026 Prelims audit",
+    "UPSC 2018/2024 key matching; full historical and 2024–26 paper screening",
+    "State PCS, SSC, RRB, APFC and all other 2024–26 source audits not complete"
+  ],
+  "source_gaps": [
+    "No complete cross-exam concept index; no geography records in repository.",
+    "No official final key authenticated for TG SI questions; UPSC 2024 official occurrence checked but final key not matched.",
+    "Original NCERT/PW illustrations not exhaustively visually compared; no exhaustive hazard-specific regional source or current affairs audit."
+  ],
+  "additional_untested_topics": [
+    "History of plate tectonics and mantle forces",
+    "Fossil distributions, rift progression, rate calculation, plate classifications, faults and collisions",
+    "Earthquake mechanisms, depth, waves and magnitude/intensity",
+    "Seismic zones and hazard mitigation",
+    "Magma chemistry, melting, lava/tephra types and volcanism",
+    "Hotspots, landform classification, volcano monitoring and tsunami speed/early warning"
+  ],
+  "current_affairs_through": "Selected source checks 2026-12-23; BIS withdrawal March 2026 and Barren Island Dec 2025 observation date explicitly stated",
+  "sources": [
+    {
+      "id": "ncert4",
+      "name": "NCERT XI Fundamentals of Physical Geography, Chapter 4 Distribution of Oceans and Continents; accessible chapter text, diagrams/captions, exercises and examples via mirror",
+      "url": "https://philoid.com/ncert/chapter/kegy204"
+    },
+    {
+      "id": "ncert3",
+      "name": "NCERT XI Fundamentals of Physical Geography, Chapter 3 Interior of Earth, earthquake effects, waves, volcano classifications and intrusions (mirror)",
+      "url": "https://philoid.com/ncert/chapter/kegy203"
+    },
+    {
+      "id": "ncert7",
+      "name": "NCERT VII Our Environment, Chapter 3 Our Changing Earth, 2024–25 reprint, relevant glossary, activities, captions and figures (mirror)",
+      "url": "https://ncert24.com/assets/ots/pdf/ncert-books-class-7-social-science-our-environment-chapter-3.pdf"
+    },
+    {
+      "id": "pw",
+      "name": "PW OnlyIAS UDAAN Prelims 2026 Physical Geography, 3rd edition, user-provided 7. Physical Geography.pdf, printed pp. 20–30 (PDF pp. 27–37), relevant tables, examples, PW Plus boxes and figure labels from extracted text",
+      "url": null
+    },
+    {
+      "id": "usgs-develop",
+      "name": "USGS This Dynamic Earth: development of plate tectonics, magnetic anomalies and spreading",
+      "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+    },
+    {
+      "id": "usgs-movement",
+      "name": "USGS This Dynamic Earth: boundaries and motion",
+      "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    },
+    {
+      "id": "usgs-hima",
+      "name": "USGS: Himalayas and continental collision, rounded textbook timescale",
+      "url": "https://pubs.usgs.gov/gip/dynamic/himalaya.html"
+    },
+    {
+      "id": "usgs-forces",
+      "name": "USGS: driving forces and historical context",
+      "url": "https://pubs.usgs.gov/gip/dynamic/unanswered.html"
+    },
+    {
+      "id": "deccan",
+      "name": "Geological Society of America, 2020: Deccan volcanism and plate-velocity debates",
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article/48/12/1169/588493/Indo-Atlantic-plate-accelerations-around-the"
+    },
+    {
+      "id": "india-drift",
+      "name": "Indian National Science Academy, 2016: India’s northward drift and Deccan province",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/PINSA/2016_Art39.pdf"
+    },
+    {
+      "id": "depth",
+      "name": "USGS: earthquake focal-depth classification",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/determining-depth-earthquake"
+    },
+    {
+      "id": "magnitude",
+      "name": "USGS: magnitude, energy and shaking intensity",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+    },
+    {
+      "id": "seismic2016",
+      "name": "CSIR-CBRI Earthquake Resistant Cover; IS 1893:2016 zonation explanation",
+      "url": "https://cbri.res.in/wp-content/uploads/2021/09/Simplified-Guidelines-1244-1_FINAL.pdf#page=34"
+    },
+    {
+      "id": "moes",
+      "name": "Ministry of Earth Sciences reply via PIB, 2026 (withdrawal in March 2026, 2016 standard and NCS monitoring)",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2247533&lang=2&reg=48"
+    },
+    {
+      "id": "moes2025",
+      "name": "Earlier parliamentary reply on revised zonation; historical only, superseded by withdrawal",
+      "url": "https://www.moes.gov.in/sites/default/files/2826English.pdf"
+    },
+    {
+      "id": "volcano-hazard",
+      "name": "USGS volcanic hazards and monitoring",
+      "url": "https://pubs.usgs.gov/fs/2018/3075/fs2018-3075.pdf"
+    },
+    {
+      "id": "volcano-gas",
+      "name": "USGS gas sampling and volcanic emissions",
+      "url": "https://www.usgs.gov/observatories/calvo/news/taking-mystery-out-volcanic-gas-sampling"
+    },
+    {
+      "id": "volcano-faq",
+      "name": "USGS volcano FAQ, magma, volatiles and unrest",
+      "url": "https://volcanoes.usgs.gov/vsc/file_mngr/file-85/VolcanoFAQs_05102013.pdf"
+    },
+    {
+      "id": "barren",
+      "name": "Smithsonian Global Volcanism Program, Barren Island weekly report 24–30 Dec 2025",
+      "url": "https://volcano.si.edu/showreport.cfm?wvar=GVP.WVAR20251224-260010"
+    },
+    {
+      "id": "narcondam",
+      "name": "Smithsonian Global Volcanism Program, Narcondam last known eruption",
+      "url": "https://volcano.si.edu/volcano.cfm?vn=260001"
+    },
+    {
+      "id": "noaa",
+      "name": "NOAA tsunami propagation and depth/speed relationship",
+      "url": "https://www.noaa.gov/jetstream/tsunamis/tsunami-propagation"
+    },
+    {
+      "id": "noaa2",
+      "name": "NOAA tsunami causes, warnings and wave behavior",
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/tsunamis"
+    },
+    {
+      "id": "incois",
+      "name": "INCOIS national tsunami warning system and standard operating procedure",
+      "url": "https://tsunami.incois.gov.in/TEWS/dsssop.jsp"
+    },
+    {
+      "id": "incois2007",
+      "name": "Lok Sabha reply: centre inaugurated 15 October 2007",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/559175/1/58682.pdf"
+    },
+    {
+      "id": "tg-prelims",
+      "name": "User-provided TG_SI_GS_PYQ_300_Analysis.csv, 2016/2018/2022, 300 selected question records; full official keys not authenticated",
+      "url": null
+    },
+    {
+      "id": "tg-mains",
+      "name": "TG SI Mains 2023 geography secondary transcription, Q86 Gondwana vs Deccan and other rock systems",
+      "url": "https://learnwithanil.in/ts-police-si/subjects/ts-police-si-geography-pyqs.html"
+    },
+    {
+      "id": "upsc2018",
+      "name": "UPSC CSE 2018 Barren Island question, secondary reproduction; exact series/final key not matched",
+      "url": "https://www.preplord.com/upsc-pyq/question/consider-the-following-statements-which-of-the-statements-upsc-2018-q85"
+    },
+    {
+      "id": "upsc2024",
+      "name": "UPSC CSE 2024 official GS I paper, Series A Q3, volcanic products",
+      "url": "https://cms.upsc.gov.in/uploads/2026/07/general-studies-paper-i-4-1.pdf"
+    },
+    {
+      "id": "upsc2024ans",
+      "name": "2024 volcanic products question secondary solution; official final key not matched",
+      "url": "https://www.habitatias.com/upsc/prelims-decoded/pyq/consider-the-following-1-pyroclastic-debris-2-ash-and-dust-3-nitrogen-compounds-4-sulphur-compounds-how-many-of-the-above-are-products-of-volcanic-eruptions-2024-q93/"
+    },
+    {
+      "id": "upsc2025",
+      "name": "UPSC CSE 2025 official GS I Series A Q22 (Andes) and Q25 (drift evidence)",
+      "url": "https://upsc.gov.in/uploads/2026/07/QP-CSP-25-GENERAL-STUDIES-PAPER-I-26052025.pdf#page=11"
+    },
+    {
+      "id": "upsc2025key",
+      "name": "UPSC CSE 2025 official GS I final answer key, Series A Q22 C and Q25 C",
+      "url": "https://www.upsc.gov.in/uploads/2026/05/AnsKeyCivilServicesP-Exam-2025-GeneralStudies-I-130526-1.pdf#page=1"
+    }
+  ],
+  "mcq_count": 90,
+  "mcq_model_count": 11,
+  "mcq_counts_by_format": {
+    "Direct": 18,
+    "Chronological": 3,
+    "Matching": 13,
+    "Multiple statements": 16,
+    "Conceptual": 12,
+    "Application": 6,
+    "Assertion–reason": 4,
+    "Numerical": 6,
+    "Case-based": 6,
+    "Incorrect pair": 4,
+    "Static–current": 2
+  },
+  "technical_checks": {
+    "desktop": false,
+    "mobile": false,
+    "responsive_css": "Inherited common responsive CSS and scrollable tables; static inspection only; real browser binary unavailable",
+    "navigation": "PASS: local links/IDs and all catalogue paths resolve in merged starter + Chapters 1–4; previous files byte-identical except index/catalogue",
+    "quiz": "PASS: 90 unique, four options, valid correct indexes, balanced answer distribution; simulated DOM tested correct/incorrect feedback, progress persistence, retry, reset",
+    "browser_test_limitation": "Chromium launch failed because browser executable was missing; no rendered viewport testing completed"
+  },
+  "content_review": "Core tectonics, hazard and current claims cross-checked with named NCERT, PW, USGS, MoES/PIB, NOAA and INCOIS sources; review label retained for coverage limitations."
+}

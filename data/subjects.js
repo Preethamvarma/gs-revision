@@ -104,7 +104,33 @@ window.GS_CATALOG = [
           "TG SI",
           "UPSC CSE"
         ],
-        "status": "planned"
+        "status": "review",
+        "path": "subjects/geography/04-plate-tectonics-earthquakes-volcanoes.html",
+        "keywords": [
+          "Wegener",
+          "Pangaea",
+          "Gondwana",
+          "Panthalassa",
+          "continental drift",
+          "Hess",
+          "magnetic stripes",
+          "plate tectonics",
+          "subduction",
+          "rift",
+          "Afar",
+          "Himalayas",
+          "Deccan Traps",
+          "earthquake",
+          "Richter",
+          "Mercalli",
+          "NCS",
+          "BIS seismic zone",
+          "volcano",
+          "Barren Island",
+          "Narcondam",
+          "tsunami",
+          "INCOIS"
+        ]
       },
       {
         "id": "geography-05",
