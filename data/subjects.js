@@ -180,7 +180,29 @@ window.GS_CATALOG = [
           "TG SI",
           "UPSC CSE"
         ],
-        "status": "planned"
+        "status": "review",
+        "path": "subjects/geography/06-atmosphere-insolation-temperature.html",
+        "keywords": [
+          "atmosphere",
+          "troposphere",
+          "stratosphere",
+          "mesosphere",
+          "thermosphere",
+          "exosphere",
+          "ionosphere",
+          "ozone",
+          "dust",
+          "water vapour",
+          "insolation",
+          "solar radiation",
+          "albedo",
+          "heat budget",
+          "temperature",
+          "isotherms",
+          "lapse rate",
+          "inversion",
+          "greenhouse effect"
+        ]
       },
       {
         "id": "geography-07",
