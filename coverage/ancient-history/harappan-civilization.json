@@ -1,0 +1,19 @@
+{
+  "chapter_id": "ancient-history-04",
+  "title": "Indus Valley Civilization",
+  "status": "demonstration",
+  "as_of": "2026-12-21",
+  "section_scope": "Selected archaeological discoveries and craft production at Lothal and comparison with other Harappan sites",
+  "ncert_audit_complete": false,
+  "ncert": ["Class XII Themes in Indian History, Part I, Theme 1 (selected material)"],
+  "secondary_reference": "R. S. Sharma, India's Ancient Past — full audit pending",
+  "sources": ["ASI Lothal archaeological museum", "UNESCO Lothal tentative list", "UNESCO Dholavira World Heritage listing", "NIOS History Lesson 3", "NCERT selected chapter material"],
+  "pyq_repository_snapshot": "2026-12-21",
+  "concept_ids": ["CON-000000001"],
+  "verified_occurrences": 0,
+  "candidate_occurrences": 2,
+  "mcq_models": 4,
+  "mcqs": 4,
+  "limitations": ["Not the full chapter", "Complete NCERT and secondary reference audit pending", "Original examination paper and official answer-key authentication pending"],
+  "release": false
+}
