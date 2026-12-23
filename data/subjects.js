@@ -70,7 +70,32 @@ window.GS_CATALOG = [
           "TG SI",
           "UPSC CSE"
         ],
-        "status": "planned"
+        "status": "review",
+        "path": "subjects/geography/03-earth-interior-rocks-minerals.html",
+        "keywords": [
+          "crust",
+          "mantle",
+          "core",
+          "Moho",
+          "Gutenberg",
+          "Lehmann",
+          "lithosphere",
+          "asthenosphere",
+          "seismic waves",
+          "isostasy",
+          "geodynamo",
+          "minerals",
+          "Mohs",
+          "igneous",
+          "sedimentary",
+          "metamorphic",
+          "rock cycle",
+          "porosity",
+          "permeability",
+          "lignite",
+          "rare earth elements",
+          "NCMM"
+        ]
       },
       {
         "id": "geography-04",

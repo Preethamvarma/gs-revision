@@ -1,0 +1,388 @@
+{
+  "chapter_id": "geography-03",
+  "title": "Interior of the Earth, Rocks and Minerals",
+  "status": "review",
+  "as_of": "2026-12-23",
+  "release": false,
+  "syllabus_mapping": [
+    "TG SI GS: physical and Indian geography, general science and geology factual/application models",
+    "UPSC CSE Prelims: physical geography, geology, minerals, groundwater and current resource/technology developments"
+  ],
+  "sections": [
+    {
+      "id": "evidence",
+      "title": "1. How we know Earth's interior"
+    },
+    {
+      "id": "layers",
+      "title": "2. Earth's compositional layers: crust, mantle and core"
+    },
+    {
+      "id": "mechanics",
+      "title": "3. Mechanical layers, discontinuities and isostasy"
+    },
+    {
+      "id": "seismic",
+      "title": "4. Seismic waves as a probe of the interior"
+    },
+    {
+      "id": "magnetism",
+      "title": "5. Earth's magnetic field and the geodynamo"
+    },
+    {
+      "id": "minerals",
+      "title": "6. Elements, minerals and physical identification"
+    },
+    {
+      "id": "families",
+      "title": "7. Major mineral families and economically important examples"
+    },
+    {
+      "id": "igneous",
+      "title": "8. Igneous rocks: cooling, composition and intrusive forms"
+    },
+    {
+      "id": "sedimentary",
+      "title": "9. Sedimentary rocks, fossils and coal formation"
+    },
+    {
+      "id": "water",
+      "title": "10. Porosity, permeability and the groundwater connection"
+    },
+    {
+      "id": "metamorphic",
+      "title": "11. Metamorphic rocks: heat, pressure, fluids and texture"
+    },
+    {
+      "id": "cycle",
+      "title": "12. Rock cycle, geological time and Indian examples"
+    },
+    {
+      "id": "current",
+      "title": "13. Mineral science and recent developments"
+    }
+  ],
+  "ncert_audit": {
+    "editions": [
+      "Legacy VII Our Environment Chapter 2",
+      "XI Fundamentals of Physical Geography Chapter 3",
+      "Legacy XI Fundamentals of Physical Geography Chapter 5 Minerals and Rocks",
+      "X Contemporary India-II Chapter 5 indexed occurrence extract"
+    ],
+    "scope": "Relevant accessible text, glossary, captions, boxes, exercise themes and archived outline checked; exhaustive original textbook edition and visual-figure audit pending. Earthquakes/volcano classification and mineral resource distribution reserved for their assigned chapters."
+  },
+  "secondary_reference": {
+    "name": "PW OnlyIAS UDAAN Prelims 2026 Physical Geography (3rd ed.)",
+    "pages_reviewed": "PDF pp. 17–18, 23–27 relevant portions; pp. 18–30 inspected for chapter boundaries",
+    "audit_complete": false,
+    "scope": "Text-only relevant contents, examples, comparisons/boxes; figures not exhaustively visually audited."
+  },
+  "pyq_repository_snapshot": "Latest available versions dated 2026-12-21; rechecked 2026-12-23",
+  "pyq_files": [
+    "Master_PYQ_Database.csv",
+    "Master_PYQ_Database.xlsx",
+    "PYQ_Concept_Index.csv",
+    "Examination_Coverage_Register.csv",
+    "PYQ_Source_Register.csv"
+  ],
+  "repository_status": {
+    "full_question_papers_processed": 0,
+    "candidate_occurrences": 2,
+    "verified_occurrences": 0,
+    "candidate_concepts": 1,
+    "geography_concepts": 0,
+    "search_targets": 609,
+    "paper_leads": 98,
+    "sources": 119
+  },
+  "pyq_papers_processed": [
+    {
+      "exam": "TG SI Prelims 2016",
+      "locator": "Q155, mirror and user 300-PYQ file",
+      "themes": [
+        "Mineral-state pairing: Madhya Pradesh manganese, Odisha nickel, Rajasthan lead-zinc, Telangana historical asbestos occurrence; distinction of resources from production"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Prelims 2018",
+      "locator": "Q154 and 156, user 300-PYQ file (source leads)",
+      "themes": [
+        "Zawar zinc/lead-zinc; options mica, coal, gold",
+        "Regur soil and basalt; moisture retention is not the causal reason for basaltic origin; clay-rich properties"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Prelims 2022",
+      "locator": "Q145, user analysis and secondary transcription",
+      "themes": [
+        "Namchik–Namphuk coalfield, Arunachal Pradesh (comparative coal geography cross-link)"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "TG SI Mains 2023",
+      "locator": "Paper IV Q10, Q61, Q85, Q86; transcriptions",
+      "themes": [
+        "Lignite versus gypsum, gravel and sandstone; organic, chemical and clastic sediments; coal grades",
+        "Ramgarh coalfield, Jharkhand; Gondwana versus Deccan Trap, Vindhyan and Cuddapah; copper Rajasthan resource rank with dated IBM data"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "SSC CGL Tier I, 18 Sep 2024 Shift 3",
+      "locator": "GA Q25 / ID 630680302921; paper mirror and answer transcription",
+      "themes": [
+        "Hornblende amphibole double-chain silicate and aggregate usage; olivine isolated tetrahedra; shale rock; geyserite opaline silica"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2025",
+      "locator": "Chalk/clay question (Q28 secondary numbering)",
+      "themes": [
+        "Porosity vs permeability, chalk and clay, matrix vs fractures, water storage and movement, aquifer application"
+      ],
+      "final_key_verified": false
+    },
+    {
+      "exam": "UPSC CSE Prelims 2026",
+      "locator": "Set C Q50, reproduced paper and secondary key",
+      "themes": [
+        "Rare earths are 17, not 13; technology applications; NCMM launched 2025; China leads mine production, India is not second; dated USGS 2025 estimates"
+      ],
+      "final_key_verified": false
+    }
+  ],
+  "pending_concepts": [
+    "Official full TG SI 2016/2019/2023 Mains and 2016/2018/2022/2026 Prelims paper and key audit",
+    "UPSC historical and 2024–26 complete GS screening; 2025 and 2026 booklet-series/key matching",
+    "Other State PCS, SSC, RRB and government exam 2024–26 complete paper/key audits; SSC 2024 targeted lead only",
+    "Dedicated later audit of full state-wise resource geography and commodity production/reserve rankings",
+    "UPSC 2025 continental-drift ancient rock/Gondwana evidence assigned to Chapter 4"
+  ],
+  "source_gaps": [
+    "Legacy XI Minerals and Rocks original NCERT complete figure/box artwork not accessible through original direct URL; textbook mirror and study outline used. NCERT X indexed extract only.",
+    "Official final keys not individually authenticated against exact booklet series.",
+    "Some geological numerical values and textbook mineral percentages are approximations; deep structure is inferred not directly sampled."
+  ],
+  "additional_untested_topics": [
+    "Sources of interior evidence",
+    "Mechanical vs compositional layers and discontinuities",
+    "Seismic elasticity and geophysical inferences",
+    "Isostasy and magnetic dynamo",
+    "Silicates, mineral identification and Mohs hardness",
+    "Mineral occurrence and ore–metal combinations",
+    "Igneous textures and intrusions",
+    "Sedimentary processes and organic-chemical-clastic distinctions",
+    "Permeability/porosity, metamorphic textures and protoliths, rock cycle and relative dating",
+    "Carbon mineralisation and critical mineral mission"
+  ],
+  "current_affairs_through": "Selected official data and studies accessed 2026-12-23, dated within notes",
+  "sources": [
+    {
+      "id": "s-ncert7",
+      "name": "NCERT Our Environment Class VII legacy Chapter 2 Inside Our Earth (2020–21, text, glossary, caption, activity, exercise and volume/density boxes; mirror)",
+      "url": "https://files.supercop.in/ncert-books/2021/class7/gess202.pdf"
+    },
+    {
+      "id": "s-ncert11",
+      "name": "NCERT Fundamentals of Physical Geography XI Chapter 3 Interior of the Earth (direct/indirect evidence, seismic waves, structure, relevant intrusive forms; mirror; remaining hazards and volcanism in Chapter 4)",
+      "url": "https://philoid.com/ncert/chapter/kegy203"
+    },
+    {
+      "id": "s-ncertlegacy",
+      "name": "NCERT Fundamentals of Physical Geography legacy XI Chapter 5 Minerals and Rocks, now removed from rationalised edition in this numbering; archived text via mirror",
+      "url": "https://www.studiestoday.com/download-book/ncert-class-11-geography-minerals-and-rocks-179013.html"
+    },
+    {
+      "id": "s-ncertlegacy-notes",
+      "name": "Legacy Chapter 5 study outline including physical-property checklist and crustal abundance chart; supplementary cross-check, not original artwork",
+      "url": "https://arpitclasses.in/wp-content/uploads/2023/03/NCERT-Notes-Class-11-Geography-5.-Minerals-and-Rocks.pdf"
+    },
+    {
+      "id": "s-ncert10",
+      "name": "NCERT Contemporary India-II Class X Chapter 5 Minerals and Energy Resources (occurrence and resource distinction; indexed relevant extract, complete resource audit deferred)",
+      "url": "https://www.ncert.nic.in/textbook/pdf/jess105.pdf#page=2"
+    },
+    {
+      "id": "s-pw",
+      "name": "PW OnlyIAS UDAAN Prelims 2026 Physical Geography 3rd edition, user-provided: PDF pp. 17–18 (geomagnetic field), 23–27 (interior, isostasy, composition, mineral families, rocks, rock cycle); text-only review",
+      "url": null
+    },
+    {
+      "id": "s-usgsinterior",
+      "name": "USGS Interior of the Earth: Earth layers, density, seismic propagation and history",
+      "url": "https://pubs.usgs.gov/gip/interior/"
+    },
+    {
+      "id": "s-kola",
+      "name": "Scientific review (Communications Earth & Environment, 2026) on ultradeep drilling: Kola 12,262 m, drilling trajectory and crustal conditions",
+      "url": "https://www.nature.com/articles/s43247-026-03246-z"
+    },
+    {
+      "id": "s-iodp",
+      "name": "IODP ocean-drilling programme history",
+      "url": "https://iodp.org/about-iodp/history"
+    },
+    {
+      "id": "s-asthe",
+      "name": "USGS FAQ: Are tectonic plates floating on magma? Predominantly solid mantle and liquid outer core",
+      "url": "https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma"
+    },
+    {
+      "id": "s-iso",
+      "name": "USGS isostasy models, Airy and Pratt",
+      "url": "https://pubs.usgs.gov/of/1995/0479/report.pdf#page=12"
+    },
+    {
+      "id": "s-gradient",
+      "name": "USGS Bulletin 2195: example geothermal gradient and its variability",
+      "url": "https://pubs.usgs.gov/bul/2195/bul2195.pdf#page=54"
+    },
+    {
+      "id": "s-shadow",
+      "name": "EarthScope seismic shadow zones, modern phase-dependent model values",
+      "url": "https://ngf.earthscope.org/hq/inclass/animation/seismic_shadow_zone_basic_introduction"
+    },
+    {
+      "id": "s-tomography",
+      "name": "EarthScope seismic tomography and wave types",
+      "url": "https://www.earthscope.org/what-is/seismology/seismic-tomography/"
+    },
+    {
+      "id": "s-mag",
+      "name": "USGS introduction to geomagnetism, core dynamo and secular variation",
+      "url": "https://www.usgs.gov/programs/geomagnetism/introduction-geomagnetism"
+    },
+    {
+      "id": "s-rockmin",
+      "name": "USGS distinction between rocks and minerals",
+      "url": "https://www.usgs.gov/faqs/what-difference-between-a-rock-and-a-mineral/"
+    },
+    {
+      "id": "s-rocks",
+      "name": "USGS Collecting Rocks: igneous, sedimentary and metamorphic rock grouping",
+      "url": "https://pubs.usgs.gov/gip/collect1/collectgip.html"
+    },
+    {
+      "id": "s-meta",
+      "name": "USGS metamorphic rocks: temperature, pressure, fluids and mineral recrystallisation",
+      "url": "https://www.usgs.gov/faqs/what-are-metamorphic-rocks"
+    },
+    {
+      "id": "s-mohs",
+      "name": "US National Park Service Mohs hardness scale and diagnostic approach",
+      "url": "https://www.nps.gov/articles/mohs-hardness-scale.htm"
+    },
+    {
+      "id": "s-water",
+      "name": "USGS aquifers and groundwater, porosity/permeability",
+      "url": "https://www.usgs.gov/water-science-school/science/aquifers-and-groundwater"
+    },
+    {
+      "id": "s-frac",
+      "name": "USGS 2025 factors affecting water-bearing fractures and effective porosity",
+      "url": "https://pubs.usgs.gov/publication/sir20255044/full"
+    },
+    {
+      "id": "s-carbon",
+      "name": "USGS 2018 feasibility report on CO₂ mineralisation including basalt and silicate reactions",
+      "url": "https://pubs.usgs.gov/sir/2018/5079/sir20185079.pdf"
+    },
+    {
+      "id": "s-ree",
+      "name": "USGS Rare Earths Statistics and Information: 17 elements, economic minerals and uses",
+      "url": "https://www.usgs.gov/centers/national-minerals-information-center/rare-earths-statistics-and-information"
+    },
+    {
+      "id": "s-ree2026",
+      "name": "USGS Mineral Commodity Summaries 2026: estimated 2025 mine production in rare-earth-oxide equivalent",
+      "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf#page=2"
+    },
+    {
+      "id": "s-ncmm",
+      "name": "PIB Cabinet release, National Critical Mineral Mission 29 January 2025",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097309&lang=2&reg=48"
+    },
+    {
+      "id": "s-copper",
+      "name": "IBM Indian Minerals Yearbook 2024, copper inventory dated 1 April 2020",
+      "url": "https://ibm.gov.in/writereaddata/files/17690756386971f3b675b8aFINAL_IMYB2024_as_on_21.01.2026.pdf#page=299"
+    },
+    {
+      "id": "s-asbestos",
+      "name": "GSI Geology and Mineral Resources of Telangana, historical occurrence annexure (mirror, district boundaries at time of publication)",
+      "url": "https://fliphtml5.com/zjbam/wboa/Geology_and_Mineral_Resources_of_Telangana_MISCELLANEOUS_PUBLICATION_NO._30_PART_-_VIII_A%2C_First_Edition/57/"
+    },
+    {
+      "id": "s-coal",
+      "name": "Ministry of Coal, draft National Coal Logistics Plan 2022, Jharkhand coalfields",
+      "url": "https://www.coal.gov.in/sites/default/files/2022-06/29-06-2022-Draft-National-Coal-Logistics-plan.pdf#page=95"
+    },
+    {
+      "id": "s-tg2016",
+      "name": "TG SI Prelims 2016, Q155 mineral/state matching (paper mirror and independently checked location examples)",
+      "url": "https://brollyexamprep.com/previous-papers/telangana-police-si/ts-si-prelims-2016-question-paper.pdf#page=44"
+    },
+    {
+      "id": "s-older",
+      "name": "User-provided TG_SI_GS_PYQ_300_Analysis.csv; 2016, 2018 and 2022 selected question records, not full authenticated keys",
+      "url": null
+    },
+    {
+      "id": "s-tg2023",
+      "name": "TG SI Mains 2023 Paper IV Q10, Q61, Q85, Q86 and 2022 Q145 (transcriptions; original booklet and final key series matching pending)",
+      "url": "https://learnwithanil.in/ts-police-si/subjects/ts-police-si-geography-pyqs.html"
+    },
+    {
+      "id": "s-tg2023b",
+      "name": "2023 Q10 corroborating transcription, 1–50 TG Studies",
+      "url": "https://tsstudies.blogspot.com/2023/04/ts-si-mains-exam-2023-general-studies-question-paper-with-key.html"
+    },
+    {
+      "id": "s-ssc",
+      "name": "SSC CGL Tier I, 18 September 2024 Shift 3, General Awareness Q25, question ID 630680302921, mirrored paper",
+      "url": "https://cdn-images.prepp.in/public/image/SSC_CGL_2024_September_18_Tier_1_English_Question_Paper_and_Answer_Key_Shift_3__c67866d62a934ac36e08d7b451ab3685.pdf#page=19"
+    },
+    {
+      "id": "s-upsc25",
+      "name": "UPSC CSE Prelims 2025 chalk/clay question, secondary paper transcription Q28 set-dependent",
+      "url": "https://upscprep.in/pyq/prelims/2025/geography/physical-geography-and-geomorphology/"
+    },
+    {
+      "id": "s-upsc26",
+      "name": "UPSC CSE Prelims 2026 Set C Q50 REE/NCMM secondary paper reproduction and solution; official answer key not individually matched",
+      "url": "https://d1xzxglpo1zn8i.cloudfront.net/upsc-prelims-2026-answer-key/UPSC-Prelims-2026-Answer-Key-Set-C-SuperKalam.pdf#page=70"
+    }
+  ],
+  "mcq_model_count": 12,
+  "mcq_counts_by_format": {
+    "Direct": 19,
+    "Multiple statements": 23,
+    "Numerical": 3,
+    "Assertion–reason": 6,
+    "Conceptual": 8,
+    "Matching": 11,
+    "Incorrect pair": 6,
+    "Chronological / spatial order": 5,
+    "Case-based": 7,
+    "Application": 8,
+    "Map association": 2,
+    "Current-static integration": 2
+  },
+  "mcq_count": 100,
+  "limitations": [
+    "Study draft under verification, not certified complete.",
+    "Question occurrences are targeted leads, not full repository coverage."
+  ],
+  "technical_checks": {
+    "desktop": false,
+    "mobile": false,
+    "navigation": "Static links/anchors and catalogue validated in merged starter with Chapters 1 and 2 byte-identical; JS syntax passed.",
+    "quiz": "All 100 distinct prompts, four unique choices, answer and explanation; 25 correct options in each position. Simulated JS DOM tested correct and incorrect selection, scoring, saved answers, retry and reset.",
+    "browser_limitation": "Desktop/mobile rendering not completed because Chromium wrapper points to missing executable; responsive CSS and mobile-scroll table containers included."
+  },
+  "content_review": "Core scientific principles, standard rock/mineral associations, calculations and dated current facts cross-checked against identified references; full source audit remains open."
+}
