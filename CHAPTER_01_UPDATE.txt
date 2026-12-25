@@ -1,5 +1,3 @@
-Strike Goal | Geography Chapter 01
+Strike Goal | Geography Chapter 01 (revised)
 
-Extract at the root of the existing repository (same directory as index.html). Upload the notes folder and three files inside strike. Replace the existing strike/catalog.js with the included one. This assumes the clean starter catalogue with no other chapter entries. If you already added other entries, merge the Geography chapter object into your current catalogue instead. Do not upload the ZIP itself. Homepage and existing assets remain unchanged.
-
-Chapter content and practice: notes/geography/01-locating-places.html. Read the sources and coverage report at the end. The layout uses responsive CSS. All 24 questions, both feedback paths and reset were checked with a simulated DOM. A live browser render was not possible because the local browser executable is missing.
+Extract the ZIP. Upload notes/geography/01-locating-places.html and strike/reader.css to the matching repository paths, replacing the previous files. If Chapter 1 has not been added to your homepage yet, upload strike/catalog.js too. If you have since added other chapters or tests, retain your current catalogue and merge only the Chapter 1 entry if needed. No changes to the homepage or Test Series are required. The old quiz.js file, if uploaded before, is unused by the revised chapter and can be retained.
