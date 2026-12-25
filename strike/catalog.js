@@ -1,5 +1,5 @@
 const subjects = [
-  {"id": "geography", "title": "Physical, Indian and World Geography", "chapters": []},
+  {"id": "geography", "title": "Physical, Indian and World Geography", "chapters": [{"title":"01. Locating Places on the Earth","path":"notes/geography/01-locating-places.html"}]},
   {"id": "polity", "title": "Indian Polity and Governance", "chapters": []},
   {"id": "economy", "title": "Indian Economy and Agriculture", "chapters": []},
   {"id": "ancient-history", "title": "Ancient Indian History", "chapters": []},
