@@ -1,0 +1,8 @@
+STRIKE GOAL – CHAPTER 2 UPDATE
+
+1. Extract this ZIP.
+2. In the existing GitHub Pages repository, upload notes/geography/02-oceans-and-continents.html to the same notes/geography folder where Chapter 1 is stored.
+3. Replace strike/catalog.js with the included file (it lists BOTH chapters).
+4. Commit the two files. No need to replace index.html, reader.css, Chapter 1 or the Test Series.
+
+The chapter requires no backend, external libraries, images or build step. The diagrams are contained inside the HTML.
