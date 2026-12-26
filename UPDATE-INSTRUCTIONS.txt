@@ -1,8 +1,13 @@
-STRIKE GOAL – CHAPTER 2 UPDATE
+STRIKE GOAL — GEOGRAPHY CHAPTER 03
+Landforms and Life
 
 1. Extract this ZIP.
-2. In the existing GitHub Pages repository, upload notes/geography/02-oceans-and-continents.html to the same notes/geography folder where Chapter 1 is stored.
-3. Replace strike/catalog.js with the included file (it lists BOTH chapters).
-4. Commit the two files. No need to replace index.html, reader.css, Chapter 1 or the Test Series.
+2. In your existing GitHub repository, add:
+   notes/geography/03-landforms-and-life.html
+3. Replace:
+   strike/catalog.js
+4. Commit the changes. GitHub Pages will publish according to your configured workflow.
 
-The chapter requires no backend, external libraries, images or build step. The diagrams are contained inside the HTML.
+Keep the existing index.html, Chapters 01 and 02, all shared styles and scripts,
+and Test Series files unchanged. The updated catalogue contains all three
+Geography chapters. No new dependency, configuration or external asset is required.

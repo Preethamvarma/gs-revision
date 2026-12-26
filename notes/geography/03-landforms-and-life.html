@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landforms and Life | Strike Goal</title>
+<link rel="stylesheet" href="../../strike/reader.css"><link rel="icon" href="../../strike/mark.svg">
+<style>
+.land-diagram svg{display:block;width:100%;height:auto;max-width:660px;margin:auto}
+.peak-chart{display:grid;gap:10px;margin:12px 0}
+.peak-row{display:grid;grid-template-columns:minmax(118px,155px) minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
+.peak-track{height:25px;background:#edf2ef;border-radius:5px;position:relative;overflow:hidden}
+.peak-track span{position:absolute;left:0;top:0;bottom:0;background:#97bbac;border-radius:5px}
+.peak-track b{position:absolute;inset:0;display:flex;justify-content:flex-end;align-items:center;padding-right:7px;font-size:13px;color:#203c37}
+.world-map{overflow-x:auto;border:1px solid #d8e3de;border-radius:8px;background:#d4eaf3}
+.world-map svg{display:block;width:100%;min-width:580px;height:auto}
+.map-key{display:grid;grid-template-columns:1fr 1fr;gap:6px 16px;margin-top:12px;font-size:14px}
+.map-key p{display:flex;align-items:baseline;gap:6px;margin:0}
+.map-key b{display:inline-grid;place-items:center;border-radius:50%;width:24px;height:24px;flex:0 0 24px;color:white;font-size:12px}
+.map-key .m{background:#9b552f}.map-key .p{background:#745b8c}.map-key .r{background:#13736b}
+.river-direction{display:flex;align-items:center;justify-content:space-between;margin:8px 0;font-size:13px;color:#536966}
+.river-steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.river-steps li{position:relative;margin:0;background:#e5f1f7;border-bottom:3px solid #397ea4;border-radius:7px 7px 0 0;padding:9px 4px;font-size:13px;text-align:center;font-weight:650;color:#204f68;overflow-wrap:anywhere}
+@media(max-width:600px){.peak-row{grid-template-columns:112px minmax(0,1fr)}.map-key{grid-template-columns:1fr}.river-steps{gap:3px}.river-steps li{font-size:11px;padding:8px 2px}}
+@media print{.world-map{overflow:visible}.world-map svg{min-width:0}}
+</style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="../../index.html#home"><img src="../../strike/mark.svg" width="32" height="32" alt="">Strike Goal</a><nav aria-label="Main navigation"><a href="../../index.html#home">Home</a><a href="../../index.html#notes/geography">Notes</a><a href="../../index.html#tests">Test Series</a></nav></div></header>
+<main>
+<div class="meta"><a href="../../index.html#notes/geography">Geography</a> / Chapter 3</div>
+<h1>Landforms and Life</h1>
+<nav class="toc" aria-label="Chapter index"><a href="#mountains">Landforms and mountains</a><a href="#plateaus">Plateaus and waterfalls</a><a href="#plains">Plains and rivers</a><a href="#regions">Deserts and world landforms</a><a href="#current">Current affairs</a><a href="#exam">Examination focus</a></nav>
+
+<section class="section" id="mountains">
+<h2>1. Landforms and mountains</h2><span class="badge">Important for TG SI</span><span class="badge">Important for UPSC</span>
+<p>A <strong>landform</strong> is a natural physical feature of the Earth's surface. If we travel from the Chhota Nagpur region in Jharkhand to Prayagraj in Uttar Pradesh and then to Almora in Uttarakhand, we move from a plateau to a plain and finally to a mountainous region. Each landscape offers different conditions for agriculture, transport, settlement and other human activities.</p>
+<p>Landforms develop over long periods of geological time. Internal forces may raise or deform the Earth's surface, while rivers, ice, wind and weather gradually wear it down or deposit material elsewhere. The shape of the land influences local climate, soil, rivers, plants and animals. People adjust their ways of life to these conditions.</p>
+<ul>
+<li><strong>Altitude</strong> is the height of a place or object above sea level. Mean sea level is the average level of the ocean's surface over time.</li>
+<li><strong>Terrain</strong> describes the physical character of an area, including how steep, rough or flat it is. <strong>Relief</strong> describes the differences in elevation across a landscape. A high plateau may have a relatively flat top even though it stands at a great altitude.</li>
+</ul>
+<figure class="diagram-box land-diagram">
+<svg viewBox="0 0 600 255" role="img" aria-labelledby="land-title land-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="land-title">Three major landforms in cross-section</title><desc id="land-desc">Mountains have high peaks and steep slopes. A plateau is raised land with a relatively flat top. A plain is an extensive, gently sloping low area, shown beside a river.</desc>
+<rect width="600" height="255" rx="8" fill="#e3f1f5"/>
+<path fill="#a1bba1" d="M0 194L40 168 94 37 131 109 173 60 212 167 235 184 273 127 350 127 390 188 420 193 465 196 515 191 600 195V255H0Z"/>
+<path fill="#f9fcfc" d="M72 89L94 37 121 88 106 81 96 94 87 84Z M156 84L173 60 188 91 178 85 171 93 165 84Z"/>
+<path fill="#759477" d="M0 194L40 168 94 37 81 112 64 157 90 188 141 204 235 184 273 127 288 127 275 178 255 209 235 235 0 244Z" opacity=".6"/>
+<path d="M209 178 Q248 202 290 207T365 212Q408 215 452 207T540 217L600 216" fill="none" stroke="#3a89aa" stroke-width="8" stroke-linecap="round"/>
+<path d="M95 32V23M315 119V92M500 186V161" stroke="#345953" stroke-width="1.5"/>
+<g font-family="system-ui,sans-serif" fill="#28413e" text-anchor="middle" font-size="16" font-weight="650">
+<text x="95" y="19">Mountain</text><text x="315" y="86">Plateau</text><text x="500" y="155">Plain</text><text x="460" y="241" fill="#205674" font-size="14">River</text></g>
+</svg>
+<figcaption>The major landform types differ in height, slope and shape. The river connects higher land to the lowland.</figcaption>
+</figure>
+<h3>Mountains and hills</h3>
+<p>A mountain rises well above the land around it and often has a broad base, steep sides and a relatively narrow summit. Hills generally have lower heights, gentler slopes and more rounded tops. There is no single height that universally separates all mountains from hills. A <strong>valley</strong> is a lower area between hills or mountains, often containing a stream or a river.</p>
+<p>Many mountains occur in long groups called mountain ranges, such as the Himalayas, Alps and Andes. Some peaks stand apart from continuous ranges. The higher we go up a mountain, the colder the air typically becomes. Snow at lower altitudes may melt in summer and feed rivers, while sufficiently high areas may retain snow and ice throughout the year.</p>
+<p><strong>Precipitation</strong> is water falling from the atmosphere to the Earth's surface. Rain is liquid precipitation, while snow and hail are solid forms. In India, snowfall is common in high Himalayan regions such as Kashmir, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim and Arunachal Pradesh.</p>
+<h3>Important mountain peaks</h3>
+<figure class="diagram-box">
+<div class="peak-chart" role="img" aria-label="Approximate peak heights in metres: Everest 8849, Kanchenjunga 8586, Aconcagua 6961, Kilimanjaro 5895, Mont Blanc about 4807, Anamudi 2695">
+<div class="peak-row"><span>Everest</span><div class="peak-track"><span style="width:100%"></span><b>8,849 m</b></div></div>
+<div class="peak-row"><span>Kanchenjunga</span><div class="peak-track"><span style="width:97%"></span><b>8,586 m</b></div></div>
+<div class="peak-row"><span>Aconcagua</span><div class="peak-track"><span style="width:79%"></span><b>6,961 m</b></div></div>
+<div class="peak-row"><span>Kilimanjaro</span><div class="peak-track"><span style="width:67%"></span><b>5,895 m</b></div></div>
+<div class="peak-row"><span>Mont Blanc</span><div class="peak-track"><span style="width:54%"></span><b>~4,807 m</b></div></div>
+<div class="peak-row"><span>Anamudi</span><div class="peak-track"><span style="width:30%"></span><b>2,695 m</b></div></div>
+</div>
+<figcaption>Relative summit elevations above mean sea level, rounded where appropriate. Snow-covered summit heights may vary slightly between surveys.</figcaption>
+</figure>
+<table><thead><tr><th>Peak</th><th>Location and significance</th></tr></thead><tbody>
+<tr><td>Mount Everest</td><td>On the Nepal–Tibet (China) border in the Himalayas. The world's highest mountain above sea level. The height jointly announced by Nepal and China in 2020 is 8,848.86 m (approximately 8,849 m); 8,848 m is the older commonly quoted value.</td></tr>
+<tr><td>Kanchenjunga (Kangchenjunga)</td><td>On the Nepal–Sikkim border. It is the third-highest mountain in the world and the second-highest peak of the Himalayan range after Everest. K2, the world's second-highest summit, is in the Karakoram Range.</td></tr>
+<tr><td>Aconcagua</td><td>In Argentina, close to its border with Chile. The highest peak of the Andes and the Americas.</td></tr>
+<tr><td>Kilimanjaro</td><td>In Tanzania, eastern Africa. It is Africa's highest peak and an isolated volcanic mountain, rather than part of a continuous long mountain range.</td></tr>
+<tr><td>Mont Blanc</td><td>In the Alps between France and Italy. It is the highest mountain in the Alps. Its snowy summit elevation changes with snow and ice conditions. A new survey announced on 14 October 2026 measured it at 4,807.47 m.</td></tr>
+<tr><td>Anamudi (Anai Peak)</td><td>In Kerala's Western Ghats. It is the highest peak in southern India.</td></tr>
+</tbody></table>
+<h3>How different types of mountains form</h3>
+<p>Mountains are often classified according to the processes that formed them. Their present shape is also affected by erosion, which continues long after they form.</p>
+<div class="grid">
+<div class="tile"><strong>Fold mountains</strong>When large areas of the Earth's crust are compressed, rock layers may bend and rise. The Himalayas, Alps, Rockies and Andes are examples of relatively young fold mountain systems. The Aravalli Range and Appalachians are examples of ancient, deeply eroded mountain systems originally formed by folding.</div>
+<div class="tile"><strong>Block mountains</strong>When the crust breaks along fractures known as faults, large blocks may be uplifted relative to surrounding land. The Vosges in France and Black Forest in Germany are classic examples associated with the Rhine rift valley.</div>
+<div class="tile"><strong>Volcanic mountains</strong>They develop through the accumulation of lava and other volcanic material from eruptions. Mount Etna on Sicily, Italy, and Mount Kilimanjaro in Tanzania are examples.</div>
+<div class="tile"><strong>Young and old relief</strong>The Himalayas have high peaks and deep valleys because they are geologically young and uplift continues. The Aravallis have generally lower, more rounded relief because they have experienced erosion over a very long time. Uplift and erosion can occur at the same time.</div>
+</div>
+<p>A natural passage through a mountain range is called a <strong>mountain pass</strong>. Passes have historically helped people cross mountainous regions and are important for travel, trade and connectivity.</p>
+<table><thead><tr><th>Pass</th><th>State / Union Territory</th></tr></thead><tbody>
+<tr><td>Banihal</td><td>Jammu and Kashmir</td></tr><tr><td>Rohtang</td><td>Himachal Pradesh</td></tr><tr><td>Niti</td><td>Uttarakhand</td></tr><tr><td>Nathu La</td><td>Sikkim</td></tr><tr><td>Mana</td><td>Uttarakhand</td></tr><tr><td>Shipki La</td><td>Himachal Pradesh</td></tr><tr><td>Bomdila (mountain region)</td><td>Arunachal Pradesh (West Kameng district)</td></tr><tr><td>Lanak La</td><td>Eastern Ladakh–Tibet frontier in the disputed Aksai Chin region</td></tr>
+</tbody></table>
+<h3>Mountain ecosystems</h3>
+<p>Mountain vegetation changes with altitude, rainfall and temperature. <strong>Montane forests</strong> are forests found in mountain regions. Conifers such as pine, fir, spruce and deodar commonly grow in cool mountain climates. Their conical growth form and needle-like leaves help many of them cope with snowfall and cold conditions.</p>
+<p>Above the tree line, cold and short growing seasons limit the growth of trees. Alpine grasslands, mosses and lichens may occur before permanent snow and ice dominate at still higher elevations. Mosses are small non-flowering plants without true roots. A lichen is a partnership between a fungus and photosynthetic algae or cyanobacteria, often growing on rocks or tree bark.</p>
+<p>Mountains in different countries support diverse fauna. The Himalayan tahr, ibex, yak and snow leopard are adapted to cold or rocky mountain landscapes. Golden eagles and peregrine falcons are birds of prey; mountain hares, Canadian lynx, grey foxes, leopards and black bears are further examples of animals found in various mountainous regions. They do not all occur in the Himalayas.</p>
+<h3>Life and culture in the mountains</h3>
+<ul>
+<li><strong>Agriculture and pastoralism:</strong> Flat valleys can support regular farming, while steps called terraces can be cut across slopes to create cultivable fields. Terrace farming slows the flow of water and reduces soil loss when the terraces and their drainage are properly maintained. Herding animals is an important occupation where cultivation is difficult.</li>
+<li><strong>Tourism:</strong> Scenic landscapes attract visitors for hiking, mountaineering, skiing, paragliding and pilgrimages. Tourism creates jobs, but uncontrolled construction, waste and excess visitors can harm fragile ecosystems and overload basic services.</li>
+<li><strong>Cultural significance:</strong> Mountains are sacred to many communities. Everest is known as Chomolungma in Tibetan, roughly meaning Mother Goddess of the World, and Sagarmatha in Nepali, a name associated with the sky. Mount Kailash in Tibet is sacred in Hinduism, Buddhism, Jainism and the indigenous Tibetan Bon tradition.</li>
+</ul>
+<figure class="diagram-box land-diagram">
+<svg viewBox="0 0 500 205" role="img" aria-labelledby="terrace-title terrace-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="terrace-title">Terrace farming on a slope</title><desc id="terrace-desc">A steep hillside has been converted into level steps, each with a field on top and a retaining edge. The steps interrupt runoff and provide space for cultivation.</desc>
+<rect width="500" height="205" rx="8" fill="#e4f1f5"/>
+<path d="M0 45H99V77H189V109H280V141H371V173H500V205H0Z" fill="#b9a579" stroke="#79694c" stroke-width="1.4"/>
+<g stroke="#65945d" stroke-width="9"><path d="M0 44H99M99 76H189M189 108H280M280 140H371M371 172H500"/></g>
+<g stroke="#346a43" stroke-width="2.2" stroke-linecap="round"><path d="M25 39V29m0 6-5-3m5 3 5-3M54 39V29m0 6-5-3m5 3 5-3M127 71V61m0 6-5-3m5 3 5-3M163 71V61m0 6-5-3m5 3 5-3M218 103V93m0 6-5-3m5 3 5-3M252 103V93m0 6-5-3m5 3 5-3M310 135V125m0 6-5-3m5 3 5-3M345 135V125m0 6-5-3m5 3 5-3M412 167V157m0 6-5-3m5 3 5-3"/></g>
+<path d="M285 37L240 92M408 80L371 148" fill="none" stroke="#3e6b70" stroke-width="1.6"/>
+<g font-family="system-ui,sans-serif" fill="#274c49" font-size="15" font-weight="650"><text x="287" y="32">Level field</text><text x="393" y="58" text-anchor="middle"><tspan x="393">Retaining</tspan><tspan x="393" dy="17">edge</tspan></text></g>
+</svg><figcaption>Terraces break a long slope into level steps, making cultivation possible and helping control runoff.</figcaption>
+</figure>
+<div class="callout"><strong>Mountaineering achievements:</strong> Bachendri Pal became the first Indian woman to reach Mount Everest's summit on 23 May 1984. She received the Padma Shri in 1984 and Padma Bhushan in 2019. Arunima Sinha, who lost a leg in an accident when she was 22, trained with Bachendri Pal's support and became the first woman amputee to summit Everest in 2013. She went on to climb the highest peaks across the continents, including Mount Vinson in Antarctica, and received the Padma Shri in 2015.</div>
+<p>In Sanskrit literature, Kālidāsa begins his poem <em>Kumārasambhava</em> with a tribute to the Himalayas, depicting them as a divine mountain range and celebrating the Ganga and mountain forests. The Bhūmi Sūkta, a hymn in the Atharva Veda, similarly expresses respect for the Earth and its diverse landscapes.</p>
+<h3>Natural hazards of mountain regions</h3>
+<ul>
+<li>A <strong>landslide</strong> occurs when rock, soil or debris moves down a slope under gravity. Heavy rain, earthquakes, unstable slopes, deforestation and poorly planned road cutting can increase the risk.</li>
+<li>An <strong>avalanche</strong> is a sudden movement of snow and ice down a mountain slope. It can also carry rocks and debris. Heavy snowfall, changes in temperature and instability in the snowpack can trigger it.</li>
+<li>A <strong>flash flood</strong> is a rapid flood that may occur after very heavy rain, a cloudburst or the sudden release of water. A cloudburst is an intense, localised rainstorm; India Meteorological Department uses a rainfall rate around 100 mm per hour over a small area as a key criterion.</li>
+<li>Heavy snowfall, extreme cold and steep terrain can make road travel, schooling, healthcare and emergency response difficult. These natural challenges may be intensified by unplanned settlement and uncontrolled tourism.</li>
+</ul>
+</section>
+
+<section class="section" id="plateaus">
+<h2>2. Plateaus and waterfalls</h2><span class="badge">Important for TG SI</span><span class="badge">Important for UPSC</span>
+<p>A <strong>plateau</strong> is an extensive area of raised land with a comparatively flat or gently undulating surface. Its edges may be steep, and its elevation may range from a few hundred metres to several thousand metres. Like mountains, plateaus vary in geological age and origin. Some are uplifted by movements of the Earth's crust; others are partly built by successive lava flows.</p>
+<h3>Important plateaus</h3>
+<ul>
+<li><strong>Tibetan Plateau:</strong> The largest and highest plateau in the world, known as the Roof of the World. It has an average altitude of roughly 4,500 m and extends nearly 2,500 km from east to west. It lies north of the Himalayas in Asia.</li>
+<li><strong>Indian Peninsular Plateau:</strong> India's largest physiographic division, made largely of very old crystalline rocks. It includes the Central Highlands (including the Malwa Plateau) and the Deccan Plateau. Broad, shallow valleys, rounded hills and abundant mineral resources characterise much of it. Residual or relict mountains are the remnants of older uplands that have been worn down by erosion. The Aravalli, Nallamala, Javadi, Veliconda, Palkonda and Mahendragiri hills are examples associated with the Peninsular Block. Unlike the young Himalayas, most of the peninsula is comparatively rigid and stable, with relatively gentle river gradients, although steep gorges and waterfalls occur locally.</li>
+<li><strong>Deccan Plateau:</strong> The peninsular upland south of the Narmada River, bounded by the Western and Eastern Ghats on its western and eastern sides. Repeated volcanic eruptions produced the basalt layers called the Deccan Traps, especially in its northwestern part. The entire peninsula is older and is not made solely of volcanic rocks. Weathering of basalt has helped form fertile black soils suitable for cotton and other crops.</li>
+<li><strong>Chhota Nagpur Plateau:</strong> Mainly in Jharkhand and extending into neighbouring states, it is a major mineral-rich region of India. Coal, iron ore and manganese are important resources. Mineral availability has supported mining, steel production and other industries.</li>
+<li><strong>East African Plateau:</strong> A broad elevated area in eastern Africa. Parts of the region are known for gold, diamonds and other mineral deposits.</li>
+</ul>
+<div class="callout"><strong>Important distinction:</strong> The Narmada flows westward through a rift valley, between the Vindhya Range to its north and the Satpura Range to its south. A rift valley is a low area formed where part of the Earth's crust sinks between faults. The Narmada enters the Arabian Sea through the Gulf of Khambhat, forming an estuary rather than a large delta. An estuary is an area near a river mouth where fresh river water mixes with seawater. The river still carries sediment; the formation of a large delta also depends on valley shape, slope, tides and coastal currents.</div>
+<h3>Life on plateaus</h3>
+<p>Plateaus are often called storehouses of minerals, but their environment and soils are diverse. Rocky areas with thin soils may not support intensive farming, while some volcanic plateaus have deep fertile soils. The availability of minerals, water and transport encourages mining, industry and settlements. Mining also needs careful management of land, water, forests and the interests of local communities.</p>
+<h3>Waterfalls and their geographical associations</h3>
+<p>A waterfall forms where the riverbed drops abruptly, such as where a river runs off the edge of a plateau or over a resistant rock layer into a deeper valley. Waterfalls also occur in mountains. Their steep drops may be used for hydroelectricity, and their landscapes attract tourists.</p>
+<table><thead><tr><th>Waterfall</th><th>River and geographical location</th></tr></thead><tbody>
+<tr><td>Victoria (Mosi-oa-Tunya)</td><td>Zambezi River, on the Zambia–Zimbabwe border in southern Africa.</td></tr>
+<tr><td>Hundru</td><td>Subarnarekha River, near Ranchi on the Chhota Nagpur Plateau, Jharkhand.</td></tr>
+<tr><td>Jog (Gersoppa)</td><td>Sharavathi River, Western Ghats, Karnataka. Its drop is about 253 m, with four famous cascades — Raja, Rani, Rocket and Roarer.</td></tr>
+<tr><td>Nohkalikai</td><td>It plunges from the Cherrapunji (Sohra) plateau in Meghalaya's Khasi Hills. Its drop is about 340 m.</td></tr>
+<tr><td>Dhuandhar</td><td>Narmada River at Bhedaghat near Jabalpur, Madhya Pradesh. It is associated with the Narmada's marble gorge, not the Malwa Plateau.</td></tr>
+</tbody></table>
+</section>
+
+<section class="section" id="plains">
+<h2>3. Plains, rivers and human settlements</h2><span class="badge">Important for TG SI</span><span class="badge">Important for UPSC</span>
+<p>A <strong>plain</strong> is a large area of flat or gently rolling land with little variation in elevation. Many plains lie below about 300 m above sea level, although some occur at higher elevations. Plains may form by the deposition of sediment, erosion over long periods, or other geological processes.</p>
+<h3>How rivers form fertile floodplains</h3>
+<p>Rivers flowing down from mountains carry rock fragments, sand, silt and clay. These materials together are called <strong>sediments</strong>. As rivers enter flatter areas, their slope and often their speed decrease. They can deposit some of the sediment along their channels and over nearby land during floods. Repeated deposition builds a floodplain; the river-borne deposits are known as <strong>alluvium</strong>.</p>
+<div class="callout"><strong>Why the Himalayan rivers cut deep gorges:</strong> Some rivers existed before the mountain terrain through which they flow was uplifted. They continued to cut down into their beds as the land rose, creating deep valleys or gorges. This is called <strong>antecedent drainage</strong>; the Indus, Sutlej and Brahmaputra are classic examples.</div>
+<p>The Sutlej originates in the Manasarovar–Rakshastal region of the Tibetan Plateau, enters India through the Shipki La area of Himachal Pradesh and flows into Pakistan, where it joins the Chenab system. It belongs to the Indus drainage system and supports major irrigation projects. Unlike the Indus and the Ganga–Brahmaputra system, it does not form its own coastal delta with distributaries (branches flowing away from a river). The Indus flows through China, India and Pakistan. The Brahmaputra flows through China, India and Bangladesh. The Teesta flows from Sikkim through West Bengal into Bangladesh, where it joins the Brahmaputra (called the Jamuna in Bangladesh).</p>
+<p>Fertile alluvial soils, relatively level land and available water are major reasons for the concentration of agriculture and population in river plains. Many of the earliest civilisations, including those associated with the Indus, Nile and Mesopotamian river systems, developed around fertile river valleys.</p>
+<h3>The Ganga and its plain</h3>
+<p>The Ganga is one of the great rivers of the Himalayan region, and its drainage basin is the largest in India. Its commonly quoted length is about <strong>2,525 km</strong>. The Bhagirathi emerges from the Gangotri Glacier near Gaumukh in Uttarakhand. At Devprayag, it joins the Alaknanda and the combined river is known as the Ganga. At Haridwar, the river enters the northern plains.</p>
+<ul>
+<li>The Yamuna originates in the Himalayas and joins the Ganga at Prayagraj. The Ghaghara (Ghagara), Gandak and Kosi are major northern tributaries that also receive Himalayan waters.</li>
+<li>The Gomti originates in the Gangetic plain near Pilibhit in Uttar Pradesh rather than from a Himalayan glacier. The Son (Sone) is an important southern tributary; its source is near Amarkantak in the Maikal hills of the central Indian uplands.</li>
+<li>A <strong>tributary</strong> is a river that flows into a larger river. A <strong>confluence</strong> is the point where two or more rivers meet. Left and right banks are identified while facing downstream.</li>
+</ul>
+<figure class="diagram-box">
+<div class="river-direction"><span>West · downstream of Prayagraj</span><span>East →</span></div>
+<ol class="river-steps" aria-label="West to east sequence of four tributary confluences downstream of Prayagraj"><li>Gomti</li><li>Ghaghara</li><li>Gandak</li><li>Kosi</li></ol>
+<figcaption>These four northern tributaries join the Ganga in this west-to-east sequence. Other tributaries and confluences are omitted.</figcaption>
+</figure>
+<p>The Ganga and Brahmaputra river systems form extensive lowland plains in northern and eastern India and Bangladesh. Viewed from above, these cultivated and vegetated plains appear green, with snow-covered Himalayan terrain to the north and the dry northwestern region appearing brown.</p>
+<h3>Life in the Ganga plain</h3>
+<p>The Gangetic plain is one of India's most densely inhabited regions. A broad estimate places its population at around 40 crore people, though this is not a fresh census figure. Agriculture, river fishing, industries, trade and urban services support livelihoods across the region.</p>
+<ul>
+<li><strong>Food and fibre crops:</strong> Rice, wheat, maize, barley and millets are grown, according to local climate and soil. Cotton, jute and hemp are examples of fibre crops associated with different parts of the plains.</li>
+<li><strong>Rainfed and irrigated agriculture:</strong> Rainfed crops depend mainly on rainfall. Irrigation supplies water through canals, wells and pumps, enabling farmers to grow crops beyond the rainy season. When groundwater extraction exceeds the amount replenished over time, groundwater levels can decline.</li>
+<li><strong>Navigation:</strong> Relatively gentle river gradients can support transport of people and goods. However, navigation also depends on water depth, channel stability, bridges and seasonal changes in river flow.</li>
+<li><strong>Cultural importance:</strong> Rivers and their sources and confluences have long been regarded as sacred. Devprayag and the Triveni Sangam at Prayagraj (the meeting of the Ganga and Yamuna, with the Saraswati revered in tradition) are examples. Ceremonies, pilgrimage and festivals connect people to river landscapes.</li>
+<li><strong>Challenges:</strong> High population pressure, urban expansion, untreated sewage, industrial pollution, groundwater depletion, riverbank erosion and floods can affect livelihoods and ecosystems.</li>
+</ul>
+<p>Although floodplains are fertile, they remain part of the river system. Building within natural flood paths can increase damage during floods, and measures that block or divert water may shift risks downstream.</p>
+</section>
+
+<section class="section" id="regions">
+<h2>4. Deserts, world landforms and cultural landscapes</h2><span class="badge">Important for TG SI</span><span class="badge">Important for UPSC</span>
+<h3>Deserts and adaptation</h3>
+<p>A <strong>desert</strong> is a very dry area receiving little precipitation, often less than about 250 mm per year. Deserts are classified by lack of moisture rather than temperature alone. The Sahara in Africa and the Thar in northwestern India and Pakistan are hot deserts. The Gobi in Asia (Mongolia and China) and Ladakh in India are cold deserts. Antarctica also contains vast polar desert regions because it receives little precipitation, even though it is covered in ice.</p>
+<p>Plants adapted to dry conditions are called <strong>xerophytes</strong>. Some have thick, water-storing stems, small leaves or spines, deep roots or a waxy surface to reduce water loss. Hydrophytes are plants adapted to water, and hygrophytes favour very moist conditions. Camels and many other desert animals have adaptations that help them cope with scarce water.</p>
+<p>Hot, dust-laden winds are common in some deserts and adjacent areas. The Sirocco originates over the Sahara and blows towards the Mediterranean region; it may pick up moisture over the sea. Leveche is a hot, dusty wind in southeastern Spain, while Chili is a warm, dry wind in Tunisia resembling the Sirocco. The Loo is a hot, dry summer wind over northern and northwestern India and adjoining regions.</p>
+<p>People have adapted to dry lands through pastoralism, water conservation, cultivation near water sources and buildings designed for the climate. The Thar is home to communities with distinctive folk songs, legends, crafts and ways of life. Such <strong>resilience</strong> is the ability to cope with difficulties, adapt and recover.</p>
+<h3>Major landforms of the world</h3>
+<p>The important examples below show how long mountain ranges, plateaus and extensive river plains are distributed across continents.</p>
+<figure class="diagram-box">
+<div class="world-map" tabindex="0" role="region" aria-label="World landforms map, scroll horizontally on small screens">
+<svg viewBox="0 0 820 430" role="img" aria-labelledby="world-land-title world-land-desc" xmlns="http://www.w3.org/2000/svg" font-family="system-ui,sans-serif">
+<title id="world-land-title">Selected ranges, plateaus and river plains</title><desc id="world-land-desc">Schematic world map with sixteen numbered locations. The numbered key directly below identifies each landform and its geographical location. Brown marks mountain ranges, purple plateaus and green river plains.</desc>
+<rect width="820" height="430" fill="#d4eaf3"/>
+<g stroke="#a9ccd7" stroke-width="1" fill="none"><path d="M0 72H820M0 144H820M0 286H820M0 358H820M137 0V430M273 0V430M410 0V430M547 0V430M683 0V430"/></g>
+<path d="M0 215H820" stroke="#467c94" stroke-width="1.4" stroke-dasharray="6 5"/>
+<g fill="#e8d9ae" stroke="#9c946f" stroke-width="1.2" stroke-linejoin="round">
+<path d="M24 63 L45 52 L61 55 L71 46 L103 48 L129 39 L146 53 L161 39 L180 48 L207 58 L220 72 L211 85 L236 80 L248 95 L229 105 L221 118 L201 124 L196 140 L177 152 L173 166 L160 170 L155 156 L145 152 L135 139 L121 132 L113 121 L98 115 L89 99 L63 91 L45 77 L28 78 Z"/>
+<path d="M143 145 L160 148 L175 168 L192 176 L203 181 L210 190 L203 193 L192 186 L177 181 L166 168 L154 165 Z"/>
+<path d="M199 190 L215 181 L236 182 L260 195 L279 202 L294 217 L290 236 L269 257 L264 278 L251 294 L245 319 L232 347 L224 349 L214 326 L214 296 L207 277 L196 248 L190 222 Z"/>
+<path d="M243 47 L260 21 L288 17 L305 29 L300 47 L285 68 L274 86 L261 78 L254 60 Z"/>
+<path d="M381 118 L371 104 L380 93 L395 89 L396 77 L408 77 L418 65 L432 63 L444 51 L457 55 L460 73 L449 85 L455 94 L475 88 L485 76 L511 63 L546 49 L569 39 L604 38 L638 48 L670 47 L706 57 L738 60 L763 73 L786 71 L793 87 L779 99 L755 97 L743 114 L720 125 L714 141 L701 147 L686 153 L672 180 L660 185 L654 171 L644 151 L628 160 L613 190 L600 206 L585 186 L569 158 L557 160 L543 147 L520 151 L514 162 L504 166 L492 148 L476 150 L460 138 L439 140 L428 130 L415 134 L401 126 Z"/>
+<path d="M396 140 L420 147 L440 143 L460 150 L481 160 L492 179 L507 191 L499 207 L486 218 L475 246 L465 276 L453 295 L436 300 L429 280 L421 258 L412 239 L405 216 L390 210 L375 195 L371 172 L380 153 Z"/>
+<path d="M491 155 L519 158 L538 182 L531 193 L516 200 L508 184 Z"/>
+<path d="M660 182 L676 187 L688 200 L686 209 L673 204 L666 194 Z M682 211L712 218 732 224 718 230 696 225Z M733 211L748 218 753 230 742 228Z"/>
+<path d="M678 265 L695 251 L714 251 L729 244 L744 260 L755 279 L769 289 L757 312 L731 322 L709 314 L689 321 L675 308 L666 289 Z"/>
+<path d="M549 257 L557 250 L560 270 L553 291 L544 294 L543 274 Z"/>
+<path d="M387 91 L380 83 L381 68 L388 66 L394 78 L392 89 Z M379 91 L373 87 L370 94 Z"/>
+<path d="M737 138 L743 128 L747 136 L741 148 L734 150 Z M774 326 L781 315 L786 319 L780 331 Z M763 337 L770 328 L772 337 L765 344 Z"/>
+<path d="M0 385 L31 379 L64 386 L100 377 L145 384 L184 370 L198 350 L206 369 L230 380 L274 381 L315 388 L355 380 L399 385 L444 374 L492 377 L539 384 L583 373 L631 380 L679 374 L731 383 L771 373 L820 384 V430H0Z"/>
+</g>
+<g fill="#6e684f" font-size="12" font-weight="650" text-anchor="middle"><text x="156" y="69">N. America</text><text x="245" y="282">S. America</text><text x="418" y="102">Europe</text><text x="428" y="222">Africa</text><text x="705" y="82">Asia</text><text x="720" y="290">Australia</text><text x="415" y="405">Antarctica</text></g>
+<g><title>Alaska Range — northwestern North America</title><path d="M57 66L57 55" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="57" cy="66" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="57" cy="55" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="57" y="59.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">1</text></g><g><title>Rocky Mountains — western North America</title><path d="M124 104L104 104" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="124" cy="104" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="104" cy="104" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="104" y="108.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">2</text></g><g><title>Andes — western South America</title><path d="M215 265L187 264" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="215" cy="265" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="187" cy="264" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="187" y="268.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">3</text></g><g><title>Atlas Mountains — northwestern Africa</title><path d="M392 151L360 147" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="392" cy="151" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="360" cy="147" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="360" y="151.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">4</text></g><g><title>Ural Mountains — divide Europe and Asia</title><path d="M484 88L480 67" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="484" cy="88" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="480" cy="67" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="480" y="71.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">5</text></g><g><title>Himalayas — southern edge of Tibetan Plateau</title><path d="M602 161L605 186" stroke="#9b552f" stroke-width="1.5" fill="none"/><circle cx="602" cy="161" r="3.2" fill="#9b552f" stroke="#fff" stroke-width="0.8"/><circle cx="605" cy="186" r="11.5" fill="#9b552f" stroke="#fff" stroke-width="1.4"/><text x="605" y="190.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">6</text></g><g><title>Mongolian Plateau — Mongolia and northern China</title><path d="M625 104L637 87" stroke="#745b8c" stroke-width="1.5" fill="none"/><circle cx="625" cy="104" r="3.2" fill="#745b8c" stroke="#fff" stroke-width="0.8"/><circle cx="637" cy="87" r="11.5" fill="#745b8c" stroke="#fff" stroke-width="1.4"/><text x="637" y="91.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">7</text></g><g><title>Tibetan Plateau — north of Himalayas</title><path d="M604 141L618 128" stroke="#745b8c" stroke-width="1.5" fill="none"/><circle cx="604" cy="141" r="3.2" fill="#745b8c" stroke="#fff" stroke-width="0.8"/><circle cx="618" cy="128" r="11.5" fill="#745b8c" stroke="#fff" stroke-width="1.4"/><text x="618" y="132.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">8</text></g><g><title>East African Plateau — eastern Africa</title><path d="M476 234L498 245" stroke="#745b8c" stroke-width="1.5" fill="none"/><circle cx="476" cy="234" r="3.2" fill="#745b8c" stroke="#fff" stroke-width="0.8"/><circle cx="498" cy="245" r="11.5" fill="#745b8c" stroke="#fff" stroke-width="1.4"/><text x="498" y="249.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">9</text></g><g><title>Patagonian Plateau — southern Argentina, east of Andes</title><path d="M236 318L257 327" stroke="#745b8c" stroke-width="1.5" fill="none"/><circle cx="236" cy="318" r="3.2" fill="#745b8c" stroke="#fff" stroke-width="0.8"/><circle cx="257" cy="327" r="11.5" fill="#745b8c" stroke="#fff" stroke-width="1.4"/><text x="257" y="331.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">10</text></g><g><title>Mississippi Plain — central North America</title><path d="M169 119L193 115" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="169" cy="119" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="193" cy="115" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="193" y="119.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">11</text></g><g><title>Amazon Plain — northern South America</title><path d="M249 222L267 202" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="249" cy="222" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="267" cy="202" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="267" y="206.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">12</text></g><g><title>Nile Plain — northeastern Africa</title><path d="M465 169L480 149" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="465" cy="169" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="480" cy="149" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="480" y="153.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">13</text></g><g><title>Indus Plain — northwestern Indian subcontinent</title><path d="M573 160L552 178" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="573" cy="160" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="552" cy="178" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="552" y="182.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">14</text></g><g><title>Ganga–Brahmaputra Plain — northern and eastern Indian subcontinent</title><path d="M616 171L635 201" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="616" cy="171" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="635" cy="201" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="635" y="205.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">15</text></g><g><title>Yangtze Plain — eastern China</title><path d="M679 139L708 139" stroke="#13736b" stroke-width="1.5" fill="none"/><circle cx="679" cy="139" r="3.2" fill="#13736b" stroke="#fff" stroke-width="0.8"/><circle cx="708" cy="139" r="11.5" fill="#13736b" stroke="#fff" stroke-width="1.4"/><text x="708" y="143.3" fill="#fff" text-anchor="middle" font-size="12" font-weight="700">16</text></g>
+</svg>
+</div>
+<figcaption>Approximate locations, not a boundary or elevation map. Brown = mountain range; purple = plateau; green = river plain.</figcaption>
+<div class="map-key"><p><b class="m">1</b><span>Alaska Range — northwestern North America</span></p><p><b class="m">2</b><span>Rocky Mountains — western North America</span></p><p><b class="m">3</b><span>Andes — western South America</span></p><p><b class="m">4</b><span>Atlas Mountains — northwestern Africa</span></p><p><b class="m">5</b><span>Ural Mountains — divide Europe and Asia</span></p><p><b class="m">6</b><span>Himalayas — southern edge of Tibetan Plateau</span></p><p><b class="p">7</b><span>Mongolian Plateau — Mongolia and northern China</span></p><p><b class="p">8</b><span>Tibetan Plateau — north of Himalayas</span></p><p><b class="p">9</b><span>East African Plateau — eastern Africa</span></p><p><b class="p">10</b><span>Patagonian Plateau — southern Argentina, east of Andes</span></p><p><b class="r">11</b><span>Mississippi Plain — central North America</span></p><p><b class="r">12</b><span>Amazon Plain — northern South America</span></p><p><b class="r">13</b><span>Nile Plain — northeastern Africa</span></p><p><b class="r">14</b><span>Indus Plain — northwestern Indian subcontinent</span></p><p><b class="r">15</b><span>Ganga–Brahmaputra Plain — northern and eastern Indian subcontinent</span></p><p><b class="r">16</b><span>Yangtze Plain — eastern China</span></p></div>
+</figure>
+<p>The <strong>Andes</strong> extend along western South America through seven countries: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina. Brazil and Paraguay lie to the east of the Andes and are not Andean mountain-range countries.</p>
+<h3>Five landscapes of ancient Tamil Sangam poetry</h3>
+<p>Sangam poetry associates different landscapes, known as <em>tiṇais</em>, with lifestyles, livelihoods, deities and human emotions such as love, separation and longing. This cultural classification shows that ancient Tamil society understood the relationship between people and their natural surroundings.</p>
+<table><thead><tr><th>Tiṇai</th><th>Landscape and common livelihood</th></tr></thead><tbody>
+<tr><td><strong>Kurinji</strong></td><td>Mountains and hills — hunting and gathering.</td></tr>
+<tr><td><strong>Mullai</strong></td><td>Grasslands and forests — cattle rearing.</td></tr>
+<tr><td><strong>Marudam</strong></td><td>Fertile agricultural plains — cultivation.</td></tr>
+<tr><td><strong>Neydal</strong></td><td>Coasts — fishing and seafaring.</td></tr>
+<tr><td><strong>Palai</strong></td><td>Arid or desert-like tracts — journeying and fighting.</td></tr>
+</tbody></table>
+<p>Unlike physical geography's three main landform categories, these five landscapes describe ecological and cultural relationships as well as the shape of the land.</p>
+</section>
+
+<section class="section" id="current">
+<h2>5. Current affairs and relevant updates</h2><span class="badge current">2026 developments</span><span class="badge">Important for UPSC</span>
+<h3>Landslide monitoring and preparedness</h3>
+<p>On 23 November 2026, the Government of India reported that the Geological Survey of India (GSI) had completed landslide susceptibility mapping across about 4.3 lakh sq km and created an inventory of nearly 91,000 historical landslides. The National Landslide Forecasting Centre in Kolkata had expanded forecasting activities to 20 districts. A ₹1,000 crore National Landslide Mitigation Project had been approved for 15 states, including 10 Himalayan and five other landslide-prone states.</p>
+<p>A <strong>susceptibility map</strong> indicates areas where landslides are more likely because of factors such as slope, rock type, soil, land cover and past occurrences. It does not mean that every indicated slope will fail immediately. Combining these maps with rainfall forecasts, ground monitoring and local warnings helps prevent casualties and supports safer development.</p>
+<h3>Restoring the Aravalli landscape</h3>
+<p>The Aravalli Green Wall initiative aims to restore degraded land, improve vegetation and support water conservation across the Aravalli landscape in Gujarat, Rajasthan, Haryana and Delhi. On 17 June 2026, World Day to Combat Desertification and Drought, the Ministry of Environment, Forest and Climate Change reported that the initiative had exceeded its annual targets during financial year 2025–26. Restoration should focus on appropriate native vegetation, water availability and long-term ecosystem health, not merely the number of trees planted.</p>
+<h3>India's groundwater resources</h3>
+<p>The Central Ground Water Board (CGWB), working with state governments, conducts assessments of groundwater resources. The 2025 assessment, reported in Parliament in 2026, provides the following national estimates. A billion cubic metres (BCM) equals one thousand million cubic metres.</p>
+<table><thead><tr><th>Indicator (2025 assessment)</th><th>Estimate</th></tr></thead><tbody>
+<tr><td>Annual groundwater recharge</td><td>448.52 BCM</td></tr><tr><td>Annual extractable groundwater resource</td><td>407.75 BCM</td></tr><tr><td>Annual groundwater extraction (all uses)</td><td>About 247 BCM</td></tr><tr><td>Stage of groundwater extraction</td><td>60.63%</td></tr>
+</tbody></table>
+<p>The stage of groundwater extraction is annual extraction divided by annual extractable groundwater resources, expressed as a percentage. A national average does not indicate that groundwater is equally secure everywhere. In some intensively irrigated farming regions, extraction exceeds local replenishment. Improving irrigation efficiency, choosing crops according to local water availability and replenishing groundwater are therefore important.</p>
+<h3>Inland waterways and the Ganga</h3>
+<p><strong>National Waterway 1 (NW-1)</strong> covers about 1,620 km of the Ganga–Bhagirathi–Hooghly river system between Prayagraj and Haldia. It was declared a national waterway in 1986. The Inland Waterways Authority of India (IWAI), under the Ministry of Ports, Shipping and Waterways, develops and maintains navigation infrastructure.</p>
+<p>In 2026, government updates described progress under the <strong>Jal Marg Vikas Project</strong> to improve navigation along the Varanasi–Haldia stretch. Multimodal terminals at Varanasi, Sahibganj and Haldia connect river transport with other modes of transport. The Arth Ganga initiative (JMVP-II) supports local livelihoods and community jetties along the river. These projects demonstrate how a physical landform and its river system can be used for economic activity while requiring care for river ecology.</p>
+<p>The Namami Gange programme, launched in 2014, works on pollution control and rejuvenation of the Ganga and its tributaries. On 23 March 2026, the government reported progress on sewage treatment and other river restoration projects. Treatment of wastewater, preventing industrial pollution and maintaining ecological river flows are central to long-term river health.</p>
+</section>
+
+<section class="section" id="exam">
+<h2>6. Examination focus</h2>
+<h3>What previous examinations tested</h3>
+<ul>
+<li><strong>TG SI Prelims 2016:</strong> Himalayan passes and their states or regions; distribution of hill and tropical forests.</li>
+<li><strong>TG SI Prelims 2018:</strong> Types of mountains and examples such as Etna, Aravalli, Himalayas and Vosges; the Narmada rift valley and its direction of flow.</li>
+<li><strong>TG SI Prelims 2022:</strong> Desert vegetation and hot desert winds; the largest physiographic division of India; mountain-pass locations.</li>
+<li><strong>TG SI Prelims 2026:</strong> Deep river gorges across the Himalayas and the concept of antecedent drainage.</li>
+<li><strong>UPSC CSE Prelims 2024:</strong> Location and formation of mountain ranges; waterfalls matched with rivers and geographical regions; the west-to-east order of Ganga tributary confluences.</li>
+<li><strong>UPSC CSE Prelims 2025:</strong> The countries through which the Andes mountain range extends.</li>
+<li><strong>UPSC CSE Prelims 2026:</strong> Geographical features of the Peninsular Block, including relict mountains; the Sutlej's antecedent drainage, Tibetan source and international course.</li>
+<li><strong>UPSC CSE Mains 2021 (GS I):</strong> Differences between the causes of landslides in the Himalayas and Western Ghats; constraints on India's mining sector.</li>
+</ul>
+<h3>UPSC Mains – Analytical Application</h3>
+<h4>Why are landslides frequent in the Himalayan region and the Western Ghats?</h4>
+<p>Landslides may occur when the force pulling soil and rock downhill becomes greater than the strength holding the slope in place. Both regions have steep slopes and intense rainfall, but their geological conditions differ.</p>
+<div class="grid">
+<div class="tile"><strong>Himalayan region</strong><p>The Himalayas are young mountains still undergoing tectonic uplift. Many slopes have fractured rocks, steep gradients and deep river valleys. Earthquakes, monsoon rain, snowmelt and occasionally glacial lake outburst floods can trigger slope instability or intensify erosion. Road cutting, tunnelling, large construction projects and tourism may weaken slopes if not planned with local geology in mind.</p></div>
+<div class="tile"><strong>Western Ghats</strong><p>The Western Ghats are an older escarpment and mountain system. Heavy monsoon rainfall can saturate deep weathered soils on steep slopes. Local factors such as terrain, natural drainage, quarrying, vegetation removal, poorly maintained plantations and slope cutting can contribute to landslides. Intense rain is often a major trigger, even without strong tectonic activity.</p></div>
+</div>
+<p><strong>Common measures:</strong> Map hazard-prone areas before deciding where to build; design roads and buildings around local topography; preserve appropriate native vegetation and natural drainage; use scientifically designed slope stabilisation; and operate timely rainfall-based warnings and community evacuation plans. The GSI forecasting centre and National Landslide Mitigation Project support a shift towards prevention.</p>
+<p>Infrastructure and tourism are important for people living in mountains. The challenge is to provide access and employment without increasing disaster risk. Local carrying capacity, cumulative impacts and the availability of emergency services should guide development decisions.</p>
+<h4>Why fertile river plains still face water stress and flood risks</h4>
+<p>Fertile soils and river water encouraged the growth of agriculture, towns and industries across the Gangetic plain. These economic successes have also increased demand for water, land and infrastructure.</p>
+<ul>
+<li><strong>Groundwater dependence:</strong> Reliable irrigation increases crop production but heavy pumping can lower water tables. A decline in groundwater can increase pumping costs and reduce access for small farmers and households.</li>
+<li><strong>Floodplain occupation:</strong> Rivers naturally spread over nearby land during high flows. Filling wetlands and building across flood pathways reduce space available for floodwater and can expose more people to damage. Rivers also need space to deposit and move sediments.</li>
+<li><strong>Pollution and competing uses:</strong> Farms, cities, industry and navigation need water of sufficient quantity and quality. Sewage and industrial discharges reduce usable water. Excessive abstraction may affect natural river flows and aquatic biodiversity.</li>
+<li><strong>Balanced approach:</strong> Crop diversification, efficient irrigation and managed groundwater recharge can reduce water stress. Protecting wetlands, restricting unsafe construction in flood-prone locations and maintaining drainage can reduce flood risk. Sewage treatment, industrial pollution control and river navigation planned around ecological needs help support multiple uses.</li>
+</ul>
+<p>Managing an entire river basin rather than treating individual sites separately is important because activities upstream affect water, sediment and ecosystems downstream.</p>
+<h4>Mineral-rich plateaus: converting resource wealth into sustainable development</h4>
+<p>Mineral deposits alone do not guarantee economic or social development. Plateaus such as Chhota Nagpur support mining, energy and industrial production, but excavation may remove forests, alter drainage, pollute water and disrupt the lives of communities. Transport, mineral-processing facilities, investment and skilled workers determine how much economic value can be created locally.</p>
+<p>Scientific mine planning, efficient mineral use, land restoration after mining, pollution monitoring and fair participation and benefit-sharing with affected communities can improve outcomes. Development should create long-term livelihood opportunities while protecting ecosystems and reducing the costs imposed on nearby residents.</p>
+</section>
+</main></body></html>
