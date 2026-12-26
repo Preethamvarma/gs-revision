@@ -3,5 +3,6 @@
 ancient-history/01-timeline-and-sources-of-history.md | 01. Timeline and Sources of History
 ancient-history/02-india-that-is-bharat.md | 02. India, That Is Bharat
 ancient-history/03-the-beginnings-of-indian-civilisation.md | 03. The Beginnings of Indian Civilisation
+ancient-history/04-indias-cultural-roots.md | 04. India's Cultural Roots
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
