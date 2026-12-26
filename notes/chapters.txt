@@ -7,5 +7,7 @@ ancient-history/04-indias-cultural-roots.md | 04. India's Cultural Roots
 polity/01-governance-and-democracy.md | 01. Governance and Democracy
 polity/02-local-government-in-rural-areas.md | 02. Local Government in Rural Areas — Panchayati Raj
 polity/03-local-government-in-urban-areas.md | 03. Local Government in Urban Areas
+economy/01-the-value-of-work.md | 01. The Value of Work
+economy/02-economic-activities-around-us.md | 02. Economic Activities Around Us
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
