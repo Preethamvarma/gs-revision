@@ -4,5 +4,8 @@ ancient-history/01-timeline-and-sources-of-history.md | 01. Timeline and Sources
 ancient-history/02-india-that-is-bharat.md | 02. India, That Is Bharat
 ancient-history/03-the-beginnings-of-indian-civilisation.md | 03. The Beginnings of Indian Civilisation
 ancient-history/04-indias-cultural-roots.md | 04. India's Cultural Roots
+polity/01-governance-and-democracy.md | 01. Governance and Democracy
+polity/02-local-government-in-rural-areas.md | 02. Local Government in Rural Areas — Panchayati Raj
+polity/03-local-government-in-urban-areas.md | 03. Local Government in Urban Areas
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
