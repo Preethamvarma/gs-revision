@@ -11,8 +11,11 @@ const icons={
 };
 const icon=k=>'<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>';
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-const entries=(list,empty)=>list.length?list.map(x=>'<a class="entry" href="'+esc(x.path)+'">'+esc(x.title)+icon('arrow')+'</a>').join(''):'<p>'+empty+'</p>';
+const entries=(list,empty)=>list.length?list.map(x=>'<a class="entry" href="'+esc(x.path.endsWith('.md')?MarkdownChapters.href(x.path):x.path)+'">'+esc(x.title)+icon('arrow')+'</a>').join(''):'<p>'+empty+'</p>';
 let goal={},key;
+let markdownIndex={items:[],warnings:[]}, indexReady=false, indexError=false;
+MarkdownChapters.load(subjects).then(result=>{markdownIndex=result;indexReady=true;refreshNotesIndex();}).catch(()=>{indexReady=true;indexError=true;refreshNotesIndex();});
+function refreshNotesIndex(){const input=main.querySelector('input[type=search]');if(input)input.dispatchEvent(new Event('input'));}
 function home(){
  const date=new Date();
  const today=date.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long'});
@@ -43,20 +46,25 @@ function drawGoal(edit){
  function save(){drawGoal(false);try{localStorage.setItem(key,JSON.stringify(goal))}catch{box.insertAdjacentHTML('beforeend','<p>Saved for this session only.</p>')}}
 }
 function notes(id){
- main.innerHTML='<h1>Notes</h1><p>Choose a subject to open its chapter index.</p><input type="search" aria-label="Search subjects and chapters" placeholder="Search subjects and chapters"><div class="subjects"></div><p hidden id="none">No matching subjects or chapters.</p>';
+ main.innerHTML='<h1>Notes</h1><p>Choose a subject to open its chapter index.</p><input type="search" aria-label="Search subjects and chapters" placeholder="Search subjects and chapters"><div class="subjects"></div><p hidden id="none">No matching subjects or chapters.</p><p id="index-status" role="status" hidden></p>';
  const grid=main.querySelector('.subjects');
  function show(q){
+ const expanded=new Set([...grid.querySelectorAll('details[open]')].map(el=>el.dataset.subject));
  grid.innerHTML='';
  subjects.forEach(s=>{
  const matches=s.title.toLowerCase().includes(q);
- const chapters=matches?s.chapters:s.chapters.filter(c=>c.title.toLowerCase().includes(q));
+ const all=[...s.chapters,...markdownIndex.items.filter(c=>c.subject===s.id)];
+ const chapters=matches?all:all.filter(c=>c.title.toLowerCase().includes(q));
  if(!matches&&!chapters.length)return;
  const el=document.createElement('details');
- el.open=q?!!chapters.length:s.id===id;
+ el.dataset.subject=s.id;el.open=q?!!chapters.length:s.id===id||expanded.has(s.id);
  el.innerHTML='<summary>'+esc(s.title)+icon('plus')+'</summary>'+entries(chapters,'The first chapter will appear here after review.');
  grid.append(el);
  });
  main.querySelector('#none').hidden=!!grid.children.length;
+ const status=main.querySelector('#index-status');
+ status.textContent=!indexReady?'Loading new chapters…':indexError?'New Markdown chapters could not be loaded. Existing HTML chapters remain available.':markdownIndex.warnings.join(' ');
+ status.hidden=!status.textContent;
  }
  show('');main.querySelector('input').oninput=e=>show(e.target.value.trim().toLowerCase());
 }

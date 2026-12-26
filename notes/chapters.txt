@@ -1,0 +1,5 @@
+# Strike Goal — new Markdown chapters
+# One line per chapter, in this format:
+# geography/04-chapter-name.md | 04. Chapter Name
+# Add new lines below; do not remove earlier entries.
+# Existing HTML chapters are already registered separately.

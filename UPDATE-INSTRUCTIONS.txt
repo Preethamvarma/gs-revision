@@ -1,13 +1,74 @@
-STRIKE GOAL — GEOGRAPHY CHAPTER 03
-Landforms and Life
+STRIKE GOAL — ONE-TIME MARKDOWN READER UPDATE
 
-1. Extract this ZIP.
-2. In your existing GitHub repository, add:
-   notes/geography/03-landforms-and-life.html
-3. Replace:
-   strike/catalog.js
-4. Commit the changes. GitHub Pages will publish according to your configured workflow.
+INSTALL ONCE
+1. Extract the ZIP.
+2. In your existing GitHub Pages publishing directory, copy the files into
+   their matching repository paths.
+   Replace index.html and strike/app.js.
+   Add reader.html, notes/chapters.txt, strike/chapters.js,
+   strike/markdown-reader.js, strike/markdown-reader.css, and strike/vendor/.
+3. Keep the existing notes/geography/ HTML files (Chapters 01–03),
+   strike/catalog.js, shared CSS, homepage assets and Test Series files.
+4. Commit. Wait for the usual GitHub Pages build, then open your published URL.
+   The Notes tab still lists your three existing Geography chapters.
 
-Keep the existing index.html, Chapters 01 and 02, all shared styles and scripts,
-and Test Series files unchanged. The updated catalogue contains all three
-Geography chapters. No new dependency, configuration or external asset is required.
+FROM THE NEXT CHAPTER ONWARDS
+1. Copy the Markdown supplied in chat (the content inside the code block only).
+2. In Notepad: File > Save As. Choose All files (*.*), UTF-8, and a filename
+   such as 04-chapter-name.md. Do not save it as .md.txt.
+3. Upload it into notes/geography/ (or the relevant subject folder).
+4. Open notes/chapters.txt in your repository and append one line:
+   geography/04-chapter-name.md | 04. Chapter Name
+5. Commit both changes. Open Notes > Geography and select the new chapter.
+   The common reader formats the file automatically. No HTML editing,
+   Word, PDF, extra ZIP, or JavaScript change is needed for future chapters.
+
+The example line above is illustrative only. Use the actual filename and
+chapter title provided with the notes. Keep all existing index entries.
+Do not re-upload the blank index from this ZIP after registering chapters.
+
+SUBJECT FOLDER NAMES
+geography, polity, economy, ancient-history, medieval-history, modern-history,
+art-and-culture, physics, chemistry, biology, science-and-technology, ethics,
+environment, telangana-movement, current-affairs
+
+SUPPORTED MARKDOWN
+# Chapter title
+## 1. Main section
+**Important for TG SI** | **Important for UPSC**
+
+A complete explanatory paragraph with **bold key concepts**.
+
+### A subheading
+- A bullet point.
+  - A nested bullet point.
+
+> **Important distinction:** A highlighted explanatory box.
+
+| Feature | Explanation |
+|---|---|
+| Topic | Its important characteristics. |
+
+```text
+Cause → Process → Consequence
+```
+
+![Caption describing a diagram](images/diagram.png)
+
+The H1 becomes the page title. H2 headings become card-like reading sections
+and generate a clickable table of contents. H3–H6 headings remain within
+sections. Priority labels on their own paragraph become badges. Blockquotes
+become callouts. Tables scroll within their own area on small screens.
+Images must be hosted in the same repository; paths are relative to the
+Markdown file. Plain text flow diagrams are supported; Mermaid and LaTeX
+are not rendered as interactive diagrams or equations. Prefer readable Unicode
+for formulas. Avoid raw HTML and external image embeds. The reader intentionally
+escapes raw HTML.
+
+Use the published GitHub Pages URL. Opening reader.html by double-clicking it
+from disk cannot reliably load Markdown because browsers restrict local file
+requests. No extra server is required on GitHub Pages. For local testing
+before upload, serve the folder with a local HTTP server.
+
+The Markdown parser (Marked) is included locally with its MIT license. It
+does not need a CDN, API key, server-side renderer or backend.

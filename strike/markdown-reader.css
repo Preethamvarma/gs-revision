@@ -1,0 +1,16 @@
+[hidden]{display:none!important}
+#chapter-content,#chapter-content .section{min-width:0;overflow-wrap:anywhere}
+#chapter-content .section>p+ p{margin-top:10px}
+#chapter-content .section li>p{margin:0}
+#chapter-content .table-scroll{width:100%;overflow-x:auto;margin:12px 0}
+#chapter-content .table-scroll table{margin:0;min-width:330px}
+#chapter-content .table-scroll th,#chapter-content .table-scroll td{min-width:100px}
+#chapter-content img{max-width:100%;height:auto}
+#chapter-content p:has(>img:only-child){text-align:center}
+#chapter-content pre{background:#f2f6f4;border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;line-height:1.5;font-size:14px}
+#chapter-content code{font-family:ui-monospace,Consolas,monospace}
+#chapter-content :not(pre)>code{background:#eef3f1;padding:2px 4px;border-radius:4px}
+#chapter-content hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+#chapter-content blockquote{margin:12px 0}
+#chapter-content .badge-row{margin:0 0 6px}
+@media print{#chapter-content .table-scroll,#chapter-content pre{overflow:visible}#chapter-content .table-scroll table{min-width:0}}
