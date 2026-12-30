@@ -48,7 +48,16 @@ async function sheets(id,v){
  if(!id){el('status').textContent='100 mixed questions per sheet · All 15 chapters';if(!list.length)make('section','Arithmetic Revision Sheet – 1 will appear here when published. Start with the Concept & Formula Sheet.',practice);
  for(let n of list){if(Number.isInteger(n)&&n>0)make('a','Arithmetic Revision Sheet – '+n,make('section','',practice)).href='#sheets/'+n}return}
  const num=Number(id);if(!Number.isInteger(num)||!list.includes(num))throw Error('Sheet unavailable.');
- const items=JSON.parse(await load('sheet-'+num+'.json'));if(v!==version)return;
+ const items = (await load('sheet-'+num+'.md'))
+  .split(/^### Q\d+\s*$/m).slice(1).map(block => {
+    const [question,a,b,c,d,,,key,f,r,t] =
+      block.trim().split(/\r?\n/).filter(Boolean);
+    const [,letter,model] = key.match(/Answer ([A-D]).*?(AR\d+-M\d+)/);
+    return {question, model, options:[a,b,c,d].map(s=>s.slice(5)),
+      answer:'ABCD'.indexOf(letter), formula:f.split(' — ')[1],
+      reasoning:r.split(' — ')[1], trap:t.split(' — ')[1]};
+  });
+if(v!==version)return;
  if(items.length!==100||new Set(items.map(x=>x.model.slice(0,4))).size!==15||!items.every(x=>/^AR(0[1-9]|1[0-5])-M\d+/.test(x.model)&&x.question&&x.options.length===4&&new Set(x.options).size===4&&[0,1,2,3].includes(x.answer)&&x.reasoning))throw Error('This sheet failed validation.');
  el('heading').textContent='Arithmetic Revision Sheet – '+num;
  const answers=new Map();let viewed=new Set();const bar=make('div','',practice);bar.className='actions';const sel=make('select','',bar);sel.setAttribute('aria-label','Question block');for(let i=0;i<100;i+=20)make('option','Questions '+(i+1)+'–'+(i+20),sel).value=i;make('option','All 100 questions',sel).value='all';sel.value='all';
@@ -59,7 +68,7 @@ async function sheets(id,v){
  x.options.forEach((a,j)=>{let label=make('label','',card),r=make('input','',label);r.type='radio';r.name='q'+i;label.append(' '+ 'ABCD'[j]+'. '+a);r.onchange=()=>{answers.set(i,j);update()}});
  const detail=make('details','',card);make('summary','',detail);detail.ontoggle=()=>{if(detail.open&&v===version){viewed.add(i);update()}};
  make('h3','Answer '+ 'ABCD'[x.answer]+' · '+x.model,detail);
- for(let [title,value] of [['Formula method',x.formula],['Without a formula',x.reasoning],['Shortcut',x.shortcut],['Common trap',x.trap]])if(value){make('strong',title,detail);make('p',value,detail)}});
+ for(let [title,value] of [['Formula method',x.formula],['Without a formula',x.reasoning],['Shortcut',x.shortcut],['Exam Tip',x.trap]])if(value){make('strong',title,detail);make('p',value,detail)}});
  sel.onchange=()=>Array.from(box.children).forEach((c,i)=>c.hidden=sel.value!=='all'&&Math.floor(i/20)!==Number(sel.value)/20);update()
 }
 async function route(){
