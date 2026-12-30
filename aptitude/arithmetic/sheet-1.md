@@ -18,13 +18,13 @@ Two full vessels have capacities in ratio 3:5. Their milk-to-water ratios are 5:
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR09-M03 · Equal versus full samples
+**Answer B** · 20/3 · AR09-M03 · Equal versus full samples
 
-**Formula method** — X has milk fraction (5/6+3/10)/2 = 17/30. Y has (3 × 5/6 + 5 × 3/10)/8 = 1/2. Difference = 100/15 points.
+**Formula method** — ① Convert each ratio into a milk fraction by dividing milk parts by total parts. The fractions are 5/6 and 3/10. ② X uses equal volumes. Its milk fraction is (5/6 + 3/10) ÷ 2 = (25/30 + 9/30) ÷ 2 = 17/30. ③ Y uses the full vessels. Weight their milk fractions by 3 and 5. The milk fraction is (3 × 5/6 + 5 × 3/10) ÷ 8 = (2.5 + 1.5) ÷ 8 = 1/2. ④ Subtract the fractions before converting to percentage points. (17/30 − 15/30) × 100 = 20/3 percentage points.
 
-**Without a formula** — Sample 30 L from each, obtaining 34 L milk in 60. For full vessels of 90 and 150 L, the milk is 75+45 = 120 L in 240. Compare 34/60 with 30/60.
+**Without a formula** — ① Choose capacities of 90 L and 150 L. They match 3:5 and both allow a 30 L sample. ② For X, the first 30 L sample contains 25 L milk and the second contains 9 L. Together they give 34 L milk in 60 L. ③ For Y, the full vessels contain 75 L and 45 L milk. That gives 120 L milk in 240 L, equivalent to 30 L in 60 L. ④ Compare the same volume. X has 4 L more milk per 60 L. Per 100 L, that is 4 × 100 ÷ 60 = 20/3 L more, a gap of 20/3 percentage points.
 
-**Exam tip** — Equal draws ignore vessel capacities.
+**Shortcut** — ① The richer vessel supplies 1/2 of X but only 3/8 of Y. The change in its share is 1/8. ② That 1/8 is replaced by the weaker liquid. The difference in milk concentration is 5/6 − 3/10 = 8/15. ③ Multiply the two differences. The 8s cancel, giving 1/8 × 8/15 × 100 = 20/3 percentage points.
 
 </details>
 
@@ -42,13 +42,13 @@ A constant inlet fills a tank in 10 hours. An outlet at half height in this tank
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR10-M18 · Tank and threshold
+**Answer B** · 3 · AR10-M18 · Tank and threshold
 
-**Formula method** — Reaching half takes 3 hours. For the next 6, the gain is 6(1/10−1/15) = 1/5. The remaining 3/10 needs 3 hours.
+**Formula method** — ① Separate the filling time at the half-tank mark. ② Before that point only the inlet works, so the time is (1/2−1/5) ÷ (1/10). ③ Reaching half takes 3 hours. ④ For the next 6, the gain is 6(1/10−1/15) = 1/5. ⑤ The remaining 3/10 needs 3 hours.
 
-**Without a formula** — In a 30 L tank start with 6 L. Add 9 L to reach the outlet, then gain 1 L per hour for six hours. The last 9 L enters at 3 L per hour.
+**Without a formula** — ① Choose 30 L because 5, 10 and 15 divide 30. ② The inlet delivers 3 L each hour and the outlet removes 2 L. ③ In a 30 L tank start with 6 L. ④ Add 9 L to reach the outlet, then gain 1 L per hour for six hours. ⑤ The last 9 L enters at 3 L per hour. ⑥ 9 ÷ 3 = 3 more hours.
 
-**Exam tip** — The outlet cannot operate below its own height.
+**Shortcut** — ① Without the outlet the original deficit needs 8 hours. ② The outlet runs for 6 hours, wasting 6/15 of a tank or 4 inlet hours. ③ Finish at hour 12, leaving 3 hours after hour 9.
 
 </details>
 
@@ -66,13 +66,13 @@ Two equal deposits earn 12% nominal annual compound interest. One compounds annu
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR07-M11 · Half-yearly comparison
+**Answer C** · 90 · AR07-M11 · Half-yearly comparison
 
-**Formula method** — P(1.12 + 1.06²) = 56090, giving P = 25000. The difference equals P × 0.0036 = 90.
+**Formula method** — ① For each ₹100 deposited the two maturity values are ₹112 and ₹100 × 1.06². ② Divide the given total by their sum to find how many hundreds were invested in each. ③ P(1.12 + 1.06²) = 56090, giving P = 25000. ④ The difference equals P × 0.0036 = 90.
 
-**Without a formula** — The annual account earns ₹3000 on ₹25000. The half-year account earns ₹1500 first, then ₹1590. The resulting balances add to the stated total.
+**Without a formula** — ① Start with a trial of ₹100 each. ② The accounts together become ₹224.36. ③ The actual total is 250 times this, so each started at ₹25,000. ④ The annual account earns ₹3000 on ₹25000. ⑤ The half-year account earns ₹1500 first, then ₹1590. ⑥ The resulting balances add to the stated total. ⑦ ₹3090−₹3000 = ₹90.
 
-**Exam tip** — The extra return is interest on the first six months’ interest.
+**Shortcut** — ① Only the second half-year earns extra interest on interest. ② Divide ₹56,090 by ₹224.36 and multiply the 250 units by ₹0.36 to get ₹90.
 
 </details>
 
@@ -90,13 +90,13 @@ Two trains completely cross in 10 seconds in opposite directions and in 70 secon
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR12-M11 · Two moving trains
+**Answer B** · 23 · AR12-M11 · Two moving trains
 
-**Formula method** — The speed sum is seven times the difference. Set speeds to 4x and 3x m/s. Combined length = 70x = 36x + 170. Thus x = 5 and bridge time = (180+280)/20 = 23.
+**Formula method** — ① Both crossings cover the same combined length. ② Their times are inversely proportional to relative speeds, so (v+w)/(v−w) = 70/10. ③ The speed sum is seven times the difference. ④ Set speeds to 4x and 3x m/s. ⑤ Combined length = 70x = 36x + 170. ⑥ Thus x = 5 and bridge time = (180+280)/20 = 23.
 
-**Without a formula** — In ten seconds the faster train travels four-sevenths of the combined length. In nine it covers 36/70 of it. The remaining 34 shares measure 170 m. The faster train travels 20 m each second, so add 14 seconds to its pole time.
+**Without a formula** — ① In 70 seconds of overtaking the faster train gains the whole combined length. ② In 10 seconds of approach the trains cover seven such speed shares per second. ③ Sum 7 and difference 1 give speeds 4 and 3. ④ In ten seconds the faster train travels four-sevenths of the combined length. ⑤ In nine it covers 36/70 of it. ⑥ The remaining 34 shares measure 170 m. ⑦ The faster train travels 20 m each second, so add 14 seconds to its pole time. ⑧ 9+14 = 23 seconds.
 
-**Exam tip** — The overtaking distance includes both trains.
+**Shortcut** — ① Opposite and same-direction times give speeds 4:3. In one second the faster train covers four units. Its length is 36 units and the combined length is 70. ② The slower train’s 34 units equal 170 m. Each unit is 5 m, so add 280/20 = 14 seconds to the pole time of 9 seconds. ③ 9+14 = 23 seconds.
 
 </details>
 
@@ -114,13 +114,13 @@ A canteen buys enough rice for 240 people for 30 days at a fixed ration. After 1
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR03-M13 · Direct proportion with wastage
+**Answer C** · 20 · AR03-M13 · Direct proportion with wastage
 
-**Formula method** — Ration factor = 240 × 20 × 0.9/(180 × 20) = 1.2, a 20% rise.
+**Formula method** — ① The rice remaining before spoilage represents 240 × 20 daily portions. ② Compare the usable portions with the new demand of 180 × 20. ③ Ration factor = 240 × 20 × 0.9/(180 × 20) = 1.2, a 20% rise.
 
-**Without a formula** — Each remaining day has rice for 216 old portions. Dividing 36 spare portions among 180 people adds one-fifth per person.
+**Without a formula** — ① Imagine twenty identical daily bags. ② Removing a tenth of each bag takes away 24 of its original 240 portions. ③ Each remaining day has rice for 216 old portions. ④ Dividing 36 spare portions among 180 people adds one-fifth per person. ⑤ One-fifth is a 20% increase.
 
-**Exam tip** — Wastage applies only to the remaining stock.
+**Shortcut** — ① Time cancels. ② Divide the surviving stock fraction by the remaining population fraction. ③ 90% ÷ 75% = 1.2, giving 20% extra.
 
 </details>
 
@@ -138,13 +138,13 @@ A contractor packs tiles in lots of 18, 24 or 30 and is always left with 7 tiles
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR01-M35 · Combined remainders
+**Answer A** · 5407 · AR01-M35 · Combined remainders
 
-**Formula method** — LCM = 360. Put N = 360k + 7. Then 6 ≤ k ≤ 22 and 8k + 1 is divisible by 11. Thus k leaves 4 on division by 11, giving successive candidates 4, 15, 26. Only 15 is in range, giving 5407 tiles.
+**Formula method** — ① Removing the common remainder leaves a multiple of all three lot sizes. ② Adding five changes the remainder from 7 to 12. ③ LCM = 360. ④ Put N = 360k + 7. ⑤ Then 6 ≤ k ≤ 22 and 8k + 1 is divisible by 11. ⑥ Thus k leaves 4 on division by 11, giving successive candidates 4, 15, 26. ⑦ Only 15 is in range, giving 5407 tiles.
 
-**Without a formula** — Check the shifted stock 360k + 12. At k = 15 this is 5412, exactly 492 lots. Adjacent successes differ by 3960.
+**Without a formula** — ① Add five to each option within the range. Only 5407 gives a multiple of 11, since 5412 = 492 × 11. ② Check the original remainders. Removing 7 leaves 5400, which is exactly 15 lots of 360. ③ The next possible match differs by 3960 because 360 and 11 are coprime. Moving either way takes the stock outside the range.
 
-**Exam tip** — The range may contain only one feasible stock size.
+**Shortcut** — ① The first success is 5407 and successes differ by 360 × 11 = 3960. ② Its neighbours 1447 and 9367 both fall outside the range, so 5407 alone is the sum.
 
 </details>
 
@@ -162,13 +162,13 @@ A bus completes a fixed trip at uniform speed on normal days. After travelling 6
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR12-M10 · Breakdown and delay
+**Answer A** · 120 · AR12-M10 · Breakdown and delay
 
-**Formula method** — The time penalty on 24 km is 16 minutes. Thus (5/3−1) × 24/v = 16/60, giving v = 60 km/h. The affected distance is 24 × 40/16 = 60 km. Total time = 120/60 hours.
+**Formula method** — ① A speed of 3/5 multiplies travel time by 5/3. ② Only the 24 km between the two possible fault points explains the 16-minute difference. ③ The time penalty on 24 km is 16 minutes. ④ Thus (5/3−1) × 24/v = 16/60, giving v = 60 km/h. ⑤ The affected distance is 24 × 40/16 = 60 km. ⑥ Total time = 120/60 hours. ⑦ Two hours equal 120 minutes.
 
-**Without a formula** — Each 24 km of slow running costs 16 minutes, so the last 60 km costs 40. A slow stretch takes five time parts instead of three. Its two extra parts are 40 minutes, so three normal parts are 60. The first stretch is equally long.
+**Without a formula** — ① Compare delays before working with speeds. ② Both delays are due to the same fault, so the affected lengths are in the ratio 40:24. ③ Each 24 km of slow running costs 16 minutes, so the last 60 km costs 40. ④ A slow stretch takes five time parts instead of three. ⑤ Its two extra parts are 40 minutes, so three normal parts are 60. ⑥ The first stretch is equally long. ⑦ 60+60 = 120 minutes.
 
-**Exam tip** — Use the difference in delays to isolate the 24 km.
+**Shortcut** — ① The 40-minute penalty is 2/3 of normal time on the slow stretch, giving 60 normal minutes. ② The delay ratio makes that stretch 24 × 40/16 = 60 km, exactly half the trip. ③ Double 60 minutes. ④ 60+60 = 120 minutes.
 
 </details>
 
@@ -186,13 +186,13 @@ A clerk wants to reuse the entire 2096 calendar in the earliest later year for w
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR13-M13 · Repeated calendar across a century
+**Answer A** · 12 · AR13-M13 · Repeated calendar across a century
 
-**Formula method** — The year must be leap. To 2104 the weekday shift is 8+1 = 9 days, since 2100 is ordinary. To 2108 it is 12+2 = 14 days. Thus the wait is 12 years.
+**Formula method** — ① The starting weekday advances once per ordinary year and twice per leap year. ② Count the starting year but exclude the candidate year. ③ The year must be leap. ④ To 2104 the weekday shift is 8+1 = 9 days, since 2100 is ordinary. ⑤ To 2108 it is 12+2 = 14 days. ⑥ Thus the wait is 12 years.
 
-**Without a formula** — From January 2096 to January 2100 the start moves five weekdays. The next four years contribute four more and the following four contribute five. Only then is the total a whole number of weeks and the year leap again.
+**Without a formula** — ① The full calendar must again contain 29 February. ② Test 2104 first because 2100 has no leap day. ③ From January 2096 to January 2100 the start moves five weekdays. ④ The next four years contribute four more and the following four contribute five. ⑤ Only then is the total a whole number of weeks and the year leap again. ⑥ Three four-year gaps give 12 years.
 
-**Exam tip** — A century year is leap only when divisible by 400.
+**Shortcut** — ① A normal 12-year span starting in a leap year shifts 12+3 = 15 days. ② Skipping leap day in 2100 reduces this to 14. ③ The earlier 8-year candidate shifts 9, so choose 12.
 
 </details>
 
@@ -210,13 +210,13 @@ A clerk had to increase a positive amount by p% and then reduce the result by p%
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR04-M16 · Successive error reversal
+**Answer B** · 4 · AR04-M16 · Successive error reversal
 
-**Formula method** — Put r = p/100. Then (1+r)²/(1−r²) = 1.5, so (1+r)/(1−r) = 3/2 and r = 0.2. Loss = 100r² = 4%.
+**Formula method** — ① Write the two results as original amount times (1+p/100)² and (1+p/100)(1−p/100). ② Cancel the common first factor. ③ Put r = p/100. ④ Then (1+r)²/(1−r²) = 1.5, so (1+r)/(1−r) = 3/2 and r = 0.2. ⑤ Loss = 100r² = 4%.
 
-**Without a formula** — After the common first step the two results are in ratio 3:2. Their midpoint corresponds to 100, so the two results per 100 are 120 and 80. Applying a 20% rise then fall gives 96.
+**Without a formula** — ① Think of the amount after the first increase as a fresh ₹100. ② The second increase and decrease move equal distances above and below it. ③ After the common first step the two results are in ratio 3:2. ④ Their midpoint corresponds to 100, so the two results per 100 are 120 and 80. ⑤ Applying a 20% rise then fall gives 96. ⑥ The loss is 100−96 = 4%.
 
-**Exam tip** — A common stage can be cancelled in a ratio.
+**Shortcut** — ① Use the gap over the sum of 3 and 2. ② This gives p/100 = 1/5. ③ Equal opposite changes lose the square, 1/25 or 4%.
 
 </details>
 
@@ -234,13 +234,13 @@ Three warning lamps flash together at noon and then at intervals of 1½, 2¼ and
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR01-M29 · Rational periods
+**Answer D** · 27 · AR01-M29 · Rational periods
 
-**Formula method** — In eighths of a second the periods are 12,18,27. The first pair meets every 36 ticks, all three every 108. In 1440 ticks the difference is 40−13 = 27.
+**Formula method** — ① Use eighths of a second so that the three periods become 12, 18 and 27. ② Count shared flashes of the first pair, then subtract triple flashes. ③ In eighths of a second the periods are 12,18,27. ④ The first pair meets every 36 ticks, all three every 108. ⑤ In 1440 ticks the difference is 40−13 = 27.
 
-**Without a formula** — The first pair flashes every 4.5 seconds. Among 40 such occasions every third is shared by the other lamp, leaving 27.
+**Without a formula** — ① Three periods of the first lamp take as long as two of the second. ② The third lamp fits exactly four periods into three such paired intervals. ③ The first pair flashes every 4.5 seconds. ④ Among 40 such occasions every third is shared by the other lamp, leaving 27.
 
-**Exam tip** — Include the flash at 180 seconds.
+**Shortcut** — ① In each 13.5-second group two flashes qualify. ② Thirteen groups take 175.5 seconds. ③ The remaining 4.5 seconds add one, giving 27.
 
 </details>
 
@@ -258,13 +258,13 @@ From 4 p.m. to 6 p.m. the smaller angle between the hands of a correct clock is 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR13-M12 · Equal angles across an hour
+**Answer D** · 960/11 · AR13-M12 · Equal angles across an hour
 
-**Formula method** — At 4 the signed angle of minute hand minus hour hand is −120°. It rises to 540° at 6. The first target is −60° and the last is 420°. The gap is 480/5.5 = 960/11 minutes.
+**Formula method** — ① Measure the minute hand relative to the hour hand. ② It gains 6−0.5 = 5.5 degrees per minute and the smaller angle ignores direction. ③ At 4 the signed angle of minute hand minus hour hand is −120°. ④ It rises to 540° at 6. ⑤ The first target is −60° and the last is 420°. ⑥ The gap is 480/5.5 = 960/11 minutes.
 
-**Without a formula** — The qualifying positions in order are 60° behind, 60° ahead, 60° behind again and 60° ahead again. From first to last the gain is one turn plus 120°. This is four-thirds of a 720/11 minute relative cycle.
+**Without a formula** — ① At four the minute hand trails by 120°. ② By six it has gained 660°. ③ List only positions within that sweep. ④ The qualifying positions in order are 60° behind, 60° ahead, 60° behind again and 60° ahead again. ⑤ From first to last the gain is one turn plus 120°. ⑥ This is four-thirds of a 720/11 minute relative cycle. ⑦ 4 × 720/33 = 960/11 minutes.
 
-**Exam tip** — Check 300° as well as 60° when using directed angles.
+**Shortcut** — ① The first and last qualifying positions differ by one full turn plus twice 60°. ② Double 480 and divide by 11 to get 960/11 minutes.
 
 </details>
 
@@ -282,13 +282,13 @@ Two cyclists start simultaneously from opposite towns 90 km apart and meet after
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR12-M17 · Meeting after reversal
+**Answer A** · 27 · AR12-M17 · Meeting after reversal
 
-**Formula method** — The two riders cover 270 km by the second meeting, taking 270/(90/2) = 6 hours. The faster covers 90+72 = 162 km, giving 27 km/h.
+**Formula method** — ① The first approach covers one road length. ② Between meetings each cyclist reaches the other end and together they cover two more road lengths. ③ The two riders cover 270 km by the second meeting, taking 270/(90/2) = 6 hours. ④ The faster covers 90+72 = 162 km, giving 27 km/h.
 
-**Without a formula** — On their return legs the faster rider has covered 72 km and the slower 18. Including one full trip each gives a distance ratio of 162 to 108, or 3 to 2. Divide the closing speed of 45 in that ratio.
+**Without a formula** — ① The faster cyclist is 18 km short of home. ② The slower one has only travelled 18 km since turning. ③ On their return legs the faster rider has covered 72 km and the slower 18. ④ Including one full trip each gives a distance ratio of 162 to 108, or 3 to 2. ⑤ Divide the closing speed of 45 in that ratio. ⑥ 45 × 3/5 = 27 km/h.
 
-**Exam tip** — Mark the town from which the 18 km is measured.
+**Shortcut** — ① The second meeting takes three times the first meeting time. ② Divide the faster rider’s 180−18 km by 6 to get 27 km/h.
 
 </details>
 
@@ -306,13 +306,13 @@ A bookseller gets 12 books for the listed wholesale price of 10. He sells at tha
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR06-M18 · Break-even threshold
+**Answer D** · 12 · AR06-M18 · Break-even threshold
 
-**Formula method** — If g are given away, 0.95(240−g) ≥ 200 × 1.083. Hence at least 228 must be sold, so g ≤ 12.
+**Formula method** — ① Each group of 12 costs ten list prices, so 240 books cost 200 list prices. ② The minimum receipts are 200 × 1.083. ③ If g are given away, 0.95(240−g) ≥ 200 × 1.083. ④ Hence at least 228 must be sold, so g ≤ 12.
 
-**Without a formula** — Take a ₹100 list price. The target is ₹21660 on ₹20000 cost. At ₹95 per book, 228 sales give exactly ₹21660. One sale fewer fails.
+**Without a formula** — ① For a ₹100 list price, the shop pays for 200 books even though it receives 240. ② A discount removes ₹5 from each paid sale. ③ Take a ₹100 list price. ④ The target is ₹21660 on ₹20000 cost. ⑤ At ₹95 per book, 228 sales give exactly ₹21660. ⑥ One sale fewer fails. ⑦ 240−228 = 12 books.
 
-**Exam tip** — Round the required sales up whenever a fraction occurs.
+**Shortcut** — ① Since 1.083 = 0.95 × 1.14, paid sales must be 114% of 200. ② Subtract 228 from 240 to get 12 free books.
 
 </details>
 
@@ -330,13 +330,13 @@ A, B and C share ₹19,800 for a job. First, each receives ₹200 per day actual
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR11-M06 · Contract and fixed allowance
+**Answer C** · 816 · AR11-M06 · Contract and fixed allowance
 
-**Formula method** — Allowances total ₹4800. Output ratio = 30:24:20. Net gap = 15000 × 6/74 − 400 ≈ ₹816.22.
+**Formula method** — ① Split the contract into attendance pay and output pay. ② A, B and C produce 6 × 5, 8 × 3 and 10 × 2 units respectively. ③ Allowances total ₹4800. ④ Output ratio = 30:24:20. ⑤ Net gap = 15000 × 6/74 − 400 ≈ ₹816.22.
 
-**Without a formula** — A produces six more of the 74 units. Those units are worth about ₹1216, but B has two extra days of allowance. Deduct ₹400.
+**Without a formula** — ① Pay for the 24 days first. ② That costs ₹4,800 and leaves ₹15,000 to buy 74 units of work. ③ A produces six more of the 74 units. ④ Those units are worth about ₹1216, but B has two extra days of allowance. ⑤ Deduct ₹400. ⑥ ₹1216−₹400 = ₹816 after rounding.
 
-**Exam tip** — Calculate allowances by attendance before dividing the balance.
+**Shortcut** — ① Compute only A’s advantage. ② Six extra units give ₹90,000/74. ③ Two fewer daily allowances cost ₹400. ④ Round the difference to ₹816.
 
 </details>
 
@@ -354,13 +354,13 @@ Two circles of radii 13 cm and 15 cm have centres P and Q, 14 cm apart. They int
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR14-M10 · Common chord and quadrilateral
+**Answer B** · 168 · AR14-M10 · Common chord and quadrilateral
 
-**Formula method** — Let the chord meet PQ at H. PH = (13²−15²+14²)/28 = 5. Hence XH = √(169−25) = 12. The perpendicular diagonals give area 14 × 24/2 = 168.
+**Formula method** — ① The line joining the centres bisects their common chord at right angles. ② Call the intersection H. The two right triangles have hypotenuses 13 and 15. ③ Subtract PH² + XH² = 169 from QH² + XH² = 225. ④ Since PH+QH = 14 and QH²−PH² = 56, the difference QH−PH is 4. ⑤ PH = (13²−15²+14²)/28 = 5. ⑥ Hence XH = √(169−25) = 12. ⑦ The perpendicular diagonals give area 14 × 24/2 = 168.
 
-**Without a formula** — Triangle PXQ has sides 13,14,15. Recognise the two right triangles 5–12–13 and 9–12–15 along the 14 cm base. The reflected triangle below the base doubles the area of 84.
+**Without a formula** — ① Split the quadrilateral along PQ. ② X and Y are equally far from this line because both points belong to the two circles. ③ Triangle PXQ has sides 13,14,15. ④ Recognise the two right triangles 5–12–13 and 9–12–15 along the 14 cm base. ⑤ The reflected triangle below the base doubles the area of 84. ⑥ 84 × 2 = 168 cm².
 
-**Exam tip** — The common chord is twice the altitude of triangle PXQ.
+**Shortcut** — ① Memorise the 13–14–15 triangle area of 84 or recover it from height 12 on base 14. ② Two copies give 168 cm².
 
 </details>
 
@@ -378,13 +378,13 @@ A batter is dismissed in every innings. After 12 innings the average is 38. The 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR05-M13 · Batting average and target
+**Answer B** · 70 · AR05-M13 · Batting average and target
 
-**Formula method** — Let the last score be x. Then (420+3x)/15 − (420+2x)/14 = 2. Solving gives x = 70.
+**Formula method** — ① Let the last score be x. ② The other new scores are x−24 and x−12. ③ The first twelve total 456, so the fourteen-innings total is 420+2x. ④ The fifteen-innings total is 420+3x. ⑤ Then (420+3x)/15 − (420+2x)/14 = 2. ⑥ Solving gives x = 70.
 
-**Without a formula** — The final score must exceed the previous average by 30. Test a last score of 70 with earlier scores 46 and 58. The averages are 40 and 42.
+**Without a formula** — ① Raising an average by two across fifteen innings requires the last score to supply two extra runs for every innings. ② The final score must exceed the previous average by 30. ③ Test a last score of 70 with earlier scores 46 and 58. ④ The averages are 40 and 42.
 
-**Exam tip** — Use the new innings count when turning an average rise into a surplus.
+**Shortcut** — ① The last score is 30 above the old mean. ② The previous two are therefore 6 and 18 above it. ③ The first twelve must each average 24/12 = 2 below it. ④ Old mean 40, last score 70.
 
 </details>
 
@@ -402,13 +402,13 @@ At 6 a.m. on Tuesday a clock is 8 minutes slow. At 10 p.m. on Thursday it is 12 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR13-M16 · Clock corrected by two observations
+**Answer C** · 456 · AR13-M16 · Clock corrected by two observations
 
-**Formula method** — The error changes by 20 minutes in 64 hours. Zero error comes after 64 × 8/20 = 25.6 hours. Subtract 18 hours to midnight, leaving 7.6 × 60 = 456 minutes.
+**Formula method** — ① From Tuesday 6 a.m. to Thursday 6 a.m. is 48 hours. ② Add 16 hours for the rest of Thursday up to 10 p.m. ③ The error changes by 20 minutes in 64 hours. ④ Zero error comes after 64 × 8/20 = 25.6 hours. ⑤ Subtract 18 hours to midnight, leaving 7.6 × 60 = 456 minutes.
 
-**Without a formula** — Split the interval into five equal parts of 12 hours 48 minutes. The first two parts remove the eight-minute deficit. Add 25 hours 36 minutes to Tuesday 6 a.m. to get Wednesday 7:36 a.m.
+**Without a formula** — ① Moving from eight minutes behind to twelve ahead means the clock must gain 20 minutes. ② It becomes correct after two-fifths of that gain. ③ Split the interval into five equal parts of 12 hours 48 minutes. ④ The first two parts remove the eight-minute deficit. ⑤ Add 25 hours 36 minutes to Tuesday 6 a.m. to get Wednesday 7:36 a.m. ⑥ 7 × 60+36 = 456 minutes.
 
-**Exam tip** — Use the sum of the two error magnitudes when the clock changes from slow to fast.
+**Shortcut** — ① Take 40% of 64 hours in minutes, then deduct Tuesday’s remaining 18 hours. ② This gives 1536−1080 = 456.
 
 </details>
 
@@ -426,13 +426,13 @@ A passenger in a train moving at 36 km/h sees an oncoming express pass her in 8 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR12-M12 · Passenger and platforms
+**Answer A** · 24 · AR12-M12 · Passenger and platforms
 
-**Formula method** — Let express speed be v m/s. Then 8(v+10) = 20v−160, giving v = 20 and length = 240 m. Overtaking time = 240/(20−10) = 24.
+**Formula method** — ① Convert 36 km/h to 10 m/s. ② Passing the passenger uses the express length alone, while clearing the platform adds 160 m. ③ Let express speed be v m/s. ④ Then 8(v+10) = 20v−160, giving v = 20 and length = 240 m. ⑤ Overtaking time = 240/(20−10) = 24.
 
-**Without a formula** — In the first eight seconds the passenger contributes 80 m to closing the gap. The express needs another 12 seconds to cover that 80 m and the 160 m platform. It moves at 20 m/s. Relative speed falls from 30 to 10, so the time triples.
+**Without a formula** — ① Compare the two starting positions of the front of the express. ② During the shorter observation the passenger moves towards the rear of the express. ③ In the first eight seconds the passenger contributes 80 m to closing the gap. ④ The express needs another 12 seconds to cover that 80 m and the 160 m platform. ⑤ It moves at 20 m/s. ⑥ Relative speed falls from 30 to 10, so the time triples. ⑦ 8 × 3 = 24 seconds.
 
-**Exam tip** — A passenger counts as a point, even on a long train.
+**Shortcut** — ① The express covers 160+80 = 240 m in the extra 12 seconds. ② Its speed is twice the passenger’s, so approach and overtaking speeds are 3:1. ③ Multiply 8 by 3.
 
 </details>
 
@@ -450,13 +450,13 @@ A and B take 10 and 15 days separately. They work together for 3 days, after whi
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR11-M04 · Individual pay rates
+**Answer C** · 2520 · AR11-M04 · Individual pay rates
 
-**Formula method** — C does (1−7/10−3/15)/4 = 1/40 daily. Rates A:B:C = 12:8:3. A earns 7 × 690 × 12/23 = 2520.
+**Formula method** — ① A works for all seven days and B only the first three. ② Subtract their contributions before dividing the rest among C’s four days. ③ C does (1−7/10−3/15)/4 = 1/40 daily. ④ Rates A:B:C = 12:8:3. ⑤ A earns 7 × 690 × 12/23 = 2520.
 
-**Without a formula** — Of 120 units, A does 84 and B does 24. C does 12 over four days. Daily pay per unit is ₹690/(12+8+3) = ₹30. A earns ₹30 on each of 84 units.
+**Without a formula** — ① Use 120 units so A completes 10 daily and B completes 8. ② Their work leaves 12 units for C. ③ Of 120 units, A does 84 and B does 24. ④ C does 12 over four days. ⑤ Daily pay per unit is ₹690/(12+8+3) = ₹30. ⑥ A earns ₹30 on each of 84 units. ⑦ 84 × ₹30 = ₹2520.
 
-**Exam tip** — ₹690 is the sum of daily rates, not the contract price.
+**Shortcut** — ① A earns 12 of every 23 daily pay shares. ② Cancel ₹690 ÷ 23 to ₹30, then calculate 30 × 12 × 7 = ₹2520.
 
 </details>
 
@@ -474,13 +474,13 @@ On day one three equally efficient people begin a job. Two more join at the star
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR10-M16 · Team assembled gradually
+**Answer C** · 41/3 · AR10-M16 · Team assembled gradually
 
-**Formula method** — The first seven terms from 3 to 15 sum to 7 × 9 = 63. Four further days add 60. Time = 123/9 = 41/3 days.
+**Formula method** — ① Find the ramp-up period from 3+2(n−1) = 15. ② The seventh day already has 15 workers, leaving four additional days. ③ The first seven terms from 3 to 15 sum to 7 × 9 = 63. ④ Four further days add 60. ⑤ Time = 123/9 = 41/3 days.
 
-**Without a formula** — Pair 3 with 15, 5 with 13 and 7 with 11. Together with 9 these equal seven days of nine workers. The last 60 worker-days need 6⅔ more.
+**Without a formula** — ① Write the daily counts only until the team stops growing. ② The sequence 3, 5, 7, 9, 11, 13, 15 balances around nine. ③ Pair 3 with 15, 5 with 13 and 7 with 11. ④ Together with 9 these equal seven days of nine workers. ⑤ The last 60 worker-days need 6⅔ more. ⑥ 7+6⅔ = 41/3 days.
 
-**Exam tip** — Day seven already includes the first full team.
+**Shortcut** — ① Seven days average exactly nine workers. ② The remaining four days at 15 equate to 4 × 5/3 days at nine. ③ Add 7 to get 41/3 days.
 
 </details>
 
@@ -498,13 +498,13 @@ A family saves 25% of its income. Its income then increases by 20% and its expen
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR04-M12 · Relative base changes
+**Answer D** · 50/3 · AR04-M12 · Relative base changes
 
-**Formula method** — On 100 units, income is now 120 and expenditure 84. Desired expenditure = 120−50 = 70. Cut = 100 × 14/84 = 50/3 percent.
+**Formula method** — ① Let old income be 100. ② Old spending is 75, while target savings are 2 × 25 = 50. ③ On 100 units, income is now 120 and expenditure 84. ④ Desired expenditure = 120−50 = 70. ⑤ Cut = 100 × 14/84 = 50/3 percent.
 
-**Without a formula** — Choose an old income of ₹1000. At present ₹360 is saved. A further ₹140 must come from ₹840 spent. That is one-sixth.
+**Without a formula** — ① On ₹1000, the original spending is ₹750. ② Add ₹90 for the spending increase and ₹200 to income. ③ Choose an old income of ₹1000. ④ At present ₹360 is saved. ⑤ A further ₹140 must come from ₹840 spent. ⑥ That is one-sixth. ⑦ 100 ÷ 6 = 50/3 percent.
 
-**Exam tip** — The question uses new expenditure as its base.
+**Shortcut** — ① The allowed spend is 70 against 84 actual. ② Cancel 14/84 to 1/6, or 50/3 percent.
 
 </details>
 
@@ -522,13 +522,13 @@ A positive integer n greater than 20 satisfies two conditions. On dividing 2ⁿ 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR01-M39 · Simultaneous cycles
+**Answer B** · 9 · AR01-M39 · Simultaneous cycles
 
-**Formula method** — The cycles give n = 2 modulo 3 and n = 3 modulo 4. The first two above 20 are 23 and 35. Exponent 58 is 2 modulo 4, giving 9.
+**Formula method** — ① Powers of 2 modulo 7 repeat 2,4,1. ② Powers of 3 modulo 5 repeat 3,4,2,1. ③ The cycles give n = 2 modulo 3 and n = 3 modulo 4. ④ The first two above 20 are 23 and 35. ⑤ Exponent 58 is 2 modulo 4, giving 9.
 
-**Without a formula** — The second condition alone forces each qualifying exponent to leave 3 on division by 4. Their sum leaves 2, so the last digit matches that of 7².
+**Without a formula** — ① Divide successive powers of 3 by 5. ② The remainders first reach 2 at exponent 3 and repeat every four powers. ③ The second condition alone forces each qualifying exponent to leave 3 on division by 4. ④ Their sum leaves 2, so the last digit matches that of 7². ⑤ 49 ends in 9.
 
-**Exam tip** — Once periodicity ensures two solutions, their actual values are unnecessary.
+**Shortcut** — ① Ignore the 7 condition for the units digit. ② Both exponents are 3 modulo 4. ③ The sum behaves like exponent 2, so 7² ends in 9.
 
 </details>
 
@@ -546,13 +546,13 @@ A shopkeeper sells two articles for ₹1440 each, gaining 20% on one and losing 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR06-M10 · Equal net prices
+**Answer A** · 1600 · AR06-M10 · Equal net prices
 
-**Formula method** — Total cost = 1440/1.2 + 1440/0.9 +1200 = 4000. Third sale = 4480−2880 = 1600.
+**Formula method** — ① Reverse each sale separately. ② The two selling prices represent 120% and 90% of their own costs. ③ Total cost = 1440/1.2 + 1440/0.9 +1200 = 4000. ④ Third sale = 4480−2880 = 1600.
 
-**Without a formula** — The first sale gains ₹240 and the second loses ₹160. Only ₹80 of the required ₹480 profit is covered. Add ₹400 to the last cost.
+**Without a formula** — ① ₹1440 is six parts of ₹240 in the first sale and nine parts of ₹160 in the second. ② The costs are ₹1200 and ₹1600. ③ The first sale gains ₹240 and the second loses ₹160. ④ Only ₹80 of the required ₹480 profit is covered. ⑤ Add ₹400 to the last cost.
 
-**Exam tip** — The equal-SP shortcut requires equal gain and loss rates.
+**Shortcut** — ① The costs total ₹4000. ② Subtract ₹2880 already collected from 112% of ₹4000 to get ₹1600.
 
 </details>
 
@@ -570,13 +570,13 @@ A sum is distributed among three teams, equally within each team, in the ratio 4
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR03-M14 · Reallocation by headcount
+**Answer D** · 60 · AR03-M14 · Reallocation by headcount
 
-**Formula method** — The first member loses (1/2−3/7)x = x/14 = 150. The third gains (3/7−2/5)x = x/35 = 60.
+**Formula method** — ① Write the three team totals as 4x, 5x and 6x. ② The common payment is 15x/35. ③ The first member loses (1/2−3/7)x = x/14 = 150. ④ The third gains (3/7−2/5)x = x/35 = 60.
 
-**Without a formula** — Take ₹2100 per team part. Old individual shares are ₹1050, ₹875 and ₹840. A common share of ₹900 gives the stated loss and a ₹60 gain.
+**Without a formula** — ① A first-team member originally receives half a part. ② After pooling, that becomes three-sevenths. ③ The gap is one-fourteenth of a part, worth ₹150. ④ Take ₹2100 per team part. ⑤ Old individual shares are ₹1050, ₹875 and ₹840. ⑥ A common share of ₹900 gives the stated loss and a ₹60 gain.
 
-**Exam tip** — Equal team shares and equal individual shares differ.
+**Shortcut** — ① The first loss is 1/14 of a part and the third gain is 3/7−2/5 = 1/35. ② Take 14/35 of ₹150 to get ₹60.
 
 </details>
 
@@ -594,13 +594,13 @@ In a two-candidate election 12% of registered voters abstained. Of the votes cas
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR04-M09 · Election reversal
+**Answer C** · 10000 · AR04-M09 · Election reversal
 
-**Formula method** — A transfer changes the lead by twice its size. Thus 0.88 × 0.95 × 0.10 × N = 836, giving N = 10000.
+**Formula method** — ① The original margin is 55%−45% of valid votes. ② Moving one vote from winner to loser reduces that margin by two. ③ A transfer changes the lead by twice its size. ④ Thus 0.88 × 0.95 × 0.10 × N = 836, giving N = 10000.
 
-**Without a formula** — Each side would have 50% after the transfer. Five percentage points equal 418 votes, so 8360 valid votes came from 8800 cast by 10000 registered voters.
+**Without a formula** — ① A tie needs the winner to give up exactly five votes per hundred valid votes. ② Each side would have 50% after the transfer. ③ Five percentage points equal 418 votes, so 8360 valid votes came from 8800 cast by 10000 registered voters.
 
-**Exam tip** — Correcting a transfer differs from deleting votes.
+**Shortcut** — ① For 100 registered voters the transfer is 88 × 0.95 × 0.05 = 4.18 votes. ② Scale 4.18 to 418 and 100 to 10,000.
 
 </details>
 
@@ -618,13 +618,13 @@ A boat travels 18 km upstream in 90 minutes. Its engine then stops for 20 minute
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR12-M14 · Engine failure
+**Answer A** · 32 · AR12-M14 · Engine failure
 
-**Formula method** — For current c, downstream speed = 12+2c. Thus c/3 + 5(12+2c)/6 = 18, so c = 4. The engine alone gives 16 km/h, or 32 km in two hours.
+**Formula method** — ① Upstream speed is 18 ÷ 1.5 = 12 km/h. ② Changing direction adds the current twice to that speed. ③ For current c, downstream speed = 12+2c. ④ Thus c/3 + 5(12+2c)/6 = 18, so c = 4. ⑤ The engine alone gives 16 km/h, or 32 km in two hours.
 
-**Without a formula** — At the upstream rate, 50 minutes accounts for 10 km. The missing 8 km represents the current acting twice for 50 minutes and once for 20. That is two hours of drift, giving 4 km/h. Add this to 12.
+**Without a formula** — ① Use 12 km/h as the baseline for powered travel. ② Downstream motion adds two current contributions and drifting adds one. ③ At the upstream rate, 50 minutes accounts for 10 km. ④ The missing 8 km represents the current acting twice for 50 minutes and once for 20. ⑤ That is two hours of drift, giving 4 km/h. ⑥ Add this to 12. ⑦ Two hours at 16 km/h give 32 km.
 
-**Exam tip** — The drift shortens the powered return leg.
+**Shortcut** — ① Each 1 km/h of current adds exactly 2 km over the return trip. ② The extra 8 km means current 4, hence 2 × (12+4) = 32 km.
 
 </details>
 
@@ -642,13 +642,13 @@ Three lengths of 347 cm, 491 cm and 707 cm are each cut into the greatest possib
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR01-M33 · Common remainder reconstruction
+**Answer B** · 2 · AR01-M33 · Common remainder reconstruction
 
-**Formula method** — The greatest length is HCF(144,216) = 72. Each remainder is 59 cm. The joined length gives floor(177/72) = 2 pieces.
+**Formula method** — ① Equal remainders disappear on subtraction. ② The piece length must divide both 491−347 and 707−491. ③ The greatest length is HCF(144,216) = 72. ④ Each remainder is 59 cm. ⑤ The joined length gives floor(177/72) = 2 pieces.
 
-**Without a formula** — The first two differences equal two and three lengths of 72. Each leftover is 13 short of a full piece. Three together fall short by only 39, so two full pieces fit.
+**Without a formula** — ① The gaps are 144 cm and 216 cm. ② Their difference is 72 cm and both are multiples of it. ③ The first two differences equal two and three lengths of 72. ④ Each leftover is 13 short of a full piece. ⑤ Three together fall short by only 39, so two full pieces fit.
 
-**Exam tip** — The equal scraps are joined only after cutting.
+**Shortcut** — ① 347 is 13 below 360. ② Three deficits total 39, less than one 72 cm piece. ③ Thus three remainders yield exactly two pieces.
 
 </details>
 
@@ -666,13 +666,13 @@ For every integer k from 1 to 7 inclusive, write 1/(√(k+2) + √k). If their s
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR02-M08 · Rationalisation and cancellation
+**Answer C** · 2 · AR02-M08 · Rationalisation and cancellation
 
-**Formula method** — Each term is (√(k+2)−√k)/2. Thus 2S = √8 + √9 − √1 − √2 = 2 + √2. The required square is 2.
+**Formula method** — ① Multiply numerator and denominator by the difference of the two roots. ② The denominator becomes (k+2)−k = 2. ③ Each term is (√(k+2)−√k)/2. ④ Thus 2S = √8 + √9 − √1 − √2 = 2 + √2. ⑤ The required square is 2.
 
-**Without a formula** — Separate odd and even indices. The odd terms cover half the gap from 1 to 3. The even terms add half the gap from √2 to √8, or √2/2.
+**Without a formula** — ① The first term joins √1 to √3, the next joins √2 to √4. ② Each later term continues one of these chains. ③ Separate odd and even indices. ④ The odd terms cover half the gap from 1 to 3. ⑤ The even terms add half the gap from √2 to √8, or √2/2.
 
-**Exam tip** — Two chains survive because indices jump by two.
+**Shortcut** — ① In twice the sum retain only the final two roots minus the first two. ② Cancelling 3−1 against the given 2 leaves √8−√2 = √2. ③ Square to get 2.
 
 </details>
 
@@ -690,13 +690,13 @@ Six men and eight women finish a job in 12 days, while eight men and four women 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR10-M11 · Mixed workforce
+**Answer D** · 19.8 · AR10-M11 · Mixed workforce
 
-**Formula method** — 72m+96w = 80m+40w implies m = 7w. Take rates 7 and 1. Total work = 600. Remaining time = (600−6 × 34)/20 = 19.8 days.
+**Formula method** — ① Let m and w denote one day of work by one man and one woman respectively. ② Both original schedules complete exactly the same job. ③ 72m+96w = 80m+40w implies m = 7w. ④ Take rates 7 and 1. ⑤ Total work = 600. ⑥ Remaining time = (600−6 × 34)/20 = 19.8 days.
 
-**Without a formula** — The second schedule uses 8 more man-days but 56 fewer woman-days. Exchange each man-day for seven woman-days. Of 600 equivalent days, 204 are used and 396 remain for a team worth 20 daily.
+**Without a formula** — ① Expand the schedules into total days of attendance. ② The first uses 72 and 96, the second 80 and 40. ③ The second schedule uses 8 more man-days but 56 fewer woman-days. ④ Exchange each man-day for seven woman-days. ⑤ Of 600 equivalent days, 204 are used and 396 remain for a team worth 20 daily. ⑥ 396 ÷ 20 = 19.8 days.
 
-**Exam tip** — Do not add the six completed days to the requested balance.
+**Shortcut** — ① Convert to units of one woman’s output. ② The original 50-unit crew needs 12 days. ③ Deduct six days at 34 and divide by 20 to get 19.8 more days.
 
 </details>
 
@@ -714,13 +714,13 @@ A running track consists of two equal straight sections and two semicircular end
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR14-M12 · Stadium boundary
+**Answer A** · 1438.5 · AR14-M12 · Stadium boundary
 
-**Formula method** — Inner radius = 176/(2π) = 28. Area = 224 × 3.5 + π(31.5²−28²) = 784+654.5 = 1438.5.
+**Formula method** — ① Two semicircles make one full circle. ② Subtract the two straights before finding the radius. ③ Inner radius = 176/(2π) = 28. ④ Area = 224 × 3.5 + π(31.5²−28²) = 784+654.5 = 1438.5.
 
-**Without a formula** — The middle of the lane is 1.75 m outside the inner edge. The two bends together add 11 m to that middle perimeter. A strip of length 411 m and width 3.5 m has the required area.
+**Without a formula** — ① A strip on a bend has the same area as its middle arc length multiplied by the width. ② Average the two edge lengths to see why. ③ The middle of the lane is 1.75 m outside the inner edge. ④ The two bends together add 11 m to that middle perimeter. ⑤ A strip of length 411 m and width 3.5 m has the required area. ⑥ 411 × 3.5 = 1438.5 m².
 
-**Exam tip** — Only the curved portions lengthen. The straight sections keep their length.
+**Shortcut** — ① Use inner perimeter × width plus one circle of the lane width as radius. ② That gives 400 × 3.5 + 38.5 = 1438.5 m².
 
 </details>
 
@@ -738,13 +738,13 @@ A hollow metal cylinder of external diameter 20 cm, internal diameter 16 cm and 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR15-M10 · Recasting with wastage
+**Answer A** · 18 · AR15-M10 · Recasting with wastage
 
-**Formula method** — Cancel π. Available volume = 0.9(100−64) × 30 = 972. The cones use 12 × 9 × 9/3 = 324. Each sphere uses 4 × 27/3 = 36. The count is 648/36 = 18.
+**Formula method** — ① Subtract the inner cylinder volume from the outer one. ② Use radii of 10 and 8, then retain 90% of the difference. ③ All three volume calculations contain π, so divide each by π. ④ Available volume = 0.9(100−64) × 30 = 972. ⑤ The cones use 12 × 9 × 9/3 = 324. ⑥ Each sphere uses 4 × 27/3 = 36. ⑦ The count is 648/36 = 18.
 
-**Without a formula** — The original shell contains 30 sphere volumes. Losing one in ten leaves 27. A cone of the given size uses three-quarters of a sphere, so the cones account for nine more. That leaves 18.
+**Without a formula** — ① Each sphere occupies 36π cm³. ② The original shell has cross-section 36π cm² and height 30 cm. ③ The original shell contains 30 sphere volumes. ④ Losing one in ten leaves 27. ⑤ A cone of the given size uses three-quarters of a sphere, so the cones account for nine more. ⑥ That leaves 18.
 
-**Exam tip** — Apply the loss to the original metal before deducting the cast cones.
+**Shortcut** — ① A cone with height three times its radius occupies three-quarters of the matching sphere. ② Deduct 12 × 3/4 from 90% of 30 to get 18.
 
 </details>
 
@@ -762,13 +762,13 @@ A positive divisor of 2⁶ × 3⁴ × 5³ is selected. It must be a perfect squa
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR01-M10 · Divisor restrictions
+**Answer D** · 6 · AR01-M10 · Divisor restrictions
 
-**Formula method** — The selected exponents must be even. For 2 use 2,4,6. For 3 the exponent is at least 1 and at most 3, hence 2. For 5 use 0 or 2. Count = 3 × 1 × 2.
+**Formula method** — ① For the selected divisor to be square, each exponent must be even. ② Divisibility by 12 requires at least two twos and one three. ③ The selected exponents must be even. ④ For 2 use 2,4,6. ⑤ For 3 the exponent is at least 1 and at most 3, hence 2. ⑥ For 5 use 0 or 2. ⑦ Count = 3 × 1 × 2. ⑧ 3 × 1 × 2 = 6 choices.
 
-**Without a formula** — Remove 15 from the original number to reserve it for the complement. The selected square must be a multiple of 36. The possible square roots are 6,12,24 and their fivefold multiples.
+**Without a formula** — ① Reserve one factor each of 3 and 5 for the complement. ② In the remaining product the square root can contain at most three twos, one three and one five. ③ Divide the original number by 15 to reserve it for the complement. ④ The selected square must be a multiple of 36. ⑤ The possible square roots are 6,12,24 and their fivefold multiples.
 
-**Exam tip** — Reserve prime factors for the other divisor before counting.
+**Shortcut** — ① The exponent of 3 is forced to 2. ② There are three choices for the exponent of 2 and two for 5. ③ Multiply 3 × 2 = 6.
 
 </details>
 
@@ -786,13 +786,13 @@ A tent has a cylindrical wall 3 m high and a conical roof. Its base diameter is 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR15-M12 · Tent and cutting allowance
+**Answer B** · 56952 · AR15-M12 · Tent and cutting allowance
 
-**Formula method** — Roof slant = √(24²+7²) = 25 m. Net area = 44 × 3 + 22 × 25−4 = 678 m². Cost = 678 × 1.05 × 80 = 56952.
+**Formula method** — ① Subtract the cylindrical height before applying Pythagoras. ② Only the curved wall and roof need covering. ③ Roof slant = √(24²+7²) = 25 m. ④ Net area = 44 × 3 + 22 × 25−4 = 678 m². ⑤ Cost = 678 × 1.05 × 80 = 56952.
 
-**Without a formula** — Unroll the wall into a 44 m by 3 m strip. The roof sector has arc 44 m and radius 25 m, giving half their product, 550 m². After excluding the door, charge ₹84 per net square metre.
+**Without a formula** — ① The circular base has circumference 44 m. ② The roof rises 24 m over a radius of 7 m, so its sloping edge measures 25 m. ③ Unroll the wall into a 44 m by 3 m strip. ④ The roof sector has arc 44 m and radius 25 m, giving half their product, 550 m². ⑤ After excluding the door, charge ₹84 per net square metre. ⑥ 678 × 84 = ₹56,952.
 
-**Exam tip** — Use the height above the wall for the roof and remove the door before adding the allowance.
+**Shortcut** — ① Treat the roof as 12.5 m of extra wall height. ② Calculate (44 × 15.5−4) × 84 = ₹56,952.
 
 </details>
 
@@ -810,13 +810,13 @@ At a centre 80% of men and 70% of women qualified. Of those who qualified, 60% w
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR04-M13 · Weighted pass levels
+**Answer A** · 2800/37 · AR04-M13 · Weighted pass levels
 
-**Formula method** — Let Q qualify. Total = 0.6Q/0.8 + 0.4Q/0.7 = 37Q/28. Hence the pass percentage is 2800/37.
+**Formula method** — ① The qualified male-to-female ratio is 3:2. ② Divide each qualified count by its own pass fraction to recover the original group. ③ Let Q qualify. ④ Total = 0.6Q/0.8 + 0.4Q/0.7 = 37Q/28. ⑤ Hence the pass percentage is 2800/37.
 
-**Without a formula** — Take 140 qualified candidates. The 84 men came from 105 and the 56 women from 80. This gives 140 out of 185.
+**Without a formula** — ① Choose a multiple of five that makes both reversals exact. ② With 140 passes, three-fifths are men. ③ Take 140 qualified candidates. ④ The 84 men came from 105 and the 56 women from 80. ⑤ This gives 140 out of 185. ⑥ 140 × 100/185 = 2800/37 percent.
 
-**Exam tip** — The 60:40 ratio applies to qualifiers.
+**Shortcut** — ① Recover the original ratio as (3/0.8):(2/0.7) = 21:16. ② Passes total 16.8+11.2 = 28 of 37, giving 2800/37 percent.
 
 </details>
 
@@ -834,13 +834,13 @@ A dealer marks each packet 60% above cost. Customers paying for five packets rec
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR06-M11 · Discount versus free units
+**Answer D** · 50 · AR06-M11 · Discount versus free units
 
-**Formula method** — Profit per bundle = [5 × 1.6 × 0.9 − 6]C = 1.2C. Divide ₹720 by 12 × 1.2 to obtain ₹50.
+**Formula method** — ① If one packet costs c, the customer pays for five at 1.6c each less 10%. ② The seller supplies six. ③ Profit per bundle = [5 × 1.6 × 0.9 − 6]C = 1.2C. ④ Divide ₹720 by 12 × 1.2 to obtain ₹50.
 
-**Without a formula** — At ₹50 cost the tag is ₹80. Five tags less ₹40 give ₹360. Six packets cost ₹300, leaving the required ₹60 per bundle.
+**Without a formula** — ① The required profit on one bundle is ₹720 ÷ 12 = ₹60. ② Test the cost options by checking one bundle. ③ At ₹50 cost the tag is ₹80. ④ Five tags less ₹40 give ₹360. ⑤ Six packets cost ₹300, leaving the required ₹60 per bundle.
 
-**Exam tip** — The free packet costs the seller money.
+**Shortcut** — ① Five paid packets recover 5 × 1.44 = 7.2 cost units. ② Profit is 1.2 units, so ₹60 ÷ 1.2 = ₹50.
 
 </details>
 
@@ -858,13 +858,13 @@ Twenty workers can complete a job in 18 days of six hours each. After six such d
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR10-M15 · Failed workers and overtime
+**Answer D** · 4/3 · AR10-M15 · Failed workers and overtime
 
-**Formula method** — Remaining standard hours = 20 × 12 × 6. Effective daily hours = 15 × 8 × 0.9. Delay = 1440/108−12 = 4/3 days.
+**Formula method** — ① Total work is workers × hours × days at the initial efficiency. ② Six days use one-third of it. ③ Remaining standard hours = 20 × 12 × 6. ④ Effective daily hours = 15 × 8 × 0.9. ⑤ Delay = 1440/108−12 = 4/3 days.
 
-**Without a formula** — The longer shift exactly offsets the lost workers. At nine-tenths efficiency the remaining 12 days stretch to 13⅓ days.
+**Without a formula** — ① Compare daily hours directly. ② The old group provides 20 × 6 = 120 hours and the new group 15 × 8 = 120. ③ The longer shift exactly offsets the lost workers. ④ At nine-tenths efficiency the remaining 12 days stretch to 13⅓ days. ⑤ 13⅓−12 = 4/3 extra days.
 
-**Exam tip** — Apply the fall in efficiency only after day six.
+**Shortcut** — ① At 90% efficiency the extra time is 10/90 of the planned remaining time. ② Take 12/9 = 4/3 days.
 
 </details>
 
@@ -882,13 +882,13 @@ A 60 L vessel contains milk and water. First 12 L of mixture is replaced by wate
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR09-M04 · Reverse unequal replacement
+**Answer D** · 15 · AR09-M04 · Reverse unequal replacement
 
-**Formula method** — If original milk is M, then 0.8 × 0.75M + 15 = 42. Hence M = 45 and original water = 15 L.
+**Formula method** — ① Track the milk left after each removal. ② The first retains 48/60 of the original milk and the second retains 45/60 of that. ③ If original milk is M, then 0.8 × 0.75M + 15 = 42. ④ Hence M = 45 and original water = 15 L.
 
-**Without a formula** — Work back with water. The final 18 L is three-quarters of the water before the second draw. Of those 24 L, 12 L were added in the first step. Restore the removed fifth to get 15 L.
+**Without a formula** — ① Pure milk adds no water, so reversing the last operation is especially easy. ② The final 30% water equals 18 L. ③ Work back with water. ④ The final 18 L is three-quarters of the water before the second draw. ⑤ Of those 24 L, 12 L were added in the first step. ⑥ Restore the removed fifth to get 15 L.
 
-**Exam tip** — Track the ingredient absent from the last refill.
+**Shortcut** — ① Undo the two draws in reverse order. ② Calculate (18 × 4/3−12) × 5/4 = 15 L of original water.
 
 </details>
 
@@ -906,13 +906,13 @@ A trader pays the quoted wholesale rate for 1 kg but receives 1100 g. He marks t
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR06-M12 · False weights at both ends
+**Answer A** · 32 · AR06-M12 · False weights at both ends
 
-**Formula method** — Realised price factor = 1.2 × 0.9 × 1100/900 = 1.32. Gain is 32%.
+**Formula method** — ① The net billed price multiplier is 1.20 × 0.90. ② A billed purchase provides 1100 g and each billed sale removes 900 g. ③ Realised price factor = 1.2 × 0.9 × 1100/900 = 1.32. ④ Gain is 32%.
 
-**Without a formula** — Buy nine billed kg at ₹100 each, receiving 9.9 kg. Sell eleven billed kg at ₹108 each. The ₹288 profit on ₹900 gives 32%.
+**Without a formula** — ① Choose a stock divisible by both 1100 g and 900 g. ② The smallest is 9900 g. ③ Buy nine billed kg at ₹100 each, receiving 9.9 kg. ④ Sell eleven billed kg at ₹108 each. ⑤ The ₹288 profit on ₹900 gives 32%.
 
-**Exam tip** — Purchasing and selling weight errors work in the same direction.
+**Shortcut** — ① Multiply the price factor by the weight advantage. ② Cancel 1.08 × 11/9 to 0.12 × 11 = 1.32, giving 32%.
 
 </details>
 
@@ -930,13 +930,13 @@ Two watches are set correctly at 8 a.m. on Monday. One gains 5 minutes every 6 r
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR13-M10 · Two faulty watches
+**Answer D** · 31 · AR13-M10 · Two faulty watches
 
-**Formula method** — Relative gain = 5/6+4/9 = 23/18 minutes per hour. The elapsed time is 540/23 hours. The shortfall is 720/23 minutes, about 31.
+**Formula method** — ① One watch moves ahead and the other behind. ② Add their error rates using the common denominator 18. ③ Relative gain = 5/6+4/9 = 23/18 minutes per hour. ④ The elapsed time is 540/23 hours. ⑤ The shortfall is 720/23 minutes, about 31.
 
-**Without a formula** — In 18 hours the watches separate by 23 minutes. A further 7 minutes of separation takes 7/23 of 1080 minutes, about 329 minutes. Deduct this from the six hours left in the day.
+**Without a formula** — ① Choose 18 real hours. ② The fast watch has gained 15 minutes and the slow one has lost 8. ③ In 18 hours the watches separate by 23 minutes. ④ A further 7 minutes of separation takes 7/23 of 1080 minutes, about 329 minutes. ⑤ Deduct this from the six hours left in the day. ⑥ 360−329 ≈ 31 minutes.
 
-**Exam tip** — The gains add because the watches err in opposite directions.
+**Shortcut** — ① In 24 hours they separate by 30⅔ minutes. ② Remove the excess 2/3 at 23/18 minute per hour. ③ The shortfall is 720/23 minutes, about 31.
 
 </details>
 
@@ -954,13 +954,13 @@ A starts a business with ₹40,000. After three months he increases his capital 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR08-M10 · Return on changing capital
+**Answer B** · 55000 · AR08-M10 · Return on changing capital
 
-**Formula method** — A's average investment is (40 × 3 + 60 × 3 + 40 × 6)/12 = 45 thousand. B invests 45 × 55/45 = 55 thousand.
+**Formula method** — ① A invests ₹40,000 for three months, ₹60,000 for three, then ₹40,000 for six. ② The profit ratio is 45:55. ③ A's average investment is (40 × 3 + 60 × 3 + 40 × 6)/12 = 45 thousand. ④ B invests 45 × 55/45 = 55 thousand. ⑤ 55 thousand is ₹55,000.
 
-**Without a formula** — A holds ₹40000 in three quarters and ₹60000 in one. His annual equivalent is ₹45000. As that represents 45 parts, the remaining 55 parts are ₹55000.
+**Without a formula** — ① The withdrawal is one-third of ₹60,000, returning the investment to its starting value. ② A holds ₹40000 in three quarters and ₹60000 in one. ③ His annual equivalent is ₹45000. ④ As that represents 45 parts, the remaining 55 parts are ₹55000.
 
-**Exam tip** — The withdrawal is one-third of ₹60000.
+**Shortcut** — ① Spread the temporary ₹20,000 increase over four quarters. ② Add ₹5000 to ₹40,000. ③ Scaling 45 shares to 55 gives ₹55,000.
 
 </details>
 
@@ -978,13 +978,13 @@ Two integers greater than 60 have HCF 18 and LCM 7560. A clerk lists all possibl
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR01-M27 · Pair reconstruction
+**Answer C** · 3 · AR01-M27 · Pair reconstruction
 
-**Formula method** — After dividing by 18 the product is 420 = 4 × 3 × 5 × 7. Coprimality requires intact prime powers. The smaller factor must exceed √84 and cannot exceed √420. The valid factors are 12, 15 and 20.
+**Formula method** — ① Divide both integers by 18. ② The reduced factors must be coprime with product 7560/18 = 420. ③ After dividing by 18 the product is 420 = 4 × 3 × 5 × 7. ④ Coprimality requires intact prime powers. ⑤ The smaller factor must exceed √84 and cannot exceed √420. ⑥ The valid factors are 12, 15 and 20.
 
-**Without a formula** — Check the nearby pairs 10 and 42, 12 and 35, 14 and 30, 15 and 28, 20 and 21. Reject 10 and 14 as they share factors with their partners.
+**Without a formula** — ① The smaller reduced factor must exceed √84 because its partner is less than five times it. ② It cannot exceed √420, so inspect 10 through 20. ③ Check the nearby pairs 10 and 42, 12 and 35, 14 and 30, 15 and 28, 20 and 21. ④ Reject 10 and 14 as they share factors with their partners. ⑤ The three valid pairs are 12 with 35, 15 with 28 and 20 with 21.
 
-**Exam tip** — A factor pair of the correct product can still have the wrong HCF.
+**Shortcut** — ① Keep prime powers 4, 3, 5 and 7 intact. ② Only 12, 15 and 20 can form the smaller factor in the allowed interval. ③ Count three.
 
 </details>
 
@@ -1002,13 +1002,13 @@ In a triangular plot ABC, D and E lie on AB and AC respectively, with DE paralle
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR14-M11 · Similar triangles and paving
+**Answer A** · 90/7 · AR14-M11 · Similar triangles and paving
 
-**Formula method** — DE = 24 × 2/5 = 9.6 m. The trapezium has area (24+9.6)h/2 = 216, giving h = 90/7.
+**Formula method** — ① Since DE is parallel to BC, the two triangles are similar. ② The ratio of corresponding sides is 2/(2+3). ③ DE = 24 × 2/5 = 9.6 m. ④ The trapezium has area (24+9.6)h/2 = 216, giving h = 90/7.
 
-**Without a formula** — The small triangle uses 4 of 25 area shares. The strip uses 21, so the full area is 216 × 25/21. Divide by 12 to get the full height and take three-fifths for the strip.
+**Without a formula** — ① Imagine the whole triangle split into 25 equal small triangles by dividing each side into fifths. ② The top two rows contain 1+3 of them. ③ The small triangle uses 4 of 25 area shares. ④ The strip uses 21, so the full area is 216 × 25/21. ⑤ Divide by 12 to get the full height and take three-fifths for the strip. ⑥ 216 × 25/21 × 1/12 × 3/5 = 90/7 m.
 
-**Exam tip** — The length ratio 2 to 5 becomes an area ratio of 4 to 25.
+**Shortcut** — ① The average width of the strip is 24 × (1+2/5)/2 = 16.8 m. ② Divide 216 by 16.8 to get 90/7 m.
 
 </details>
 
@@ -1026,13 +1026,13 @@ A and B can complete a contract in 12 days, B and C in 15 days, and C and A in 2
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR10-M10 · Replacing one worker
+**Answer B** · 31 · AR10-M10 · Replacing one worker
 
-**Formula method** — C’s rate = (1/15+1/20−1/12)/2 = 1/60. Remaining work = 1−4/12−3/20 = 31/60, requiring 31 days.
+**Formula method** — ① Adding the three pair rates counts each person twice. ② Halve the sum and subtract the A+B rate to isolate C. ③ C’s rate = (1/15+1/20−1/12)/2 = 1/60. ④ Remaining work = 1−4/12−3/20 = 31/60, requiring 31 days.
 
-**Without a formula** — Take 60 units. Daily pair outputs are 5,4,3, giving all three 6 and C alone 1. The first two stages produce 20 and 9 units.
+**Without a formula** — ① Sixty units make all three pair outputs integers. ② The sum 5+4+3 counts each worker twice. ③ Take 60 units. ④ Daily pair outputs are 5,4,3, giving all three 6 and C alone 1. ⑤ The first two stages produce 20 and 9 units. ⑥ 60−20−9 = 31 units, requiring 31 days.
 
-**Exam tip** — C stays after the second change, while A leaves.
+**Shortcut** — ① C does one unit per day out of 60. ② Subtract 4 × 5 and 3 × 3 from 60. ③ The 31 units left take 31 days.
 
 </details>
 
@@ -1050,13 +1050,13 @@ A invests ₹48,000 for a full year. B joins later with ₹72,000. Exactly three
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR08-M09 · Reverse entry month
+**Answer C** · 6 · AR08-M09 · Reverse entry month
 
-**Formula method** — If C is active t months, 72(t+3)+96t = 576 × 17/8. Thus 168t = 1008 and t = 6.
+**Formula method** — ① If C stays t months, B stays three months longer. ② Use thousands of rupees so that A contributes 48 × 12 capital-month units. ③ If C is active t months, 72(t+3)+96t = 576 × 17/8. ④ Thus 168t = 1008 and t = 6.
 
-**Without a formula** — In ₹24000-month units A contributes 24. B and C need 51. B alone contributes 9 before C enters. Their joint rate of 7 then needs six months for the other 42.
+**Without a formula** — ① Divide each investment by ₹24,000. ② A contributes 2 units per month, B contributes 3 and C contributes 4. ③ In ₹24000-month units A contributes 24. ④ B and C need 51. ⑤ B alone contributes 9 before C enters. ⑥ Their joint rate of 7 then needs 6 months for the other 42.
 
-**Exam tip** — B is active for nine months, but C for only six.
+**Shortcut** — ① A contributes 24 units, so B and C need 17 × 3 = 51. ② Remove B’s solo 9 and divide 42 by 7 to get 6 months.
 
 </details>
 
@@ -1074,13 +1074,13 @@ The six-digit number 8a8b32 is divisible by 11 and 9. If a and b are decimal dig
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR01-M19 · Two digit restrictions
+**Answer C** · 225 · AR01-M19 · Two digit restrictions
 
-**Formula method** — The alternating difference is 17−a−b, so the digit sum a+b is 6 or 17. Only 6 makes 21+a+b divisible by 9. Sum 10a+b = 9a+6 for a = 1 through 6, giving 225.
+**Formula method** — ① Odd positions sum to 8+8+3 and even positions to a+b+2. ② Their difference must be a multiple of 11. ③ The alternating difference is 17−a−b, so the digit sum a+b is 6 or 17. ④ Only 6 makes 21+a+b divisible by 9. ⑤ Sum 10a+b = 9a+6 for a = 1 through 6, giving 225.
 
-**Without a formula** — The test for 9 permits a+b equal to 6 or 15. Only 6 passes the test for 11. Add 15, 24, 33, 42, 51 and 60.
+**Without a formula** — ① The known digits add to 21. ② Find multiples of nine between 21 and 39 before applying the alternating test. ③ The test for 9 permits a+b equal to 6 or 15. ④ Only 6 passes the test for 11. ⑤ Add 15, 24, 33, 42, 51 and 60. ⑥ Three pairs of 75 give 225.
 
-**Exam tip** — 06 is excluded because ab must have two digits.
+**Shortcut** — ① The valid numbers run from 15 to 60 in steps of 9. ② Pair endpoints to get three equal sums of 75, giving 225.
 
 </details>
 
@@ -1098,13 +1098,13 @@ A grant is shared among P, Q and R. P receives twice as much as Q and R together
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR03-M08 · Interlocking distribution
+**Answer C** · 6/25 · AR03-M08 · Interlocking distribution
 
-**Formula method** — P = 1.5(Q+R), hence Q+R = 9000. Q = (9000+1800)/2 = 5400. Its fraction is 5400/22500 = 6/25.
+**Formula method** — ① After surrendering a quarter, Q and R retain 3/4 of their combined grant. ② Doubling that gives P. ③ P = 1.5(Q+R), hence Q+R = 9000. ④ Q = (9000+1800)/2 = 5400. ⑤ Its fraction is 5400/22500 = 6/25.
 
-**Without a formula** — Q and R together hold two parts against P’s three. Their difference is one-fifth of their joint amount, so Q holds three-fifths of that two-fifths.
+**Without a formula** — ① P represents one and a half times the other two together. ② Thus ₹13,500 corresponds to a joint amount of ₹9000. ③ Q and R together hold two parts against P’s three. ④ Their difference is one-fifth of their joint amount, so Q holds three-fifths of that two-fifths. ⑤ 3/5 × 2/5 = 6/25.
 
-**Exam tip** — The surrender is hypothetical and does not change the original total.
+**Shortcut** — ① Q gets half of ₹9000+₹1800, or ₹5400. ② Cancel ₹900 from ₹5400/₹22,500 to obtain 6/25.
 
 </details>
 
@@ -1122,13 +1122,13 @@ A contractor hires 48 workers for 25 days of 8 hours each. After 10 days only 30
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR10-M13 · Deadline with changing shifts
+**Answer D** · 12 · AR10-M13 · Deadline with changing shifts
 
-**Formula method** — Required workforce = 48 × 10 × 8 × 70/(30 × 15 × 10) = 59.73… . Round up to 60 and add 12.
+**Formula method** — ① Worker-hours per percent stay constant. ② Scale the hours used on 30% by 70/30 for the unfinished portion. ③ Required workforce = 48 × 10 × 8 × 70/(30 × 15 × 10) = 59.73… . ④ Round up to 60 and subtract the original 48 to get 12 extra workers.
 
-**Without a formula** — The first 30% used 3840 worker-hours, so 1% needs 128. The balance needs 8960. Each worker can give 150 hours. Fifty-nine give only 8850.
+**Without a formula** — ① Count 48 workers at eight hours for ten days. ② The remaining fifteen days allow ten hours per person daily. ③ The first 30% used 3840 worker-hours, so 1% needs 128. ④ The balance needs 8960. ⑤ Each worker can give 150 hours. ⑥ Fifty-nine give only 8850. ⑦ Sixty workers suffice, requiring 60−48 = 12 extra.
 
-**Exam tip** — Base the estimate on actual output, not the original plan.
+**Shortcut** — ① Required crew = 48 × 8/10 × 10/15 × 7/3 = 59.73… . ② Round up to 60 before subtracting 48, giving 12 extra.
 
 </details>
 
@@ -1146,13 +1146,13 @@ Put a = √(19 + 6√10) and b = √(19 − 6√10). Without rounding either rad
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR02-M05 · Nested radical ratio
+**Answer D** · 10/9 · AR02-M05 · Nested radical ratio
 
-**Formula method** — a²+b² = 38 and ab = √(361−360) = 1. The ratio is (38+2)/(38−2) = 10/9.
+**Formula method** — ① First find a²+b² by adding the radicands. ② Then find ab by multiplying the conjugate radicands. ③ a²+b² = 38 and ab = √(361−360) = 1. ④ The ratio is (38+2)/(38−2) = 10/9.
 
-**Without a formula** — Recognise the two roots as √10+3 and √10−3. Their sum is 2√10 and their difference is 6.
+**Without a formula** — ① Split 19 into 10 and 9. ② Twice the product of their square roots equals 6√10, the middle term of a square. ③ Recognise the two roots as √10+3 and √10−3. ④ Their sum is 2√10 and their difference is 6. ⑤ 40/36 = 10/9.
 
-**Exam tip** — The smaller root must be positive.
+**Shortcut** — ① When the roots are √10 ± 3, addition isolates √10 and subtraction isolates 3. ② Squaring their ratio gives 10/9.
 
 </details>
 
@@ -1170,13 +1170,13 @@ An answer key gives the number of trailing zeros of 101! − 99! as z. A candida
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR01-M41 · Factorial cancellation
+**Answer D** · 2 · AR01-M41 · Factorial cancellation
 
-**Formula method** — 101! − 99! = 99! × 10099. The second factor contributes no 5. The counts of 5 are 24 and 22, giving a difference of 2.
+**Formula method** — ① Factor 99! out of the difference before counting trailing zeroes. ② A zero needs a pair of 2 and 5. ③ 101! − 99! = 99! × 10099. ④ The second factor contributes no 5. ⑤ The counts of 5 are 24 and 22, giving a difference of 2.
 
-**Without a formula** — The change from 99! to 101! adds factors 100 and 101. The former carries two fives. Subtracting one from their product removes both.
+**Without a formula** — ① There are many more twos than fives in 99!, so only new factors of five affect the comparison. ② The change from 99! to 101! adds factors 100 and 101. ③ The former carries two fives. ④ Subtracting one from their product removes both. ⑤ The difference is 2 trailing zeros.
 
-**Exam tip** — Never subtract the zero counts of the terms themselves.
+**Shortcut** — ① The bracket 101 × 100−1 ends in 99. ② It adds no five, whereas 100 adds two. ③ The overcount is 2.
 
 </details>
 
@@ -1194,13 +1194,13 @@ An inlet fills a tank in 8 hours and a second inlet in 12. An outlet empties it 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR10-M12 · Alternate outlet
+**Answer A** · 408 · AR10-M12 · Alternate outlet
 
-**Formula method** — In 24 units the rates are 3, 2 and −4. Each two-hour cycle adds 6 units. Three cycles leave 24−2−18 = 4 units to fill. Time = 360+60 × 4/5 = 408 minutes.
+**Formula method** — ① At the beginning only 11/12 of the tank remains empty. ② Group one odd hour and one even hour before checking the last hour separately. ③ In 24 units the rates are 3, 2 and −4. ④ Each two-hour cycle adds 6 units. ⑤ Three cycles leave 24−2−18 = 4 units to fill. ⑥ Time = 360+60 × 4/5 = 408 minutes.
 
-**Without a formula** — In six hours the inlets supply 1¼ tanks and the outlet drains half. Together with the starting water that makes five-sixths full. The inlets can fill the missing sixth in four-fifths of an hour, or 48 minutes.
+**Without a formula** — ① Count three complete two-hour cycles. ② The first inlet works for six hours, the second for six and the outlet for three. ③ In six hours the inlets supply 1¼ tanks and the outlet drains half. ④ Together with the starting water that makes five-sixths full. ⑤ The inlets can fill the missing sixth in four-fifths of an hour, or 48 minutes. ⑥ 360+48 = 408 minutes.
 
-**Exam tip** — The outlet stays shut throughout the last partial hour.
+**Shortcut** — ① Each pair adds 1/4 tank. ② After three pairs only 1/6 is missing. ③ At 5/24 per hour that takes 48 minutes, giving 408 minutes.
 
 </details>
 
@@ -1218,13 +1218,13 @@ A person places 60% of ₹50,000 at 8% simple interest for two years. He then re
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR07-M12 · Reinvestment at a new rate
+**Answer B** · 11 · AR07-M12 · Reinvestment at a new rate
 
-**Formula method** — 30000 × 1.16 × 1.10 + 20000(1+3r/100) = 64880. The second balance is ₹26600, giving r = 11.
+**Formula method** — ① Split ₹50,000 into ₹30,000 reinvested and ₹20,000 held for the whole term. ② The second stage earns on the first stage’s maturity value. ③ 30000 × 1.16 × 1.10 + 20000(1+3r/100) = 64880. ④ The second balance is ₹26600, giving r = 11.
 
-**Without a formula** — The first investment earns ₹4800 and then ₹3480. Of the ₹14880 total gain, ₹6600 is left. That is ₹2200 per year on ₹20000.
+**Without a formula** — ① The first ₹30,000 earns ₹2400 each year for two years. ② The third year starts with ₹34,800. ③ The first investment earns ₹4800 and then ₹3480. ④ Of the ₹14880 total gain, ₹6600 is left. ⑤ That is ₹2200 per year on ₹20000. ⑥ 2200 per 20,000 means 11 per hundred, or 11%.
 
-**Exam tip** — Only the first maturity amount is reinvested.
+**Shortcut** — ① Subtract ₹34,800 × 1.1 from ₹64,880. ② The other deposit grew to ₹26,600, a 33% simple gain in three years or 11% yearly.
 
 </details>
 
@@ -1242,13 +1242,13 @@ In an increasing arithmetic progression the sum of the fourth and seventeenth te
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR01-M44 · Progression reconstruction
+**Answer D** · 29 · AR01-M44 · Progression reconstruction
 
-**Formula method** — 2a+19d = 94 and 2a+7d = 58. Hence d = 3 and a = 18.5. Solve 18.5+3(n−1) > 100 to get n = 29.
+**Formula method** — ① Write a term as a+(n−1)d. ② The fourth and seventeenth give 2a+19d = 94. ③ The first eight average 29. ④ 2a+19d = 94 and 2a+7d = 58. ⑤ Hence d = 3 and a = 18.5. ⑥ Solve 18.5+3(n−1) > 100 to get n = 29.
 
-**Without a formula** — The centres of the two groups are positions 10.5 and 4.5 with means 47 and 29. Six steps add 18. Term 10 is 45.5. Another 18 steps reach 99.5, so the next term is the first above 100.
+**Without a formula** — ① In an arithmetic progression, equally spaced pairs balance about their middle. ② Even groups balance halfway between two positions. ③ The centres of the two groups are positions 10.5 and 4.5 with means 47 and 29. ④ Six steps add 18. ⑤ Term 10 is 45.5. ⑥ Another 18 steps reach 99.5, so the next term is the first above 100.
 
-**Exam tip** — Half positions are valid for finding a slope.
+**Shortcut** — ① From position 10.5 at 47, jump 17.5 steps of 3 to position 28 at 99.5. ② Choose 29 because the value must exceed 100.
 
 </details>
 
@@ -1266,13 +1266,13 @@ In a certain year February contains five Sundays. A training programme begins on
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR13-M14 · A month inferred from frequencies
+**Answer B** · 16 · AR13-M14 · A month inferred from frequencies
 
-**Formula method** — A 29-day February starting Sunday makes 1 March Monday. The second Monday is 8 March. Adding 39 days gives 16 April.
+**Formula method** — ① An ordinary February has exactly four full weeks. ② A fifth Sunday requires an extra Sunday after those weeks. ③ A 29-day February starting Sunday makes 1 March Monday. ④ The second Monday is 8 March. ⑤ Adding 39 days gives 16 April.
 
-**Without a formula** — The first 28 days of February give four Sundays. The extra Sunday is the 29th. March therefore starts on Monday. March 8 through 31 accounts for 24 days, leaving 16 days in April.
+**Without a formula** — ① Count the weekdays in four groups of seven before examining the extra day. ② The first 28 days of February give four Sundays. ③ The extra Sunday is the 29th. ④ March therefore starts on Monday. ⑤ March 8 through 31 accounts for 24 days, leaving 16 days in April.
 
-**Exam tip** — Day 1 is included in the 40 days.
+**Shortcut** — ① The 40th day is five weeks and four days after the start. ② From Monday 8 March move five weeks to 12 April and four days to 16 April.
 
 </details>
 
@@ -1290,13 +1290,13 @@ A courier must cover 180 km in 4 hours. He covers the first third at 36 km/h, st
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR12-M18 · Recovering lost time
+**Answer C** · 12 · AR12-M18 · Recovering lost time
 
-**Formula method** — Time remaining = 4−60/36−1/6 = 13/6 hours. Solve (120−x)/54+x/72 = 13/6 to get x = 12.
+**Formula method** — ① Deduct both the riding time for 60 km and the ten-minute halt. ② Write the final two distances as 120−x and x. ③ Time remaining = 4−60/36−1/6 = 13/6 hours. ④ Solve (120−x)/54+x/72 = 13/6 to get x = 12.
 
-**Without a formula** — At 54 km/h the remaining time covers 117 km, leaving a 3 km deficit. Each hour at 72 gains 18 km. Ten minutes at that speed gives the needed gain and covers 12 km.
+**Without a formula** — ① The courier has used 100 minutes riding and 10 stopped. ② Of 240 minutes, 130 remain. ③ At 54 km/h the remaining time covers 117 km, leaving a 3 km deficit. ④ Each hour at 72 gains 18 km. ⑤ Ten minutes at that speed gives the needed gain and covers 12 km.
 
-**Exam tip** — The extra 3 km is the gain, not the distance ridden fast.
+**Shortcut** — ① At 54 km/h the courier falls 3 km short. The faster speed is 4/3 of the slower speed, so the gain is one-quarter of the fast distance. ② Multiply 3 km by 4 to get 12 km.
 
 </details>
 
@@ -1314,13 +1314,13 @@ A and B earn in the ratio 7:5 and spend in the ratio 5:3. When each receives a �
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR03-M10 · Income comparison
+**Answer D** · 7700 · AR03-M10 · Income comparison
 
-**Formula method** — A now saves ₹7200 and originally saved ₹5200. Solve 7x−5y = 5200 and 5x−3y = 4000 to get x = 1100. Income = ₹7700.
+**Formula method** — ① After the raise B saves ₹6000, worth five shares. ② A now saves ₹7200, so A originally saved ₹5200. ③ A now saves ₹7200 and originally saved ₹5200. ④ Solve 7x−5y = 5200 and 5x−3y = 4000 to get x = 1100. ⑤ Income = ₹7700.
 
-**Without a formula** — Try ₹7700 and ₹5500. Subtract old savings of ₹5200 and ₹4000 to get expenses ₹2500 and ₹1500, exactly 5:3.
+**Without a formula** — ① Each ratio unit of new savings is ₹1200. ② Remove the ₹2000 raise from both new savings before testing income options. ③ Try ₹7700 and ₹5500. ④ Subtract old savings of ₹5200 and ₹4000 to get expenses ₹2500 and ₹1500, exactly 5:3.
 
-**Exam tip** — The raise changes the savings ratio, not the original expenses.
+**Shortcut** — ① Five times A’s old savings minus seven times B’s cancels income. ② The result −₹2000 equals −4 expense units. ③ One unit is ₹500, giving ₹5200+₹2500 = ₹7700.
 
 </details>
 
@@ -1338,13 +1338,13 @@ A begins with ₹60,000. B joins two months later with ₹80,000. At the end of 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR08-M07 · Partnership with withdrawals
+**Answer C** · 15000 · AR08-M07 · Partnership with withdrawals
 
-**Formula method** — In thousands, A earns on 60 × 6 + 40 × 6 = 600 capital-months and B on 80 × 4 + 100 × 6 = 920. A gets 600/1520 of ₹38000.
+**Formula method** — ① Separate the months before and after A’s withdrawal. ② B misses the first two months and invests ₹100,000 in each of the last six. ③ In thousands, A earns on 60 × 6 + 40 × 6 = 600 capital-months and B on 80 × 4 + 100 × 6 = 920. ④ A gets 600/1520 of ₹38000. ⑤ 600 × 38000/1520 = ₹15,000.
 
-**Without a formula** — A averages ₹50000 over the year. For B count 4 blocks of ₹80000 and 6 of ₹100000. In ₹40000-month units their contributions are 15 and 23, worth ₹1000 each.
+**Without a formula** — ① A holds ₹60,000 and ₹40,000 for six months each. ② Replace them by a constant monthly average. ③ A averages ₹50000 over the year. ④ For B count 4 blocks of ₹80000 and 6 of ₹100000. ⑤ In ₹40000-month units their contributions are 15 and 23, worth ₹1000 each. ⑥ A gets 15 × ₹1000 = ₹15,000.
 
-**Exam tip** — B spends only four months at the original capital.
+**Shortcut** — ① Cancel ₹40,000 from capital-months to obtain 15:23. ② The ₹38,000 profit gives ₹1000 per share, so A gets ₹15,000.
 
 </details>
 
@@ -1362,13 +1362,13 @@ The average of 15 readings is 42. Readings 1 through 9 average 40, while reading
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR05-M09 · Overlapping windows
+**Answer D** · 7.6 · AR05-M09 · Overlapping windows
 
-**Formula method** — Overlap total = 360+414−630 = 144. Recorded middle = 48 and ninth = 50. Corrected mean = 42+6/15 = 42.4, leaving 7.6.
+**Formula method** — ① Adding both nine-reading totals counts readings 7 to 9 twice. ② Subtract the original total once to isolate them. ③ Overlap total = 360+414−630 = 144. ④ Recorded middle = 48 and ninth = 50. ⑤ Corrected mean = 42+6/15 = 42.4, leaving 7.6.
 
-**Without a formula** — The repeated three readings average 48 before correction. Take 46,48,50. Raise only the middle reading. The last stays 50 while the overall mean rises by 0.4.
+**Without a formula** — ① Nine readings at 40 and nine at 46 total 774. ② Only 630 belongs to the full list, leaving 144 in the overlap. ③ The repeated three readings average 48 before correction. ④ Take 46,48,50. ⑤ Raise only the middle reading. ⑥ The last stays 50 while the overall mean rises by 0.4. ⑦ 50−42.4 = 7.6.
 
-**Exam tip** — The consecutive-even condition describes the recorded data.
+**Shortcut** — ① The last even reading is two above 144/3. ② Subtract the corrected mean directly, 50−42−6/15 = 7.6.
 
 </details>
 
@@ -1386,13 +1386,13 @@ A number is formed by multiplying the integers from 51 to 100 inclusive. The lar
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR01-M40 · Composite factorial divisor
+**Answer C** · 0 · AR01-M40 · Composite factorial divisor
 
-**Formula method** — The product is 100!/50!. Counts of 2 and 3 are 97−47 = 50 and 48−22 = 26. Thus k = min(25,26) = 25. This consumes all 50 twos.
+**Formula method** — ① The product is 100!/50!. ② Each factor of 12 consumes two twos and one three. ③ Count multiples of each prime power in that interval. ④ Counts of 2 and 3 are 97−47 = 50 and 48−22 = 26. ⑤ Thus k = min(25,26) = 25. ⑥ This consumes all 50 twos.
 
-**Without a formula** — The even terms give 25 twos, and the multiples of 4, 8, 16, 32 and 64 add 13, 6, 3, 2 and 1. There are enough threes for 25 groups of 12.
+**Without a formula** — ① Count one factor for each multiple of 2, an extra for each multiple of 4 and so on. ② For threes the counts are 17, 6, 2 and 1. ③ The even terms give 25 twos, and the multiples of 4, 8, 16, 32 and 64 add 13, 6, 3, 2 and 1. ④ There are enough threes for 25 groups of 12. ⑤ 50−25 × 2 = 0 twos remain.
 
-**Exam tip** — Count unused twos, not the exponent k.
+**Shortcut** — ① Fifty consecutive numbers here supply 50 twos but 26 threes. ② Twos run out first and their count is even. ③ The remainder is zero.
 
 </details>
 
@@ -1410,13 +1410,13 @@ P sells a watch to Q at 20% gain. Q spends ₹300 on repairs and sells to R at 1
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR06-M17 · Chain of sales
+**Answer C** · 2250 · AR06-M17 · Chain of sales
 
-**Formula method** — 0.90 × 1.15 × (1.20C+300) = 3105. Undoing the factors gives C = 2250.
+**Formula method** — ① The ₹3105 final sale represents 90% of R’s cost. ② Q’s selling price represents 115% of his cost including repairs. ③ 0.90 × 1.15 × (1.20C+300) = 3105. ④ Undoing the factors gives C = 2250.
 
-**Without a formula** — R paid ₹3450. Q spent ₹3000 including repairs, so P received ₹2700. A fifth of P’s cost is one-sixth of that receipt. Subtract ₹450.
+**Without a formula** — ① Divide ₹3105 into nine equal parts and restore the lost tenth. ② Q receives this amount, which equals 23 parts for every 20 spent. ③ R paid ₹3450. ④ Q spent ₹3000 including repairs, so P received ₹2700. ⑤ A fifth of P’s cost is one-sixth of that receipt. ⑥ Subtract ₹450. ⑦ ₹2700−₹450 = ₹2250.
 
-**Exam tip** — Remove repairs at the stage where they were incurred.
+**Shortcut** — ① Work backwards with small factors. ② Calculate (3105 × 10/9 × 20/23−300) × 5/6 = ₹2250.
 
 </details>
 
@@ -1434,13 +1434,13 @@ The average of 40 bills entered in a register was ₹735. One ₹960 bill was co
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR05-M12 · Mean after corrections
+**Answer B** · 746.92 · AR05-M12 · Mean after corrections
 
-**Formula method** — Total = 40 × 735+270−540 = 29130. Divide by 39 to obtain 746.92 after rounding.
+**Formula method** — ① The recorded total covers 40 entries. ② Correct the short entry by adding ₹960−₹690 and remove the duplicate once. ③ Total = 40 × 735+270−540 = 29130. ④ Divide by 39 to obtain 746.92 after rounding.
 
-**Without a formula** — Relative to removing an average bill of ₹735, removing ₹540 leaves a surplus of ₹195. Add the copying gain of ₹270. Spread ₹465 over 39 bills above ₹735.
+**Without a formula** — ① Imagine removing a typical bill first. ② That would leave the average unchanged with 39 bills. ③ The actual duplicate is smaller. ④ Relative to removing an average bill of ₹735, removing ₹540 leaves a surplus of ₹195. ⑤ Add the copying gain of ₹270. ⑥ Spread ₹465 over 39 bills above ₹735. ⑦ 735+465/39 ≈ ₹746.92.
 
-**Exam tip** — Correct the number of entries as well as the sum.
+**Shortcut** — ① The net increase over the old mean is (735−540+270)/39 = 11.923… . ② Add to ₹735 for ₹746.92.
 
 </details>
 
@@ -1458,13 +1458,13 @@ A, B and C invest ₹60,000, ₹40,000 and ₹50,000 for 12, 9 and 6 months resp
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR08-M12 · Profit guarantee
+**Answer C** · 25800 · AR08-M12 · Profit guarantee
 
-**Formula method** — Exposure ratio = 12:6:5. C gets 5 × 2400 = 12000 before guarantee. A gets 28800−3000 = 25800.
+**Formula method** — ① Compute the ordinary capital-time shares first. ② Only A is liable for the difference between C’s normal share and ₹15,000. ③ Exposure ratio = 12:6:5. ④ C gets 5 × 2400 = 12000 before guarantee. ⑤ A gets 28800−3000 = 25800.
 
-**Without a formula** — B is unaffected and retains 6 of the 23 shares, or ₹14400. Deduct B’s share and C’s guarantee from ₹55200.
+**Without a formula** — ① Cancel 60,000 from 720,000, 360,000 and 300,000 to get the ratio 12:6:5. ② C would receive only ₹12,000. ③ B is unaffected and retains 6 of the 23 shares, or ₹14400. ④ Deduct B’s share and C’s guarantee from ₹55200. ⑤ 55200−14400−15000 = ₹25,800.
 
-**Exam tip** — Do not redistribute the shortfall between A and B.
+**Shortcut** — ① Leave B’s payment untouched. ② A gets the remainder ₹55,200−₹14,400−₹15,000 = ₹25,800.
 
 </details>
 
@@ -1482,13 +1482,13 @@ A clerk wrote 0.363636… instead of 0.366666… in an account. If the smaller e
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR02-M07 · Recurring decimals and reciprocals
+**Answer B** · 120 · AR02-M07 · Recurring decimals and reciprocals
 
-**Formula method** — The entries are 4/11 and 11/30. The least multiplier is 330, giving 120 for the smaller.
+**Formula method** — ① For the first decimal subtract the original from 100 times itself. ② For the second subtract 10 times itself from 100 times itself. ③ The entries are 4/11 and 11/30. ④ The least multiplier is 330, giving 120 for the smaller.
 
-**Without a formula** — Thirty copies of the second give 11, while eleven copies of the first give 4. The first common bundle uses 330 copies because the denominators are coprime.
+**Without a formula** — ① The first decimal repeats 36, giving 36/99 or 4/11. ② The second is 0.3 plus 1/15, giving 11/30. ③ Thirty copies of the second give 11, while eleven copies of the first give 4. ④ The first common bundle uses 330 copies because the denominators are coprime. ⑤ Thirty groups of four give 120.
 
-**Exam tip** — Only the digit 6 recurs in the second number.
+**Shortcut** — ① To clear the other denominator, use thirty groups of eleven copies of the smaller decimal. ② Each group gives 4, so 30 × 4 = 120.
 
 </details>
 
@@ -1506,13 +1506,13 @@ A, B and C initially hold tokens in the ratio 5:7:8. A gives B 12 tokens. B then
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR03-M09 · Ratios before and after transfer
+**Answer D** · 576 · AR03-M09 · Ratios before and after transfer
 
-**Formula method** — Let one part be x. Then 8x+(7x+12)/4 = 2(5x−12), giving x = 108. B keeps 3(7x+12)/4 = 576.
+**Formula method** — ① Let the initial numbers be 5x, 7x and 8x. ② After the first transfer A has 5x−12 and B has 7x+12. ③ Let one part be x. ④ Then 8x+(7x+12)/4 = 2(5x−12), giving x = 108. ⑤ B keeps 3(7x+12)/4 = 576.
 
-**Without a formula** — Before the fixed transfers, C plus a quarter of B is a quarter-part short of twice A. A losing 12 and C gaining 3 closes 27, so one part equals 108.
+**Without a formula** — ① Ignore the 12 tokens briefly. ② A doubled is ten parts, whereas C plus one-quarter of B is 8+1¾ = 9¾ parts. ③ Before the fixed transfers, C plus a quarter of B is a quarter-part short of twice A. ④ A losing 12 and C gaining 3 closes 27, so one part equals 108. ⑤ B has 7 × 108+12 = 768 before giving away 192, leaving 576.
 
-**Exam tip** — The quarter is taken after B receives the tokens.
+**Shortcut** — ① The fixed transfer closes 24+3 = 27 tokens, equal to a quarter-part. ② B retains 3 × (7 × 27+3) = 576.
 
 </details>
 
@@ -1530,13 +1530,13 @@ A man invests ₹18,000 at 8% simple interest per year. After a few months he ad
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR07-M13 · Time-dependent deposit
+**Answer C** · 5 · AR07-M13 · Time-dependent deposit
 
-**Formula method** — 1440 + 1200(12−m)/12 = 2140, so m = 5.
+**Formula method** — ① The first deposit earns interest for all twelve months. ② Let m be the months before the second investment. Its full-year interest would be ₹1200, so count only (12−m)/12 of that. ③ Only the time on ₹12,000 is unknown. ④ 1440 + 1200(12−m)/12 = 2140, so m = 5.
 
-**Without a formula** — The second investment earned ₹700 at ₹100 per month. It ran for seven months, leaving five months before it began.
+**Without a formula** — ① The first earns ₹1440. ② Of the ₹2140 received, the rest must come from the later deposit. ③ The second investment earned ₹700 at ₹100 per month. ④ It ran for seven months, leaving five months before it began. ⑤ 12−7 = 5 months.
 
-**Exam tip** — The question asks for the delay.
+**Shortcut** — ① A full year on both would give ₹2640. ② The ₹500 gap at ₹100 per missed month means a five-month delay.
 
 </details>
 
@@ -1554,13 +1554,13 @@ A positive real x exceeds 1 and satisfies x + 1/x = 34. Find the square of the d
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR02-M06 · Fractional indices
+**Answer D** · 4 · AR02-M06 · Fractional indices
 
-**Formula method** — Put u = √x + 1/√x. Then u² = 36. The required square is u−2 = 4.
+**Formula method** — ① Set y equal to the positive fourth root. ② Then y⁴+y⁻⁴ = 34. ③ Add two before taking each square root. ④ Put u = √x + 1/√x. ⑤ Then u² = 36. ⑥ The required square is u−2 = 4.
 
-**Without a formula** — The reciprocal numbers adding to 34 are 17 ± 12√2. Their positive square roots are 3 ± 2√2 and their fourth roots are √2 ± 1. The gap is 2.
+**Without a formula** — ① Half the sum is 17. ② Look for two numbers equally far from 17 with product one. ③ The squared distance is 17²−1 = 288. ④ The reciprocal numbers adding to 34 are 17 ± 12√2. ⑤ Their positive square roots are 3 ± 2√2 and their fourth roots are √2 ± 1. ⑥ The gap is 2. ⑦ Squaring the gap gives 4.
 
-**Exam tip** — The two squarings require different cross terms.
+**Shortcut** — ① The target is (y−1/y)² = y²+1/y²−2. ② Evaluate √(34+2)−2 = 4 directly.
 
 </details>
 
@@ -1578,13 +1578,13 @@ Two people invest different amounts at 8% and 12% per annum simple interest resp
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR07-M16 · Exchanging investments
+**Answer A** · 25000 · AR07-M16 · Exchanging investments
 
-**Formula method** — Adding both cases gives 0.4(A+B) = 16000. Subtracting gives 0.08(A−B) = 800. Thus A+B = 40000 and A−B = 10000.
+**Formula method** — ① Over two years the income factors are 0.16 and 0.24. ② Add the actual and exchanged totals to recover the combined investment. ③ Adding both cases gives 0.4(A+B) = 16000. ④ Subtracting gives 0.08(A−B) = 800. ⑤ Thus A+B = 40000 and A−B = 10000. ⑥ The larger amount is (40000+10000)/2 = ₹25,000.
 
-**Without a formula** — An extra ₹8 per ₹100 over two years applied to the unmatched capital produces ₹800. The 8% investor has ₹10000 extra, earning ₹1600. The other ₹6000 comes from two equal ₹15000 deposits.
+**Without a formula** — ① When the rates swap, equal portions simply exchange earnings. ② Only the extra capital changes the combined interest. ③ An extra ₹8 per ₹100 over two years applied to the unmatched capital produces ₹800. ④ The 8% investor has ₹10000 extra, earning ₹1600. ⑤ The other ₹6000 comes from two equal ₹15000 deposits. ⑥ ₹15,000+₹10,000 = ₹25,000.
 
-**Exam tip** — The lower-rate investor must hold the larger amount.
+**Shortcut** — ① Sum of principals = 16,000/0.40 = ₹40,000. ② Difference = 800/0.08 = ₹10,000. ③ Half their sum gives ₹25,000.
 
 </details>
 
@@ -1602,13 +1602,13 @@ All three-digit integers leaving remainder 3 on division by 8 are listed. Those 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR01-M43 · Excluded progression
+**Answer A** · 1005 · AR01-M43 · Excluded progression
 
-**Formula method** — The list runs from 107 to 995 with 112 terms. The deleted terms run from 115 to 995 in steps of 40, giving 23 deletions. The last survivor is 987. Thus 107 + 987 − 89 = 1005.
+**Formula method** — ① Start at 107, the first three-digit integer of the required form. ② Step by eight up to 995. ③ Deletions recur every LCM of 8 and 5. ④ The list runs from 107 to 995 with 112 terms. ⑤ The deleted terms run from 115 to 995 in steps of 40, giving 23 deletions. ⑥ The last survivor is 987. ⑦ Thus 107 + 987 − 89 = 1005.
 
-**Without a formula** — In the first 110 entries, 22 groups of five each lose one. The last two entries are 987 and 995, of which only 987 stays. The surviving count is 89.
+**Without a formula** — ① Adding eight cycles through all five remainders modulo five before repeating. ② There are 112 terms including both endpoints. ③ In the first 110 entries, 22 groups of five each lose one. ④ The last two entries are 987 and 995, of which only 987 stays. ⑤ The surviving count is 89. ⑥ 107+987−89 = 1005.
 
-**Exam tip** — Recheck the endpoints after removing terms.
+**Shortcut** — ① Of 112 terms, 23 disappear from 115 to 995. ② Move the last endpoint back one step. ③ Compute 107+987−89 = 1005.
 
 </details>
 
@@ -1626,13 +1626,13 @@ A rectangular tank with internal base 55 cm by 40 cm is filled to 3 cm below its
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR15-M11 · Tank and overflow
+**Answer B** · 1.31 · AR15-M11 · Tank and overflow
 
-**Formula method** — Six spheres displace 6 × (4/3) × (22/7) × 343 = 8624 cm³. Free space is 6600 cm³, so overflow occurs. Removing two lowers the surface by 8624/(3 × 2200) ≈ 1.31 cm.
+**Formula method** — ① Compare displacement with the free volume before computing any final level. ② The tank base covers 2200 cm². ③ Six spheres displace 6 × (4/3) × (22/7) × 343 = 8624 cm³. ④ Free space is 6600 cm³, so overflow occurs. ⑤ Removing two lowers the surface by 8624/(3 × 2200) ≈ 1.31 cm.
 
-**Without a formula** — The first six spheres would raise the level by 3.92 cm in a taller tank. The rim cuts off the rise at 3 cm. Taking out one-third of the spheres now undoes one-third of the unrestricted rise.
+**Without a formula** — ① Each sphere occupies 1437⅓ cm³, so six displace 8624 cm³. ② With only 6600 cm³ free, some water must spill. ③ The first six spheres would raise the level by 3.92 cm in a taller tank. ④ The rim cuts off the rise at 3 cm. ⑤ Taking out one-third of the spheres now undoes one-third of the unrestricted rise. ⑥ 3.92 ÷ 3 ≈ 1.31 cm.
 
-**Exam tip** — Once water has spilled, measure the fall from the rim.
+**Shortcut** — ① Once overflow is confirmed, ignore the original gap. ② Only two spheres leave, so the fall is (8624/3)/2200 = 1.31 cm rounded.
 
 </details>
 
@@ -1650,13 +1650,13 @@ A clock is correct at noon and then loses 5 minutes every real hour. When its ha
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR13-M11 · Opposite hands on a slow clock
+**Answer D** · 107 · AR13-M11 · Opposite hands on a slow clock
 
-**Formula method** — The minute hand gains 540° by the second opposition. Displayed time = 540/5.5 minutes. Actual time = (540/5.5) × 60/55 ≈ 107.11 minutes.
+**Formula method** — ① A clock losing five minutes per hour shows only 55 minutes for every 60 real minutes. ② First find the interval on the dial. ③ The minute hand gains 540° by the second opposition. ④ Displayed time = 540/5.5 minutes. ⑤ Actual time = (540/5.5) × 60/55 ≈ 107.11 minutes.
 
-**Without a formula** — The second opposition is one and a half relative revolutions. In 12 real hours the dial advances 11 hours, so the minute hand gains 11 × 11/12 turns. One and a half turns therefore take about 107 minutes.
+**Without a formula** — ① Opposition first occurs after half a relative turn, then after one additional full turn. ② The slow clock also slows both hands. ③ The second opposition is one and a half relative revolutions. ④ In 12 real hours the dial advances 11 hours, so the minute hand gains 11 × 11/12 turns. ⑤ One and a half turns therefore take about 107 minutes.
 
-**Exam tip** — The clock loses five minutes per real hour, so its displayed interval is the shorter one.
+**Shortcut** — ① For a correct clock the second opposition is 1080/11 minutes after noon. ② Multiply by 12/11 to get 12960/121, about 107 minutes.
 
 </details>
 
@@ -1674,13 +1674,13 @@ Two right triangles have legs 9 and 12 cm, and 8 and 15 cm respectively. Let H b
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR01-M24 · Geometry and prime powers
+**Answer B** · 45 · AR01-M24 · Geometry and prime powers
 
-**Formula method** — The hypotenuses are 15 and 17, so H = 1. L = 2⁶ × 3⁴ × 5². Complete the exponents to 6, 6 and 3 by multiplying by 3² × 5 = 45.
+**Formula method** — ① The hypotenuses are √225 and √289. ② Their squares are coprime. ③ For the LCM of squared legs, double the maximum prime exponents. ④ The hypotenuses are 15 and 17, so H = 1. ⑤ L = 2⁶ × 3⁴ × 5². ⑥ Complete the exponents to 6, 6 and 3 by multiplying by 3² × 5 = 45.
 
-**Without a formula** — The unsquared legs have LCM 360. Its square is 129600. Two factors of 3 and one of 5 turn it into 180³.
+**Without a formula** — ① The leg lengths require 8, 9 and 5 as independent factors. ② Their product is 360. ③ Squaring all lengths squares their LCM. ④ The unsquared legs have LCM 360. ⑤ Its square is 129600. ⑥ Two factors of 3 and one of 5 turn it into 180³. ⑦ 3 × 3 × 5 = 45.
 
-**Exam tip** — Taking the LCM of the hypotenuses changes the quantity being squared.
+**Shortcut** — ① 360 = 2³ × 3² × 5. ② After squaring, exponents are 6,4,2. ③ Raise the last two to 6 and 3 using 3² × 5 = 45.
 
 </details>
 
@@ -1698,13 +1698,13 @@ For one consignment the profit is 20% of selling price. For a second the loss is
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR06-M16 · Different bases
+**Answer A** · 8800 · AR06-M16 · Different bases
 
-**Formula method** — First gain on cost is 25%. Costs total ₹17550. Thus 0.25x−0.2(17550−x) = 450, giving x = 8800.
+**Formula method** — ① The first cost is 80% of its selling price, so the gain on cost is 20/80 = 25%. ② Combined cost is ₹18,000−₹450. ③ First gain on cost is 25%. ④ Costs total ₹17550. ⑤ Thus 0.25x−0.2(17550−x) = 450, giving x = 8800.
 
-**Without a formula** — If both lost 20%, the loss would be ₹3510. The first consignment improves this by ₹3960 at 45 paise per rupee, implying ₹8800.
+**Without a formula** — ① On ₹100 cost the first returns ₹125 and the second ₹80. ② Moving ₹100 from the second to the first improves profit by ₹45. ③ If both lost 20%, the loss would be ₹3510. ④ The first consignment improves this by ₹3960 at 45 paise per rupee, implying ₹8800.
 
-**Exam tip** — Equal numerical percentages do not imply opposite equal rates.
+**Shortcut** — ① Restore the loss first. ② Divide ₹450+20% of ₹17,550 by 0.45 to get ₹8800.
 
 </details>
 
@@ -1722,13 +1722,13 @@ In a recruitment test, 30% failed Paper I and 24% failed Paper II. One-third of 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR04-M10 · Two overlapping failures
+**Answer A** · 784 · AR04-M10 · Two overlapping failures
 
-**Formula method** — The difference is 6% of the total, giving 1400. Pass both = 100−30−24+10 = 56%, hence 784.
+**Formula method** — ① One-third of 30% is 10% failing both. ② This overlap cancels in the difference but must be removed once from the union. ③ The difference is 6% of the total, giving 1400. ④ Pass both = 100−30−24+10 = 56%, hence 784.
 
-**Without a formula** — In each hundred, 20 failed only I, 14 only II and 10 both. The gap of 6 occurs fourteen times, so 56 × 14 passed both.
+**Without a formula** — ① Use a group of 100 candidates. ② Put ten into the common failure group before counting those who failed just one paper. ③ In each hundred, 20 failed only I, 14 only II and 10 both. ④ The gap of 6 occurs fourteen times, so 56 × 14 passed both. ⑤ 56 × 14 = 784 candidates.
 
-**Exam tip** — The common failures cancel in the difference but matter in the union.
+**Shortcut** — ① The required pass rate is 100−30−24+10 = 56%. ② Scale the known gap of 6% directly. ③ 84 × 56/6 = 784.
 
 </details>
 
@@ -1746,13 +1746,13 @@ A purse contains ₹1, ₹2 and ₹5 coins. Their total values are in the ratio 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR03-M12 · Ratio of coin values
+**Answer B** · 1386 · AR03-M12 · Ratio of coin values
 
-**Formula method** — Counts are 4x, 2.5x and 1.2x. Thus 2.5x−10 = 2(1.2x+4), giving x = 180 and total 7.7x = 1386.
+**Formula method** — ① The ratio refers to value. ② Divide 4, 5 and 6 by the corresponding face values and multiply by ten to clear fractions. ③ Counts are 4x, 2.5x and 1.2x. ④ Thus 2.5x−10 = 2(1.2x+4), giving x = 180 and total 7.7x = 1386.
 
-**Without a formula** — Each bundle of 40, 25 and 12 coins has one extra ₹2 coin over twice the ₹5 count. The exchange removes an excess of 18, requiring 18 bundles of 77.
+**Without a formula** — ① The smallest whole bundle matching those values contains 40 one-rupee, 25 two-rupee and 12 five-rupee coins. ② Each bundle of 40, 25 and 12 coins has one extra ₹2 coin over twice the ₹5 count. ③ The exchange removes an excess of 18, requiring 18 bundles of 77. ④ 18 × 77 = 1386 coins.
 
-**Exam tip** — Value ratios must be converted to count ratios.
+**Shortcut** — ① Ten fewer ₹2 coins and four extra ₹5 coins close a gap of 10+8 = 18. ② Each bundle closes one, giving 77 × 18 = 1386 coins.
 
 </details>
 
@@ -1770,13 +1770,13 @@ A shop offers successive discounts of 20% and 15% on an article. A customer inst
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR06-M15 · Recovering markup
+**Answer C** · 2550 · AR06-M15 · Recovering markup
 
-**Formula method** — Mark = 90/(0.70−0.80 × 0.85) = 4500. Cost = 4500 × 0.68/1.20 = 2550.
+**Formula method** — ① Successive discounts keep 0.8 × 0.85 of the marked price. ② The alternative keeps 0.70. ③ The difference explains ₹90. ④ Mark = 90/(0.70−0.80 × 0.85) = 4500. ⑤ Cost = 4500 × 0.68/1.20 = 2550.
 
-**Without a formula** — The first offer removes 32 of every 100 and the second removes 30. Two points are ₹90. The first bill is 68 lots of ₹45 or ₹3060. Take five-sixths of it.
+**Without a formula** — ① Start from ₹100. ② After taking ₹20 off, the next discount is 15% of ₹80, which is ₹12. ③ The first offer removes 32 of every 100 and the second removes 30. ④ Two points are ₹90. ⑤ The first bill is 68 lots of ₹45 or ₹3060. ⑥ Take five-sixths of it. ⑦ 3060 × 5/6 = ₹2550.
 
-**Exam tip** — Successive discounts are applied on changing bases.
+**Shortcut** — ① The original offer collects 68/2 = 34 times the ₹90 gap. ② Undo the gain in one operation, ₹90 × 34 × 5/6 = ₹2550.
 
 </details>
 
@@ -1794,13 +1794,13 @@ A tank has two inlets. With a leak open, the first alone fills it in 12 hours, t
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR10-M14 · Hidden leak
+**Answer A** · 18 · AR10-M14 · Hidden leak
 
-**Formula method** — Adding the two individual net rates subtracts the leak twice. Leak rate = 1/6−1/12−1/18 = 1/36. Half a tank empties in 18 hours.
+**Formula method** — ① Let the two inlet rates be a and b and the leak rate l. ② Adding a−l and b−l subtracts the same leak twice. ③ Adding the two individual net rates subtracts the leak twice. ④ Leak rate = 1/6−1/12−1/18 = 1/36. ⑤ Half a tank empties in 18 hours.
 
-**Without a formula** — In 36 hours, separate trials yield 3 and 2 tanks. The combined trial yields 6, one extra tank because only one leak operates. Half that leaked volume needs 18 hours.
+**Without a formula** — ① Use 36 hours to turn all three rates into whole tanks. ② Compare the two separate tests against one combined test. ③ In 36 hours, separate trials yield 3 and 2 tanks. ④ The combined trial yields 6, one extra tank because only one leak operates. ⑤ Half that leaked volume needs 18 hours.
 
-**Exam tip** — Count the single physical leak once in combined operation.
+**Shortcut** — ① Subtract the individual net rates from the combined rate, 6−3−2 = 1 tank per 36 hours. ② Halve that time for half a tank. ③ 36 ÷ 2 = 18 hours.
 
 </details>
 
@@ -1818,13 +1818,13 @@ A and B run clockwise at 6 and 4 m/s on a 480 m circular track. A starts at the 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR12-M16 · Delayed start on a track
+**Answer C** · 120 · AR12-M16 · Delayed start on a track
 
-**Formula method** — For t seconds from B’s start, 180+2t = 3 × 480. Thus t = 630. B covers 2520 m, leaving 120 m after five laps.
+**Formula method** — ① B starts 30 seconds later, so A already leads by 180 m. ② Each meeting requires the lead to be a whole multiple of 480 m. ③ For t seconds from B’s start, 180+2t = 3 × 480. ④ Thus t = 630. ⑤ B covers 2520 m, leaving 120 m after five laps.
 
-**Without a formula** — A needs 300 m more to lap B the first time. While A gains 300 m, B runs 600 m, ending 120 m past the gate. Every subsequent gain of a lap takes B exactly two laps, so the point repeats.
+**Without a formula** — ① A gains 2 m each second while B runs 4 m. ② Thus B runs twice as far as the extra lead A gains. ③ A needs 300 m more to lap B the first time. ④ While A gains 300 m, B runs 600 m, ending 120 m past the gate. ⑤ Every subsequent gain of a lap takes B exactly two laps, so the point repeats.
 
-**Exam tip** — A repeated meeting point can remove the need to compute the third time.
+**Shortcut** — ① B covers two full laps for every lap gained by A. ② Ignore those full laps and subtract twice the initial 180 m lead from 480. ③ The point is 120 m past the gate.
 
 </details>
 
@@ -1842,13 +1842,13 @@ A and B invest in the ratio 5:3 for the same period. From ₹66,000 profit B fir
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR08-M08 · Commission and salary
+**Answer C** · 6500 · AR08-M08 · Commission and salary
 
-**Formula method** — Commission = 55000/11 = 5000. Difference = 5000−11000 + 50000 × 2/8 = 6500.
+**Formula method** — ① After B’s salary the available amount is ₹55,000. ② If A receives c as commission, the balance on which it is calculated is ₹55,000−c. ③ Commission = 55000/11 = 5000. ④ Difference = 5000−11000 + 50000 × 2/8 = 6500.
 
-**Without a formula** — Split ₹55000 into eleven parts. A takes one, then ₹31250 from the remaining ten. B takes ₹18750 plus ₹11000. Compare ₹36250 with ₹29750.
+**Without a formula** — ① For every ten rupees of residual profit A receives one rupee of commission. ② So eleven rupees cover both. ③ Split ₹55000 into eleven parts. ④ A takes one, then ₹31250 from the remaining ten. ⑤ B takes ₹18750 plus ₹11000. ⑥ Compare ₹36250 with ₹29750. ⑦ 36250−29750 = ₹6500.
 
-**Exam tip** — Commission is calculated on net profit after commission.
+**Shortcut** — ① A has a commission advantage of ₹5000, a capital-share advantage of 2/8 of ₹50,000 and a salary disadvantage of ₹11,000. ② Net ₹6500.
 
 </details>
 
@@ -1866,13 +1866,13 @@ A, B and C can finish a job alone in 12, 18 and 24 days respectively. They work 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR10-M17 · Fractional final shift
+**Answer C** · 65/4 · AR10-M17 · Fractional final shift
 
-**Formula method** — A cycle completes 13/72. Five cycles leave 7/72. A does 6/72, leaving 1/72 for B, who needs one-quarter day. Total = 16¼ days.
+**Formula method** — ① One complete rotation takes three days. ② Add the individual daily fractions and stop at the last complete rotation. ③ A cycle completes 13/72. ④ Five cycles leave 7/72. ⑤ A does 6/72, leaving 1/72 for B, who needs one-quarter day. ⑥ Total = 16¼ days. ⑦ 16¼ = 65/4 days.
 
-**Without a formula** — Use 72 units and rates 6,4,3. At day 15 the count is 65, at day 16 it is 71. The next worker takes a quarter day for the last unit.
+**Without a formula** — ① The smallest job size giving whole daily outputs for 12, 18 and 24 days is 72 units. ② Use 72 units and rates 6,4,3. ③ At day 15 the count is 65, at day 16 it is 71. ④ The next worker takes a quarter day for the last unit. ⑤ 16¼ = 65/4 days.
 
-**Exam tip** — An average rate for the three-day cycle fails in the final incomplete cycle.
+**Shortcut** — ① Divide 72 by 13. ② Five rotations leave 7. ③ A takes 6 in one day and B takes 1 in a quarter day. ④ Total 16¼ days. ⑤ 16¼ = 65/4 days.
 
 </details>
 
@@ -1890,13 +1890,13 @@ A father is now three times as old as his son. Six years ago he was five times a
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR05-M10 · Age at a future event
+**Answer A** · 92/3 · AR05-M10 · Age at a future event
 
-**Formula method** — 3s−6 = 5(s−6) gives s = 12. The pair reach 48 and 24 after 12 years. The daughter is then 20. Mean = 92/3.
+**Formula method** — ① Let the son’s age today be s. ② The father’s age is 3s, and subtracting six from both gives 3s−6 = 5(s−6). ③ 3s−6 = 5(s−6) gives s = 12. ④ The pair reach 48 and 24 after 12 years. ⑤ The daughter is then 20. ⑥ Mean = 92/3.
 
-**Without a formula** — The age gap was four past-son units and is two present-son units. The son doubled in six years. The gap of 24 will equal his age at the target time.
+**Without a formula** — ① The father and son age together, so their gap is constant. ② Six years ago their ratio was 5:1 and today it is 3:1. ③ The age gap was four past-son units and is two present-son units. ④ The son doubled in six years. ⑤ The gap of 24 will equal his age at the target time. ⑥ Twelve years later their ages are 48, 24 and 20, averaging 92/3 years.
 
-**Exam tip** — Advance all three ages by the same interval.
+**Shortcut** — ① The son is 12 and must reach 24. ② Add 12 to the present average of (36+12+8)/3 to obtain 92/3 years.
 
 </details>
 
@@ -1914,13 +1914,13 @@ A rectangular sheet ABCD measures AB = 24 cm and BC = 18 cm. Corner A is folded 
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR14-M14 · Folded corner
+**Answer B** · 22.5 · AR14-M14 · Folded corner
 
-**Formula method** — Put AP = x. Since PA = PC, x² = (24−x)²+18², so x = 18.75. By symmetry CQ = 18.75. The horizontal offset is 13.5, giving PQ = √(18²+13.5²) = 22.5.
+**Formula method** — ① Folding A onto C makes every point on the crease equidistant from A and C. ② Use the right triangle with legs PB and BC. ③ Put AP = x. ④ Since PA = PC, x² = (24−x)²+18², so x = 18.75. ⑤ By symmetry CQ = 18.75. ⑥ The horizontal offset is 13.5, giving PQ = √(18²+13.5²) = 22.5.
 
-**Without a formula** — The crease is perpendicular to the 24 by 18 diagonal. Its rise and run therefore follow a 4 to 3 ratio. A rise of 18 corresponds to four parts, making the five-part crease 22.5.
+**Without a formula** — ① The original diagonal rises 18 for every 24 across. ② A perpendicular swaps those distances and reverses one direction. ③ The crease is perpendicular to the 24 by 18 diagonal. ④ Its rise and run therefore follow a 4 to 3 ratio. ⑤ A rise of 18 corresponds to four parts, making the five-part crease 22.5.
 
-**Exam tip** — The crease is the perpendicular bisector of AC, not the other diagonal.
+**Shortcut** — ① Recognise a 3–4–5 rectangle. ② The crease’s vertical projection is four-fifths of its length, so multiply 18 by 5/4 = 1.25 to get 22.5 cm.
 
 </details>
 
@@ -1938,13 +1938,13 @@ Eight years ago a family of four had an average age of 26. Two children have sin
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR05-M14 · Missing age group
+**Answer D** · 2 · AR05-M14 · Missing age group
 
-**Formula method** — Children total 6 × 24 − 4 × (26+8) = 8. Their ages are 6 and 2. Solve 6+t = 2(2+t) to obtain 2.
+**Formula method** — ① Each of the original four gains eight years. ② Subtract their present total from the current six-person total to find the children’s combined age. ③ Children total 6 × 24 − 4 × (26+8) = 8. ④ Their ages are 6 and 2. ⑤ Solve 6+t = 2(2+t) to obtain 2.
 
-**Without a formula** — The original four now total 136 years out of 144. Of the remaining eight years, six belong to the older child. The gap of four becomes the younger child's age in two years.
+**Without a formula** — ① Eight years ago the four together were 104. ② Adding 32 years brings them to the present. ③ The original four now total 136 years out of 144. ④ Of the remaining eight years, six belong to the older child. ⑤ The gap of four becomes the younger child's age in two years.
 
-**Exam tip** — Add eight years only to the four original members.
+**Shortcut** — ① The children split eight years into 6 and 2. ② To change 3:1 to 2:1, add one younger-child unit to each. ③ That takes two years.
 
 </details>
 
@@ -1962,13 +1962,13 @@ A team reports every 6th day, starting on Monday, 1 January of a leap year. Ever
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR13-M15 · Duty roster and weekdays
+**Answer D** · 52 · AR13-M15 · Duty roster and weekdays
 
-**Formula method** — Scheduled count = 1+floor(365/6) = 61. Sundays occur on duty numbers 2,9,…,58, giving 9 cancellations. The team works 52 times.
+**Formula method** — ① Number the first date as offset zero. ② The final possible offset is 365, so count all multiples of six including zero. ③ Scheduled count = 1+floor(365/6) = 61. ④ Sundays occur on duty numbers 2,9,…,58, giving 9 cancellations. ⑤ The team works 52 times.
 
-**Without a formula** — Every six-day jump moves the weekday back one place. Eight complete groups of seven dates yield 48 working duties. The last five dates run Monday back through Thursday, including one Sunday, so add four.
+**Without a formula** — ① Six days are one day short of a week. ② The first seven duty weekdays are Monday, Sunday, Saturday, Friday, Thursday, Wednesday and Tuesday. ③ Every six-day jump moves the weekday back one place. ④ Eight complete groups of seven dates yield 48 working duties. ⑤ The last five dates run Monday back through Thursday, including one Sunday, so add four. ⑥ 48+4 = 52 duties.
 
-**Exam tip** — Cancelled dates stay in the sequence.
+**Shortcut** — ① Count 61 dates. ② Every seventh duty from number 2 is cancelled. ③ Nine Sundays end at duty 58, leaving 52 duties.
 
 </details>
 
@@ -1986,13 +1986,13 @@ A borrower takes ₹20,000 at 10% compounded annually. At the end of year one he
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR07-M10 · Staggered repayments
+**Answer A** · 9795 · AR07-M10 · Staggered repayments
 
-**Formula method** — After payment one the balance is ₹17000. At year three, 2.1X = 17000 × 1.21. Thus X ≈ ₹9795.24.
+**Formula method** — ① After the first payment the unpaid balance is ₹20,000 × 1.10−₹5000. ② Move both later payments to the end of year three. ③ After payment one the balance is ₹17000. ④ At year three, 2.1X = 17000 × 1.21. ⑤ Thus X ≈ ₹9795.24.
 
-**Without a formula** — At year two ₹18700 is due. Every ₹21 of this can be cleared by paying ₹11 immediately and ₹11 next year, because the remaining ₹10 grows to ₹11. Take 11/21 of ₹18700.
+**Without a formula** — ① The first payment leaves ₹17,000 owing. ② One more year of interest adds ₹1700 before the second payment. ③ At year two ₹18700 is due. ④ Every ₹21 of this can be cleared by paying ₹11 immediately and ₹11 next year, because the remaining ₹10 grows to ₹11. ⑤ Take 11/21 of ₹18700. ⑥ 18700 × 11/21 rounds to ₹9795.
 
-**Exam tip** — Interest accrues before the first payment.
+**Shortcut** — ① At year two split ₹18,700 in the ratio 11:10. ② The smaller part grows to the larger in a year. ③ Round 18,700 × 11/21 to ₹9795.
 
 </details>
 
@@ -2010,13 +2010,13 @@ A and B share first-year profits in the ratio 2:3 and second-year profits in the
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR08-M11 · Two-year share reversal
+**Answer D** · 79200 · AR08-M11 · Two-year share reversal
 
-**Formula method** — For first profit P, the net lead is 1.2P/4−P/5 = 0.1P. Thus P = 36000 and total = 2.2P = 79200.
+**Formula method** — ① Let first-year profit be P. ② The first-year difference A minus B is −P/5. ③ In year two it becomes (2/8) × 1.2P. ④ For first profit P, the net lead is 1.2P/4−P/5 = 0.1P. ⑤ Thus P = 36000 and total = 2.2P = 79200.
 
-**Without a formula** — For ₹100 followed by ₹120, A trails by ₹20 then leads by ₹30. A net ₹10 corresponds to ₹220 distributed. Multiply by 360.
+**Without a formula** — ① Assign the first year ₹100 so A and B receive ₹40 and ₹60. ② Next split ₹120 into eight equal parts. ③ For ₹100 followed by ₹120, A trails by ₹20 then leads by ₹30. ④ A net ₹10 corresponds to ₹220 distributed. ⑤ Multiply by 360. ⑥ 220 × 360 = ₹79,200.
 
-**Exam tip** — Compare amounts before combining the year's ratios.
+**Shortcut** — ① The net lead is 10% of year one and total profit is 220%. ② Multiply ₹3600 by 22 to get ₹79,200.
 
 </details>
 
@@ -2034,13 +2034,13 @@ A water board charges a fixed monthly fee plus a variable fee proportional to co
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR03-M11 · Composite variation
+**Answer B** · 900 · AR03-M11 · Composite variation
 
-**Formula method** — Bill = F+kU/H. The difference gives k = 240/(12/4) = 80 and F = 300. Bill = 300+80 × 45/6 = 900.
+**Formula method** — ① Write the bill as fixed charge plus k times consumption divided by households. ② Divide units by households before comparing the bills. ③ Bill = F+kU/H. ④ The difference gives k = 240/(12/4) = 80 and F = 300. ⑤ Bill = 300+80 × 45/6 = 900.
 
-**Without a formula** — Consumption per household is 6 and 9 units in the two quoted bills. The new figure is 7.5, exactly midway. Average the two bills.
+**Without a formula** — ① The fixed fee stays unchanged. ② Halfway between two per-household consumption figures, the variable charge is halfway too. ③ Consumption per household is 6 and 9 units in the two quoted bills. ④ The new figure is 7.5, exactly midway. ⑤ Average the two bills. ⑥ (780+1020)/2 = ₹900.
 
-**Exam tip** — Do not scale the fixed charge.
+**Shortcut** — ① 45/6 is exactly halfway between 24/4 and 36/4. ② Average ₹780 and ₹1020 to get ₹900 without solving for either fee.
 
 </details>
 
@@ -2058,13 +2058,13 @@ A store had 1200 devices. On inspection 15% were rejected. Of those accepted, 20
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR04-M15 · Cascading percentages
+**Answer A** · 34 · AR04-M15 · Cascading percentages
 
-**Formula method** — 1200 × 0.85 × 0.80 × 0.75 / 18 = 34.
+**Formula method** — ① Each percentage operates on the stock left at that stage. ② The first two reductions leave 1020 and then 816 devices. Three-quarters of 816 gives 612 devices for distribution. ③ Keep 85%, then 80%, then 75%, before dividing among 18 units. ④ 1200 × 0.85 × 0.80 × 0.75 / 18 = 34.
 
-**Without a formula** — Remove 180 rejects and set aside 204. From the 816 left keep back one-quarter, leaving 612 to share.
+**Without a formula** — ① Reject 15 out of each hundred. ② For training take one out of every five accepted devices. ③ Issue three of each four remaining. ④ Remove 180 rejects and set aside 204. ⑤ From the 816 left keep back one-quarter, leaving 612 to share. ⑥ 612 ÷ 18 = 34 each.
 
-**Exam tip** — The training reserve is drawn from accepted devices.
+**Shortcut** — ① Combine 80% and 75% into 60%. ② Then 60% divided among 18 units means one-thirtieth each. ③ Divide 1020 by 30 to get 34.
 
 </details>
 
@@ -2082,13 +2082,13 @@ A sum invested at 10% annually gives ₹372 more compound interest than simple i
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR07-M09 · Three-year excess
+**Answer C** · 270 · AR07-M09 · Three-year excess
 
-**Formula method** — Three-year excess = P × 0.1² × 3.1 = 372. Thus P = 12000 and two-year excess = 12000 × 0.15² = 270.
+**Formula method** — ① For three years the compound growth factor is (1+i)³. ② Remove the original principal and 3i of simple interest. ③ The excess factor is 3i²+i³. ④ Three-year excess = P × 0.1² × 3.1 = 372. ⑤ Thus P = 12000 and two-year excess = 12000 × 0.15² = 270.
 
-**Without a formula** — Each ₹1000 becomes ₹1331 instead of ₹1300, a difference of ₹31. There are twelve such thousands. At 15% each earns an extra ₹22.50 in year two.
+**Without a formula** — ① Trace ₹1000 at 10% through ₹1100 and ₹1210 to ₹1331. ② Simple interest adds only ₹100 per year. ③ Each ₹1000 becomes ₹1331 instead of ₹1300, a difference of ₹31. ④ There are twelve such thousands. ⑤ At 15% each earns an extra ₹22.50 in year two. ⑥ 12 × ₹22.50 = ₹270.
 
-**Exam tip** — Changing the term changes the excess formula.
+**Shortcut** — ① The excess factors are 3.1% and 2.25%. ② Apply their ratio directly. ③ ₹372 × 2.25/3.1 = ₹270.
 
 </details>
 
@@ -2106,13 +2106,13 @@ A dealer sold an article at a loss of 8%. Had he purchased it for 15% less and s
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR06-M13 · Reversing a loss
+**Answer A** · 496.8 · AR06-M13 · Reversing a loss
 
-**Formula method** — 0.92C+54 = 1.20 × 0.85C. Thus C = 540 and original SP = 496.80.
+**Formula method** — ① Let the original cost be C. ② A loss of 8% leaves a selling price of 0.92C. ③ The revised cost is 0.85C. ④ 0.92C+54 = 1.20 × 0.85C. ⑤ Thus C = 540 and original SP = 496.80.
 
-**Without a formula** — For each ₹100 originally spent, the two selling prices are ₹92 and ₹102. The actual gap is 5.4 times ₹10, so multiply ₹92 by 5.4.
+**Without a formula** — ① Begin with a hypothetical cost of ₹100. ② A 15% reduction leaves ₹85, and 20% gain adds ₹17. ③ For each ₹100 originally spent, the two selling prices are ₹92 and ₹102. ④ The actual gap is 5.4 times ₹10, so multiply ₹92 by 5.4. ⑤ ₹92 × 5.4 = ₹496.80.
 
-**Exam tip** — The hypothetical profit uses the reduced cost.
+**Shortcut** — ① A ₹54 difference represents 10% of cost. ② The old selling price is 92% of cost, so multiply ₹54 by 9.2 to get ₹496.80.
 
 </details>
 
@@ -2130,13 +2130,13 @@ A department had 40% women. During transfers, 15% of the men and 10% of the wome
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR04-M14 · Changing composition
+**Answer C** · 1100 · AR04-M14 · Changing composition
 
-**Formula method** — 0.36N+63 = 0.45(0.87N+63). Thus 0.0315N = 34.65, giving N = 1100.
+**Formula method** — ① Take original staff as N. ② Remaining men are 0.60 × 0.85N and remaining women are 0.40 × 0.90N. ③ Include the new women in both totals. ④ 0.36N+63 = 0.45(0.87N+63). ⑤ Thus 0.0315N = 34.65, giving N = 1100.
 
-**Without a formula** — For every 1100 originally present, 561 men and 396 women stay. To make those 561 men exactly 55% requires a total of 1020. The shortfall is precisely 63.
+**Without a formula** — ① Test the options using men, whose number does not change at the last stage. ② After transfers, 51 of every original 100 are men. ③ For every 1100 originally present, 561 men and 396 women stay. ④ To make those 561 men exactly 55% requires a total of 1020. ⑤ The shortfall is precisely 63.
 
-**Exam tip** — New entrants change both the numerator and denominator.
+**Shortcut** — ① Each original 100 leaves 87 people. ② The 51 men require a final strength of 51/0.55, an addition of 63/11. ③ An addition of 63 therefore represents 11 hundreds. ④ 11 × 100 = 1100.
 
 </details>
 
@@ -2154,13 +2154,13 @@ A cylindrical hole of diameter 14 cm is drilled vertically through the centre of
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR15-M13 · Bored solid
+**Answer B** · 23.28 · AR15-M13 · Bored solid
 
-**Formula method** — Area gained = 2π × 7 × 21−2π × 49 = 616 cm². Original area = 6 × 441 = 2646 cm². Percentage increase = 61600/2646 ≈ 23.28.
+**Formula method** — ① Start with six square faces. ② Drilling adds the curved surface of a cylinder but removes a circular area on each of two opposite faces. ③ Area gained = 2π × 7 × 21−2π × 49 = 616 cm². ④ Original area = 6 × 441 = 2646 cm². ⑤ Percentage increase = 61600/2646 ≈ 23.28.
 
-**Without a formula** — The bore wall unrolls into a 44 by 21 strip. Two removed discs together equal a 44 by 7 strip in area. Compare the extra 44 by 14 strip with the six original faces.
+**Without a formula** — ① The circumference of the hole is 44 cm. ② The two lost circles each have area 154 cm², together equal to 44 × 7. ③ The bore wall unrolls into a 44 by 21 strip. ④ Two removed discs together equal a 44 by 7 strip in area. ⑤ Compare the extra 44 by 14 strip with the six original faces. ⑥ 616 out of 2646 gives 23.28%.
 
-**Exam tip** — A through-hole removes two circles and has no circular base to repaint.
+**Shortcut** — ① Divide the net gain 44 × 14 by 6 × 21². Cancel 7 twice to obtain 88/378 = 44/189. ② Multiply by 100 to get 23.28% to two decimals.
 
 </details>
 
@@ -2178,13 +2178,13 @@ A machine can be bought for ₹30,000 cash or ₹9000 down and two equal payment
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR07-M14 · Present value of instalments
+**Answer A** · 3200 · AR07-M14 · Present value of instalments
 
-**Formula method** — The financed amount is ₹21000. Equal payment X satisfies 21000 = X/1.1 + X/1.21. X = 12100, so extra = 9000+24200−30000 = 3200.
+**Formula method** — ① The amount financed is ₹30,000−₹9000. ② Move the financed amount and both equal payments to the same date before comparing. ③ The financed amount is ₹21000. ④ Equal payment X satisfies 21000 = X/1.1 + X/1.21. ⑤ X = 12100, so extra = 9000+24200−30000 = 3200.
 
-**Without a formula** — Allocate ₹11000 of the loan to the first year and ₹10000 to the second. Each matures to ₹12100. Their interest contributions are ₹1100 and ₹2100.
+**Without a formula** — ① A rupee due after two years grows for one year longer. ② The amounts set aside today must be in the ratio 11:10 to finish equal. ③ Allocate ₹11000 of the loan to the first year and ₹10000 to the second. ④ Each matures to ₹12100. ⑤ Their interest contributions are ₹1100 and ₹2100. ⑥ 1100+2100 = ₹3200.
 
-**Exam tip** — The down payment earns no interest for the seller under the comparison.
+**Shortcut** — ① ₹21,000 splits into ₹11,000 and ₹10,000. ② Both grow to ₹12,100 on their due dates. ③ Two payments minus ₹21,000 give ₹3200 extra.
 
 </details>
 
@@ -2202,13 +2202,13 @@ A and B together earn ₹1350 per full day, B and C earn ₹1500, and C and A ea
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer C** · AR11-M05 · Pair wages
+**Answer C** · 7/15 · AR11-M05 · Pair wages
 
-**Formula method** — Combined daily pay is ₹2250, so C earns ₹900. His fraction is 6300/(9000+4500) = 7/15.
+**Formula method** — ① Adding the three pair totals counts each person twice. ② Subtract the A+B amount from the resulting daily total to find C. ③ Combined daily pay is ₹2250, so C earns ₹900. ④ His fraction is 6300/(9000+4500) = 7/15.
 
-**Without a formula** — The pair sums imply A earns ₹750 and B ₹600. The seven-day totals for B and C are ₹4200 and ₹6300. A takes ₹3000, leaving C with 6300 of 13500.
+**Without a formula** — ① B+C earn ₹150 more than A+B, so C earns ₹150 more than A. ② Use C+A = ₹1650 to find both. ③ The pair sums imply A earns ₹750 and B ₹600. ④ The seven-day totals for B and C are ₹4200 and ₹6300. ⑤ A takes ₹3000, leaving C with 6300 of 13500. ⑥ Divide both by 900 to obtain 7/15.
 
-**Exam tip** — Each person occurs twice in the sum of all three pairs.
+**Shortcut** — ① C earns half of ₹1500+₹1650−₹1350 = ₹900 per day. ② Take seven such days over four full-team and three pair days, 6300/13500 = 7/15.
 
 </details>
 
@@ -2226,13 +2226,13 @@ The mean score of a group is 54. The top five average 78 and the bottom three av
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR05-M08 · Group reconstruction
+**Answer B** · 515/9 · AR05-M08 · Group reconstruction
 
-**Formula method** — 54n = 390+90+50(n−8), giving n = 20. New mean = (1080−50)/18 = 515/9.
+**Formula method** — ① For n original members, the middle n−8 average 50. ② Equate 54n to 5 × 78 + 3 × 30 + 50(n−8). ③ 54n = 390+90+50(n−8), giving n = 20. ④ New mean = (1080−50)/18 = 515/9.
 
-**Without a formula** — Against 50, the top five add 140 and the bottom three lose 60. The surplus 80 raises the mean by 4 for 20 people. The 18 retained scores total 1030.
+**Without a formula** — ① Use the middle group’s 50 as a reference. ② Each of the top five adds 28 while each of the bottom three subtracts 20. ③ Against 50, the top five add 140 and the bottom three lose 60. ④ The surplus 80 raises the mean by 4 for 20 people. ⑤ The 18 retained scores total 1030. ⑥ 1030 ÷ 18 = 515/9.
 
-**Exam tip** — Removing only two leaves the third-lowest score in the group.
+**Shortcut** — ① After finding 20 candidates, keep the old mean as base. ② Removing 22 and 28 releases deficits of 32+26. ③ Add 58/18 to 54 to get 515/9.
 
 </details>
 
@@ -2250,13 +2250,13 @@ A launch covers 36 km downstream and 24 km upstream in 6 hours including a 30-mi
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR12-M13 · Current and stoppage
+**Answer B** · 378 · AR12-M13 · Current and stoppage
 
-**Formula method** — For 12 km let downstream and upstream times be d and u. Then 3d+2u = 5.5 and 2d+3u = 6. Hence d = 0.9 and u = 1.4. Current = (12/0.9−12/1.4)/2 = 50/21 km/h. Drift time = 378 minutes.
+**Formula method** — ① Use 12 km as a common leg since both 24 and 36 are multiples of it. ② Remove the halt before setting up the travel equations. ③ For 12 km let downstream and upstream times be d and u. ④ Then 3d+2u = 5.5 and 2d+3u = 6. ⑤ Hence d = 0.9 and u = 1.4. ⑥ Current = (12/0.9−12/1.4)/2 = 50/21 km/h. ⑦ Drift time = 378 minutes.
 
-**Without a formula** — Swapping a 12 km leg costs half an hour. The two trips together contain five legs each way, so a pair takes 2.3 hours. The legs take 54 and 84 minutes. In 378 minutes the launch would go 84 km down or 54 km up. Half the difference is a 15 km drift.
+**Without a formula** — ① Imagine exchanging one downstream leg for one upstream leg. ② The other four legs stay the same, so only the half-hour increase matters. ③ Swapping a 12 km leg costs half an hour. ④ The two trips together contain five legs each way, so a pair takes 2.3 hours. ⑤ The legs take 54 and 84 minutes. ⑥ In 378 minutes the launch would go 84 km down or 54 km up. ⑦ Half the difference is a 15 km drift.
 
-**Exam tip** — Subtract the halt before comparing trips.
+**Shortcut** — ① The two leg times total 138 minutes and differ by 30, giving 54 and 84. ② In 378 minutes the downstream journey covers seven legs or 84 km. The upstream journey covers 4½ legs or 54 km. ③ Half the 30 km difference is exactly the requested drift of 15 km, so the answer is 378 minutes.
 
 </details>
 
@@ -2274,13 +2274,13 @@ Two batches of 24 and 36 candidates have mean marks of 61 and 56 respectively. O
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR05-M11 · Swapped members
+**Answer A** · 72 · AR05-M11 · Swapped members
 
-**Formula method** — Combined mean = (24 × 61 + 36 × 56)/60 = 58. The first batch loses 24 × 3 = 72 marks.
+**Formula method** — ① The exchange changes neither the combined marks nor the combined number of candidates. ② Once the means are equal both must match the pooled mean. ③ Combined mean = (24 × 61 + 36 × 56)/60 = 58. ④ The first batch loses 24 × 3 = 72 marks.
 
-**Without a formula** — The changes in averages must be in the inverse ratio 3:2. Split the five-mark gap into a fall of three and a rise of two. Either gives a transfer of 72 marks.
+**Without a formula** — ① The same number of marks moves out of one group and into the other. ② A smaller group’s mean moves farther for the same transfer. ③ The changes in averages must be in the inverse ratio 3:2. ④ Split the five-mark gap into a fall of three and a rise of two. ⑤ Either gives a transfer of 72 marks.
 
-**Exam tip** — The exchange preserves the combined total.
+**Shortcut** — ① Reduce the group sizes to 2:3. ② The smaller group loses three of the five points. ③ Multiply 3 by 24 to get 72 marks.
 
 </details>
 
@@ -2298,13 +2298,13 @@ For positive numbers a, b and c, a% of (b+c) equals 4% of the product bc. Also b
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR04-M11 · Percentage equations
+**Answer D** · 9 · AR04-M11 · Percentage equations
 
-**Formula method** — Put x = 110/a and y = 110/b. Division by abc and scaling gives 4x = y+11 and 3y = x+11. Solving yields x = 4 and y = 5.
+**Formula method** — ① Cancel the percentage denominators to obtain a(b+c) = 4bc and b(c+a) = 3ca. ② Dividing by abc turns the products into sums of reciprocals. ③ Put x = 110/a and y = 110/b. ④ Division by abc and scaling gives 4x = y+11 and 3y = x+11. ⑤ Solving yields x = 4 and y = 5. ⑥ 4+5 = 9.
 
-**Without a formula** — Rearrange the first condition as a = 4bc/(b+c). Substitute into b = 3ca/(c+a) with c = 10. Cancelling positive b gives b = 22, then a = 27.5. The reciprocals contribute 4 and 5.
+**Without a formula** — ① Try the option 9. The first condition in reciprocal units says four copies of the first number exceed the second by 11. ② If their sum is 9, five copies of the first make 9+11 = 20. The two numbers must be 4 and 5. ③ Check the second condition. Three copies of 5 exceed 4 by 11. Both conditions hold, so the total is 9.
 
-**Exam tip** — The products on the right also carry percentage factors.
+**Shortcut** — ① From 4x−y = 11 and 3y−x = 11, multiply the first by 4 and the second by 5. ② Adding gives 11(x+y) = 99, so the sum is 9.
 
 </details>
 
@@ -2322,13 +2322,13 @@ A circle inscribed in a right triangle touches its hypotenuse at a point dividin
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer D** · AR14-M13 · Incircle and contacts
+**Answer D** · 50 · AR14-M13 · Incircle and contacts
 
-**Formula method** — For radius r the legs are 10+r and 15+r by equal tangents. Then (10+r)²+(15+r)² = 25², so r = 5. The difference is 15 × 20/2−10² = 50.
+**Formula method** — ① Tangent segments from the same vertex are equal. ② At the right-angle vertex each tangent equals the radius. ③ The hypotenuse measures 10+15 = 25 cm. ④ For radius r the legs are 10+r and 15+r by equal tangents. ⑤ Then (10+r)²+(15+r)² = 25², so r = 5. ⑥ The difference is 15 × 20/2−10² = 50.
 
-**Without a formula** — The legs differ by 5 and the hypotenuse is 25. The 15–20–25 triangle fits. On the shorter leg the two tangents measure 10 and 5, giving diameter 10. Remove a 100 cm² square from an area of 150 cm².
+**Without a formula** — ① The legs include one shared length from the right-angle corner, so their difference equals 15−10. ② The legs differ by 5 and the hypotenuse is 25. ③ The 15–20–25 triangle fits. ④ On the shorter leg the two tangents measure 10 and 5, giving diameter 10. ⑤ Remove a 100 cm² square from an area of 150 cm². ⑥ 150−100 = 50 cm².
 
-**Exam tip** — The tangent length from the right-angle vertex equals the inradius.
+**Shortcut** — ① The two hypotenuse segments add to 25 and differ by 5. Recognise the 15–20–25 triple. ② Diameter = 15+20−25 = 10. Subtract 10² from half of 15 × 20 to get 50 cm².
 
 </details>
 
@@ -2346,13 +2346,13 @@ In a 600 m race A beats B by 120 m. In a separate 500 m race B beats C by 100 m.
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR12-M15 · Race with two handicaps
+**Answer B** · 10 · AR12-M15 · Race with two handicaps
 
-**Formula method** — C runs at 0.8² = 0.64 of A’s speed v. Then 480/(0.64v)−600/v = 15, giving v = 10.
+**Formula method** — ① In the first race B runs 480 m while A runs 600. ② In the second C runs 400 m while B runs 500. ③ Multiply these relative speeds. ④ C runs at 0.8² = 0.64 of A’s speed v. ⑤ Then 480/(0.64v)−600/v = 15, giving v = 10.
 
-**Without a formula** — While A covers 600 m, C covers 384 m. C must therefore have covered 96 m during the fifteen seconds alone. That gives 6.4 m/s for C and 10 for A.
+**Without a formula** — ① Scale the second race to the 480 m that B would run during A’s race. ② C runs four-fifths of that distance. ③ While A covers 600 m, C covers 384 m. ④ C must therefore have covered 96 m during the fifteen seconds alone. ⑤ That gives 6.4 m/s for C and 10 for A.
 
-**Exam tip** — Apply the distance handicap before the time handicap.
+**Shortcut** — ① Use speeds 25:20:16. ② C’s 480 m takes 30 time units and A’s 600 m takes 24. ③ Six units equal 15 seconds, so A takes 60 seconds and runs at 10 m/s.
 
 </details>
 
@@ -2370,13 +2370,13 @@ For a principal at a fixed positive annual rate, the excess of annual compound i
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer A** · AR07-M15 · Rate inferred from excesses
+**Answer A** · 1000 · AR07-M15 · Rate inferred from excesses
 
-**Formula method** — With decimal rate i, 512/160 = 3+i. Thus i = 0.2 and Pi² = 160 gives P = 4000. Required interest = 4000 × 0.2 × 15/12 = 1000.
+**Formula method** — ① Write the excess after two years as Pi² and after three as Pi²(3+i). ② The common principal and squared rate cancel in their ratio. ③ With decimal rate i, 512/160 = 3+i. ④ Thus i = 0.2 and Pi² = 160 gives P = 4000. ⑤ Required interest = 4000 × 0.2 × 15/12 = 1000.
 
-**Without a formula** — The third year adds ₹352 beyond ordinary yearly interest. Of that, ₹320 represents the extra return on two ordinary interest credits. The remaining ₹32 is earned on ₹160, revealing 20%. One ordinary credit is therefore ₹800.
+**Without a formula** — ① The third-year extra interest is earned on two ordinary annual credits plus the previous ₹160 excess. ② Each ordinary credit itself earns ₹160. ③ The third year adds ₹352 beyond ordinary yearly interest. ④ Of that, ₹320 represents the extra return on two ordinary interest credits. ⑤ The remaining ₹32 is earned on ₹160, revealing 20%. ⑥ One ordinary credit is therefore ₹800. ⑦ Add ₹200 for three months to reach ₹1000.
 
-**Exam tip** — Use the increment in excess, not ₹512 alone, for year three.
+**Shortcut** — ① Three lots of ₹160 explain ₹480. ② The remaining ₹32 is 20% of ₹160. ③ Divide ₹160 by 0.20 for one year and add a quarter to obtain ₹1000.
 
 </details>
 
@@ -2394,14 +2394,15 @@ A trader buys 500 articles at the same cost. He sells 40% at a gain of 25%. Of t
 <details>
 <summary>Show / hide solution</summary>
 
-**Answer B** · AR06-M14 · Partial stock disposal
+**Answer B** · 25 · AR06-M14 · Partial stock disposal
 
-**Formula method** — 0.40 × 25 − 0.12 × 50 + 0.48p = 16. Hence p = 25.
+**Formula method** — ① The damaged fraction is 20% of the 60% still unsold. ② That leaves 48% of the original stock for the final sale. ③ 0.40 × 25 − 0.12 × 50 + 0.48p = 16. ④ Hence p = 25.
 
-**Without a formula** — Assume ₹1 cost. The first 200 make ₹50. The 60 damaged lose ₹30. The remaining 240 must make ₹60 to reach ₹80 overall.
+**Without a formula** — ① All costs are equal, so pricing each at ₹1 preserves every percentage. ② The first sale covers 200 articles and damage affects 60 of the remaining 300. ③ Assume ₹1 cost. ④ The first 200 make ₹50. ⑤ The 60 damaged lose ₹30. ⑥ The remaining 240 must make ₹60 to reach ₹80 overall. ⑦ ₹60 on ₹240 is 25%.
 
-**Exam tip** — The damaged share is 20% of the remaining 300.
+**Shortcut** — ① Try keeping the original 25% gain on every undamaged article. ② The damaged 12% lose 75 percentage points relative to that plan. ③ This cuts the total by 9 points to exactly 16%, confirming 25%.
 
 </details>
 
 ---
+
