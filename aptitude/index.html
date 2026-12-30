@@ -68,7 +68,19 @@ if(v!==version)return;
  x.options.forEach((a,j)=>{let label=make('label','',card),r=make('input','',label);r.type='radio';r.name='q'+i;label.append(' '+ 'ABCD'[j]+'. '+a);r.onchange=()=>{answers.set(i,j);update()}});
  const detail=make('details','',card);make('summary','',detail);detail.ontoggle=()=>{if(detail.open&&v===version){viewed.add(i);update()}};
  make('h3','Answer '+ 'ABCD'[x.answer]+' · '+x.model,detail);
- for(let [title,value] of [['Formula method',x.formula],['Without a formula',x.reasoning],['Shortcut',x.shortcut],['Exam Tip',x.trap]])if(value){make('strong',title,detail);make('p',value,detail)}});
+ for (const [title,value] of [
+  ['Formula Method',x.formula],
+  ['Without Formula Method',x.reasoning],
+  ['Shortcut',x.shortcut || x.trap]
+]) {
+  if (!value) continue;
+
+  make('strong',title,detail);
+
+  for (const step of value.split(/\s+(?=[①-⑳])/))
+    make('p',step,detail);
+}
+});
  sel.onchange=()=>Array.from(box.children).forEach((c,i)=>c.hidden=sel.value!=='all'&&Math.floor(i/20)!==Number(sel.value)/20);update()
 }
 async function route(){
