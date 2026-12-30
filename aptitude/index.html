@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aptitude · Strike Goal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f8f5;color:#183935;font:16px/1.62 system-ui,sans-serif}header{background:white;border-bottom:1px solid #d8e5de}header>div,main{width:min(1160px,92%);margin:auto}header>div,nav,.actions,.tabs{display:flex;align-items:center;gap:20px;flex-wrap:wrap}header>div{justify-content:space-between;padding:17px 0}a{text-decoration:none;color:#116658}nav a{font-size:15px;font-weight:600;color:#4a6561}nav [aria-current]{border-bottom:3px solid #126454;color:#126454}.brand{font-size:22px;font-weight:800;letter-spacing:-.7px}.brand:before{content:'↗';background:#126454;color:white;padding:2px 7px;margin-right:8px;border-radius:10px}main{padding:28px 0 80px}h1,h2,h3,p{margin:0 0 .65em}h1{font:600 clamp(28px,4vw,44px)/1.15 Georgia,serif;letter-spacing:-.6px}h2{font-size:23px;line-height:1.3}h3{font-size:18px;margin-top:24px;color:#106653}small{display:block;color:#246957;font-weight:700;letter-spacing:1.5px;margin:0 0 10px}.tabs{gap:8px;margin:0 0 20px}.tabs a,button,.actions a,select,input[type=search]{font:inherit;font-size:14px;padding:10px 14px;border:1px solid #c9dbd3;border-radius:9px;background:white;color:#14564d;cursor:pointer}.tabs a.active,button:hover{background:#105f51;color:white}.actions{gap:8px;margin-bottom:16px}input[type=search]{cursor:text;flex:1;min-width:180px}section,aside,article{background:white;border:1px solid #dbe5df;border-radius:16px;padding:clamp(16px,3vw,32px);margin-bottom:18px;min-width:0;overflow-wrap:anywhere}aside{padding:12px;position:sticky;top:12px;max-height:94vh;overflow:auto}aside a{display:block;padding:8px 9px;line-height:1.35;font-size:14px;border-radius:7px}aside a:hover,aside a.on{background:#e1f2e9}#grid{display:grid;grid-template-columns:265px minmax(0,1fr);gap:22px;align-items:start}ul{padding-left:21px}li{margin:9px 0}li::marker{color:#27846f}blockquote{margin:18px 0 0;background:#e8f5ef;border-left:4px solid #29836a;padding:16px}blockquote p{margin:0}.scroll{overflow:auto}table{border-collapse:collapse;font-size:15px;width:100%;min-width:490px}td,th{text-align:left;border:1px solid #dbe5df;padding:9px}th{background:#174f46;color:white}tr:nth-child(even){background:#f2f7f4}summary{cursor:pointer;font-weight:700;color:#116658;padding:8px 0}summary:after{content:'Show solution'}details[open] summary:after{content:'Hide solution'}label{display:block;padding:8px;background:#f5f8f7;margin-bottom:5px}details p,article p{white-space:pre-line}details{margin-top:15px}select{max-width:100%}[hidden]{display:none!important}section{scroll-margin-top:15px}#output{min-width:0}#status{font-size:14px;color:#41635b}#jump{display:none}.top{display:inline-block;margin-top:12px;font-size:14px}
+@media(max-width:800px){#grid{display:block}aside{display:none}#jump{display:block;width:100%;margin-bottom:12px}header>div{gap:14px;justify-content:center}nav{gap:13px}nav a{font-size:14px}.actions input{width:100%;flex-basis:100%}.tabs a{padding:9px}body{font-size:15px}}
+@media print{header,aside,.actions,.tabs,#jump,.top,#status,small{display:none!important}#grid{display:block}main{width:100%;padding:0}section{border:0;padding:0}li,tr,blockquote{break-inside:avoid}h2,h3{break-after:avoid}.scroll{overflow:visible}body{font-size:11pt}}
+</style></head>
+<body id="top"><header><div><a class="brand" href="../index.html">Strike Goal</a><nav><a href="../index.html#home">Home</a><a href="../index.html#notes">Notes</a><a href="./" aria-current="page">Aptitude</a><a href="../index.html#tests">Test Series</a></nav></div></header>
+<main><small>TG SI MAINS &nbsp; / &nbsp; ARITHMETIC</small>
+<h1 id="heading">Concept &amp; Formula Sheet</h1>
+<div class="tabs"><a href="#formulas" id="formulas">Concept &amp; Formula Sheet</a><a href="#sheets" id="sheets">Revision sheets</a></div>
+<div id="tools"><div class="actions"><input id="find" type="search" placeholder="Find a topic, e.g. instalments or HCF" aria-label="Search chapters"><button id="print">Print</button><a id="md" download href="arithmetic/Concept_and_Formula_Sheet.md">Markdown ↓</a><button id="offline">Save offline</button></div><select id="jump" aria-label="Jump to chapter"></select></div>
+<p id="status" role="status"></p><div id="grid"><aside id="toc" aria-label="Chapters"></aside><div id="output"></div></div><div id="practice" hidden></div>
+</main>
+<script>
+'use strict';
+const el=id=>document.getElementById(id),out=el('output'),practice=el('practice'),q=el('find'),jump=el('jump');
+const make=(tag,txt,parent)=>{const x=document.createElement(tag);x.textContent=txt;parent.append(x);return x};
+const load=async url=>{const r=await fetch('arithmetic/'+url,{cache:'no-cache'});if(!r.ok)throw Error('Could not load '+url);return r.text()};
+const rich=(e,t)=>t.split('**').forEach((v,i)=>i%2?make('strong',v,e):e.append(v));
+let raw='',chapters=[],version=0;
+function parse(s){
+ out.replaceChildren();el('toc').replaceChildren();jump.replaceChildren();make('option','Jump to a chapter',jump).value='';
+ for(const block of s.split(/^## /m).slice(1)){
+ const [name,...lines]=block.trim().split('\n'),id='ar'+name.slice(0,2),sec=make('section','',out);sec.id=id;make('h2',name,sec);
+ make('option',name,jump).value=id;make('a',name,el('toc')).href='#'+id;
+ let ul,table;
+ for(let line of lines){
+ line=line.trim();if(!line.startsWith('- '))ul=null;if(!line.startsWith('|'))table=null;
+ if(!line)continue;
+ if(line.startsWith('### '))make('h3',line.slice(4),sec);
+ else if(line.startsWith('- ')){ul=ul||make('ul','',sec);rich(make('li','',ul),line.slice(2))}
+ else if(line.startsWith('|')){if(line.startsWith('|---'))continue;let tag=table?'td':'th';if(!table){let box=make('div','',sec);box.className='scroll';table=make('table','',box)}const row=make('tr','',table);for(let v of line.slice(1,-1).split('|'))rich(make(tag,'',row),v.trim())}
+ else if(line.startsWith('> '))rich(make('blockquote','',sec),line.slice(2));else rich(make('p','',sec),line)}
+ make('a','↑ Back to chapters',sec).href='#formulas';sec.lastChild.className='top'}
+ chapters=Array.from(out.children);if(chapters.length!==15)throw Error('Expected 15 chapters. Check the Markdown headings.');
+}
+function search(){let n=0;const terms=q.value.trim().toLowerCase().split(/\s+/);chapters.forEach((s,i)=>{const hide=!terms.every(t=>s.textContent.toLowerCase().includes(t));s.hidden=el('toc').children[i].hidden=jump.options[i+1].hidden=hide;if(!hide)n++});el('status').textContent=n?n+' of 15 chapters · Search by keyword or choose a chapter.':'No match. Try one word or clear the search.'}
+q.oninput=search;jump.onchange=()=>{if(jump.value)location.hash=jump.value;jump.value=''};el('print').onclick=()=>window.print();
+function download(label,content,type){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([content],{type}));a.download=label;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)}
+el('md').onclick=e=>{e.preventDefault();download('Concept_and_Formula_Sheet.md',raw,'text/plain;charset=utf-8')};
+el('offline').onclick=()=>{let doc=document.documentElement.cloneNode(true);for(const id of ['toc','output','practice','jump'])doc.querySelector('#'+id).replaceChildren();if(!doc.querySelector('#snapshot')){let data=document.createElement('script');data.type='application/json';data.id='snapshot';data.textContent=JSON.stringify(raw).replaceAll('<','\\u003c');doc.querySelector('main').before(data)}
+ doc.querySelector('header')?.remove();doc.querySelector('.tabs').removeAttribute('style');doc.querySelector('.tabs').hidden=true;
+ download('Strike_Goal_Arithmetic.html','<!doctype html>'+doc.outerHTML,'text/html;charset=utf-8')};
+async function sheets(id,v){
+ const list=JSON.parse(await load('sheets.json'));if(v!==version)return;
+ if(!id){el('status').textContent='100 mixed questions per sheet · All 15 chapters';if(!list.length)make('section','Arithmetic Revision Sheet – 1 will appear here when published. Start with the Concept & Formula Sheet.',practice);
+ for(let n of list){if(Number.isInteger(n)&&n>0)make('a','Arithmetic Revision Sheet – '+n,make('section','',practice)).href='#sheets/'+n}return}
+ const num=Number(id);if(!Number.isInteger(num)||!list.includes(num))throw Error('Sheet unavailable.');
+ const items=JSON.parse(await load('sheet-'+num+'.json'));if(v!==version)return;
+ if(items.length!==100||new Set(items.map(x=>x.model.slice(0,4))).size!==15||!items.every(x=>/^AR(0[1-9]|1[0-5])-M\d+/.test(x.model)&&x.question&&x.options.length===4&&new Set(x.options).size===4&&[0,1,2,3].includes(x.answer)&&x.reasoning))throw Error('This sheet failed validation.');
+ el('heading').textContent='Arithmetic Revision Sheet – '+num;
+ const answers=new Map();let viewed=new Set();const bar=make('div','',practice);bar.className='actions';const sel=make('select','',bar);sel.setAttribute('aria-label','Question block');for(let i=0;i<100;i+=20)make('option','Questions '+(i+1)+'–'+(i+20),sel).value=i;make('option','All 100 questions',sel).value='all';sel.value='all';
+ const score=make('button','Check answers',bar),report=make('p','',practice),box=make('div','',practice);
+ const update=()=>{el('status').textContent=answers.size+' answered · '+viewed.size+' solutions viewed · Current visit only';report.textContent=''};
+ score.onclick=()=>{let right=items.filter((x,i)=>answers.get(i)===x.answer).length;report.textContent=right+' correct · '+(answers.size-right)+' incorrect · '+(100-answers.size)+' skipped'};
+ items.forEach((x,i)=>{let card=make('article','',box);make('small','QUESTION '+(i+1)+' / 100',card);make('p',x.question,card);
+ x.options.forEach((a,j)=>{let label=make('label','',card),r=make('input','',label);r.type='radio';r.name='q'+i;label.append(' '+ 'ABCD'[j]+'. '+a);r.onchange=()=>{answers.set(i,j);update()}});
+ const detail=make('details','',card);make('summary','',detail);detail.ontoggle=()=>{if(detail.open&&v===version){viewed.add(i);update()}};
+ make('h3','Answer '+ 'ABCD'[x.answer]+' · '+x.model,detail);
+ for(let [title,value] of [['Formula method',x.formula],['Without a formula',x.reasoning],['Shortcut',x.shortcut],['Common trap',x.trap]])if(value){make('strong',title,detail);make('p',value,detail)}});
+ sel.onchange=()=>Array.from(box.children).forEach((c,i)=>c.hidden=sel.value!=='all'&&Math.floor(i/20)!==Number(sel.value)/20);update()
+}
+async function route(){
+ const v=++version,hash=location.hash.slice(1),isSheet=hash.split('/')[0]==='sheets'&&!el('snapshot');
+ el('grid').hidden=el('tools').hidden=isSheet;practice.hidden=!isSheet;practice.replaceChildren();el('status').textContent='Loading…';
+ el('formulas').classList.toggle('active',!isSheet);el('sheets').classList.toggle('active',isSheet);el('heading').textContent=isSheet?'Arithmetic revision sheets':'Concept & Formula Sheet';
+ try{if(isSheet){window.scrollTo(0,0);await sheets(hash.split('/')[1],v);return}
+ if(!raw){let s=el('snapshot')?JSON.parse(el('snapshot').textContent):await load('Concept_and_Formula_Sheet.md');if(v!==version)return;parse(s);raw=s}
+ q.value='';search();for(let a of el('toc').children)a.classList.toggle('on',a.hash===location.hash);
+ let target=chapters.find(c=>c.id===hash);if(target)target.scrollIntoView();else window.scrollTo(0,0)
+ }catch(e){el('status').textContent=e.message+' Open this page through Strike Goal or use the downloaded offline copy.'}}
+window.onhashchange=route;route();
+</script></body></html>
