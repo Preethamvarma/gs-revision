@@ -17,5 +17,6 @@ ancient-history/06-the-rise-of-empires.md | 06. The Rise of Empires
 ancient-history/07-the-age-of-reorganisation.md | 07. The Age of Reorganisation
 ancient-history/08-the-gupta-era.md | 08. The Gupta Era
 art-and-culture/01-how-the-land-becomes-sacred.md | 01. How the Land Becomes Sacred
+polity/04-types-of-government.md | 04. From the Rulers to the Ruled — Types of Government
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
