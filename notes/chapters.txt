@@ -23,5 +23,6 @@ economy/03-from-barter-to-money.md | 03. From Barter to Money
 economy/04-understanding-markets.md | 04. Understanding Markets
 economy/05-the-story-of-indian-farming.md | 05. The Story of Indian Farming
 geography/07-india-and-her-neighbours.md | 07. India and Her Neighbours
+medieval-history/01-empires-and-kingdoms-6th-to-10th-centuries.md | 01. Empires and Kingdoms: 6th to 10th Centuries
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
