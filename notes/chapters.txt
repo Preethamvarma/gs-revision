@@ -22,5 +22,6 @@ polity/05-the-constitution-of-india.md | 05. The Constitution of India — An In
 economy/03-from-barter-to-money.md | 03. From Barter to Money
 economy/04-understanding-markets.md | 04. Understanding Markets
 economy/05-the-story-of-indian-farming.md | 05. The Story of Indian Farming
+geography/07-india-and-her-neighbours.md | 07. India and Her Neighbours
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
