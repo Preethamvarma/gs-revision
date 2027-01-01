@@ -11,5 +11,6 @@ economy/01-the-value-of-work.md | 01. The Value of Work
 economy/02-economic-activities-around-us.md | 02. Economic Activities Around Us
 geography/04-geographical-diversity-of-india.md | 04. Geographical Diversity of India
 geography/05-understanding-the-weather.md | 05. Understanding the Weather
+geography/06-climates-of-india.md | 06. Climates of India
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
