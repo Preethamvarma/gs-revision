@@ -15,5 +15,6 @@ geography/06-climates-of-india.md | 06. Climates of India
 ancient-history/05-new-beginnings-cities-and-states.md | 05. New Beginnings — Cities and States
 ancient-history/06-the-rise-of-empires.md | 06. The Rise of Empires
 ancient-history/07-the-age-of-reorganisation.md | 07. The Age of Reorganisation
+ancient-history/08-the-gupta-era.md | 08. The Gupta Era
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
