@@ -12,5 +12,6 @@ economy/02-economic-activities-around-us.md | 02. Economic Activities Around Us
 geography/04-geographical-diversity-of-india.md | 04. Geographical Diversity of India
 geography/05-understanding-the-weather.md | 05. Understanding the Weather
 geography/06-climates-of-india.md | 06. Climates of India
+ancient-history/05-new-beginnings-cities-and-states.md | 05. New Beginnings — Cities and States
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
