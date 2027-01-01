@@ -20,5 +20,6 @@ art-and-culture/01-how-the-land-becomes-sacred.md | 01. How the Land Becomes Sac
 polity/04-types-of-government.md | 04. From the Rulers to the Ruled — Types of Government
 polity/05-the-constitution-of-india.md | 05. The Constitution of India — An Introduction
 economy/03-from-barter-to-money.md | 03. From Barter to Money
+economy/04-understanding-markets.md | 04. Understanding Markets
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
