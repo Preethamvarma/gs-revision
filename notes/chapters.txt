@@ -27,5 +27,6 @@ medieval-history/01-empires-and-kingdoms-6th-to-10th-centuries.md | 01. Empires 
 medieval-history/02-turning-tides-11th-and-12th-centuries.md | 02. Turning Tides: 11th and 12th Centuries
 polity/06-the-state-the-government-and-you.md | 06. The State, the Government, and You
 economy/06-infrastructure-engine-of-indias-development.md | 06. Infrastructure: Engine of India's Development
+economy/07-banks-and-the-magic-of-finance.md | 07. Banks and the Magic of Finance
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
