@@ -37,7 +37,7 @@ polity/08-the-parliamentary-system-legislature-and-executive.md | 08. The Parlia
 economy/08-factors-of-production.md | 08. Factors of Production
 geography/09-world-geography.md | 09. World Geography — Some Glimpses
 modern-history/02-indias-long-road-to-independence.md | 02. India's Long Road to Independence
-art-culture/02-a-journey-through-indian-architecture.md | 02. A Journey Through Indian Architecture
+art-and-culture/02-a-journey-through-indian-architecture.md | 02. A Journey Through Indian Architecture
 polity/09-the-role-of-the-judiciary-in-our-society.md | 09. The Role of the Judiciary in Our Society
 polity/10-citizenship-rights-and-duties.md | 10. Citizenship: Rights and Duties
 economy/09-dynamics-of-population.md | 09. Dynamics of Population
