@@ -37,5 +37,6 @@ polity/08-the-parliamentary-system-legislature-and-executive.md | 08. The Parlia
 economy/08-factors-of-production.md | 08. Factors of Production
 geography/09-world-geography.md | 09. World Geography — Some Glimpses
 modern-history/02-indias-long-road-to-independence.md | 02. India's Long Road to Independence
+art-culture/02-a-journey-through-indian-architecture.md | 02. A Journey Through Indian Architecture
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
