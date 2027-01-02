@@ -30,5 +30,6 @@ economy/06-infrastructure-engine-of-indias-development.md | 06. Infrastructure: 
 economy/07-banks-and-the-magic-of-finance.md | 07. Banks and the Magic of Finance
 geography/08-natural-resources-and-their-use.md | 08. Natural Resources and Their Use
 medieval-history/03-reshaping-indias-political-map.md | 03. Reshaping India's Political Map
+medieval-history/04-the-rise-of-the-marathas.md | 04. The Rise of the Marathas
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
