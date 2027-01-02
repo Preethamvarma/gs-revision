@@ -38,5 +38,6 @@ economy/08-factors-of-production.md | 08. Factors of Production
 geography/09-world-geography.md | 09. World Geography — Some Glimpses
 modern-history/02-indias-long-road-to-independence.md | 02. India's Long Road to Independence
 art-culture/02-a-journey-through-indian-architecture.md | 02. A Journey Through Indian Architecture
+polity/09-the-role-of-the-judiciary-in-our-society.md | 09. The Role of the Judiciary in Our Society
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
