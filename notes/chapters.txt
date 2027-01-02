@@ -29,5 +29,6 @@ polity/06-the-state-the-government-and-you.md | 06. The State, the Government, a
 economy/06-infrastructure-engine-of-indias-development.md | 06. Infrastructure: Engine of India's Development
 economy/07-banks-and-the-magic-of-finance.md | 07. Banks and the Magic of Finance
 geography/08-natural-resources-and-their-use.md | 08. Natural Resources and Their Use
+medieval-history/03-reshaping-indias-political-map.md | 03. Reshaping India's Political Map
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
