@@ -34,5 +34,6 @@ medieval-history/04-the-rise-of-the-marathas.md | 04. The Rise of the Marathas
 modern-history/01-the-colonial-era-in-india.md | 01. The Colonial Era in India
 polity/07-universal-franchise-and-indias-electoral-system.md | 07. Universal Franchise and India's Electoral System
 polity/08-the-parliamentary-system-legislature-and-executive.md | 08. The Parliamentary System: Legislature and Executive
+economy/08-factors-of-production.md | 08. Factors of Production
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
