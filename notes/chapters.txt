@@ -41,5 +41,6 @@ art-culture/02-a-journey-through-indian-architecture.md | 02. A Journey Through 
 polity/09-the-role-of-the-judiciary-in-our-society.md | 09. The Role of the Judiciary in Our Society
 polity/10-citizenship-rights-and-duties.md | 10. Citizenship: Rights and Duties
 economy/09-dynamics-of-population.md | 09. Dynamics of Population
+economy/10-indias-urban-landscape.md | 10. India's Urban Landscape
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
