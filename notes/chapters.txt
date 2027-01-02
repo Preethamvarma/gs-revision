@@ -36,5 +36,6 @@ polity/07-universal-franchise-and-indias-electoral-system.md | 07. Universal Fra
 polity/08-the-parliamentary-system-legislature-and-executive.md | 08. The Parliamentary System: Legislature and Executive
 economy/08-factors-of-production.md | 08. Factors of Production
 geography/09-world-geography.md | 09. World Geography — Some Glimpses
+modern-history/02-indias-long-road-to-independence.md | 02. India's Long Road to Independence
 # Add new lines below; do not remove earlier entries.
 # Existing HTML chapters are already registered separately.
